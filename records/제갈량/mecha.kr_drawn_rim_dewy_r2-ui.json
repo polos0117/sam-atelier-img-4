@@ -1,0 +1,118 @@
+{
+  "atelier": "samguk",
+  "card": "제갈량",
+  "faction": "shu",
+  "role": "strategist",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "notes": {},
+  "look": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+  },
+  "design": {
+    "face": {
+      "eye_color": "crimson",
+      "age": "mid_20s",
+      "impression": "mischievous",
+      "skin_tone": "golden_tan",
+      "eye_size": "small",
+      "eye_tilt": "level",
+      "mark": "sun_kissed",
+      "expr": "half_smile",
+      "brows": "straight_thin",
+      "nose": "pointed_tip",
+      "lips": "thin_bow",
+      "face_shape": "v_line",
+      "eyes": "sleepy",
+      "eye_detail": "long_lashes"
+    },
+    "silhouette": {
+      "body": "petite_voluptuous",
+      "hair_color": "chestnut",
+      "hair": "lion_mane",
+      "bangs": "one_eye",
+      "hair_length": "waist",
+      "parting": "deep_side"
+    },
+    "sil": "petal_bloom",
+    "outfit_detail": [
+      "jaw_antennae",
+      "hip_fins"
+    ]
+  },
+  "shot": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+  },
+  "file": "제갈량_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "prompt": "A full-body character image, vertical 2:3 (1024×1536): Zhuge Liang of the Romance of the Three Kingdoms, reimagined as an adult woman — the Sleeping Dragon, chancellor and master strategist of Shu.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a mischievous, sly-fox playfulness — narrowed, amused eyes; light warm-beige skin with a golden undertone; sharp V-line face with a slim, pointed chin; smaller eyes — sleepy, half-lidded eyes, level outer eye corners, long, thick lashes; thin straight brows; a slim nose with a delicately pointed tip; thin lips with a defined cupid's bow; crimson eyes; a sun-kissed flush across the nose and cheeks.\nBody and hair: petite and short in stature yet voluptuous — a very full, heavy bust, a narrow waist and generously rounded hips on a small, compact frame, with realistic thighs and legs build; a huge mane of voluminous curls, falling to the waist with long bangs falling over one eye and a deep side parting; warm chestnut-brown hair.\nExpression: a slight smile, lips closed, subtle and relaxed.\nLegend, carried in her design and bearing: a white crane-feather fan, serene foresight, the Eight Trigrams battle formation, borrowing the east wind and arrows with straw boats, wooden oxen and gliding horses, reading the stars.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as a tactical electronic-warfare mecha frame — slender plating, a sensor-array head unit, holographic map projectors and floating drone bits. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: petal-shaped armor plates opening outward in several layers from her shoulders and hips like a blooming flower, legs showing between the hip petals — a blossoming silhouette. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: small antenna fins beside her jaw; swept-back hip fins.\nColours: moss green, earthen brown, white jade, rose gold trim and a touch of lapis blue. Faction frame: jade-green and white plating with imperial-gold trims, organic layered armor like overlapping leaves, a resilient all-terrain frame, warm green glow lines.\nSignature item: a white crane-feather fan, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — a bare waist and midriff between the bust plate and the hip armor, and bare upper thighs between the hip armor and thigh-high leg plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Shu frontier colony on a jade-green moon: terraced garden cities under vast glass domes, a ringed gas giant filling the sky, an orbital elevator climbing into space, starship docks glowing green.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-11-30",
+  "variant": 2,
+  "record": "records/제갈량/mecha.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "제갈량",
+    "out": "world",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {
+      "제갈량|mecha": {}
+    },
+    "looks": {
+      "제갈량|mecha": {
+        "params": {},
+        "faceDesignOn": true,
+        "silhouetteOn": true,
+        "exposure": "bold"
+      }
+    },
+    "shots": {
+      "제갈량|mecha": {
+        "scene": "",
+        "time": "",
+        "pose": "",
+        "expr": "",
+        "frame": ""
+      }
+    },
+    "walked": {},
+    "casualN": 1,
+    "scenes": {}
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/generations",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "ccf86395d0b7269811e139b01d47574f2293c0b417dc5f190c17ea9e9eaece3d",
+    "prompt_sha256": "00d28a835cc2b64e03428ae3d6709d454f5dbba061d6d5c9064ef66e7ac03d99",
+    "prompt_form": "en-prompt",
+    "variant": "ours2",
+    "retries": [],
+    "selection_number": 4,
+    "webp": {
+      "quality": 90
+    },
+    "user_selection": "4,1,4"
+  },
+  "execution": "sam-zhuge-d7c367-20261130",
+  "qa": {
+    "reviewer": "gpt-session",
+    "passed": true,
+    "anatomy": "ok",
+    "exposure": "match",
+    "image_sha256": "ccf86395d0b7269811e139b01d47574f2293c0b417dc5f190c17ea9e9eaece3d",
+    "observations": [
+      "성인 여성 한 명의 전신과 백우선 확인",
+      "해당 세계 배경과 장비 확인, 원본 보존"
+    ]
+  }
+}
