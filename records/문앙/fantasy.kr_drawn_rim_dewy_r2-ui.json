@@ -1,0 +1,119 @@
+{
+ "atelier": "samguk",
+ "card": "문앙",
+ "faction": "wei",
+ "role": "general",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "ice_blue",
+   "impression": "fierce",
+   "expr": "confident",
+   "skin_tone": "fair",
+   "age": "late_20s",
+   "eye_size": "small",
+   "eye_tilt": "down",
+   "mark": "winged_liner",
+   "brows": "arched_thin",
+   "nose": "small_button",
+   "lips": "full_wide",
+   "face_shape": "round",
+   "eyes": "deep_set"
+  },
+  "silhouette": {
+   "body": "tall_curvy",
+   "hair_color": "jet_black",
+   "hair": "short_crop",
+   "bangs": "none"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "문앙_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "SUMMARY: hairstyle hip-length loose mermaid waves with a deep centre part; costume silhouette full plate armor from neck to feet with big rounded pauldrons and a short heraldic tabard — a solid knight's silhouette; design idea The breastplate uses a solitary spearhead-shaped central locking plate braced by radiating ribs.; face diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin, soft, gently downturned eyes; expression warm and gentle.\n\nA full-body character image, vertical 2:3 (1024×1536): Wen Yang of the Romance of the Three Kingdoms, reimagined as an adult woman — the young warrior who turned alone and drove back hundreds.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: late twenties — a clear adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a glamorous, sultry allure; porcelain-pale skin; diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin; soft, gently downturned eyes; hazel eyes; full, heavy brows set low over the eyes; a nose with a soft, rounded tip and natural width; full, plush heart-shaped lips; lean cheeks with a slight hollow beneath the cheekbones; close-set eyes; a soft, plump aegyo-sal fold under the eyes.\nBody and hair: voluptuous, generously curved at bust, hips and thighs build; hip-length loose mermaid waves with a deep centre part; strawberry-blonde hair.\nExpression: a composed, self-assured look, subtle and relaxed.\nLegend, carried in her design and bearing: peerless solo courage, a steel whip-sword.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a knight-champion's armor — articulated plate with a heraldic tabard in her faction's colours, a plumed helm or circlet, a battle cape, her weapon at hand. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: full plate armor from neck to feet with big rounded pauldrons and a short heraldic tabard — a solid knight's silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: engraved steel vambraces; a gem-set steel gorget.\nDesign idea: The breastplate uses a solitary spearhead-shaped central locking plate braced by radiating ribs.\nColours: midnight indigo, black lacquer, ivory white, copper trim and a touch of rust brown, with small accents of crimson red and gold (Eastern Wu), deep plum purple and silver (the Sima Jin).\nSignature item: a steel whip-sword, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a stern northern empire of medieval high fantasy: black-stone citadels with blue banners, iron-shod heavy cavalry, snowy plains and pine forests, a court ruled by strict law, cold blue sigil-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-11-30",
+ "record": "records/문앙/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "문앙",
+  "out": "world",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "문앙|fantasy": {}
+  },
+  "looks": {
+   "문앙|fantasy": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "문앙|fantasy": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "variant": "gpt1",
+  "design": "gpt_free",
+  "plan": "A",
+  "summary": "SUMMARY: hairstyle hip-length loose mermaid waves with a deep centre part; costume silhouette full plate armor from neck to feet with big rounded pauldrons and a short heraldic tabard — a solid knight's silhouette; design idea The breastplate uses a solitary spearhead-shaped central locking plate braced by radiating ribs.; face diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin, soft, gently downturned eyes; expression warm and gentle.",
+  "free_prompt": "SUMMARY: hairstyle hip-length loose mermaid waves with a deep centre part; costume silhouette full plate armor from neck to feet with big rounded pauldrons and a short heraldic tabard — a solid knight's silhouette; design idea The breastplate uses a solitary spearhead-shaped central locking plate braced by radiating ribs.; face diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin, soft, gently downturned eyes; expression warm and gentle.\n\nA full-body character image, vertical 2:3 (1024×1536): Wen Yang of the Romance of the Three Kingdoms, reimagined as an adult woman — the young warrior who turned alone and drove back hundreds.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: late twenties — a clear adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a glamorous, sultry allure; porcelain-pale skin; diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin; soft, gently downturned eyes; hazel eyes; full, heavy brows set low over the eyes; a nose with a soft, rounded tip and natural width; full, plush heart-shaped lips; lean cheeks with a slight hollow beneath the cheekbones; close-set eyes; a soft, plump aegyo-sal fold under the eyes.\nBody and hair: voluptuous, generously curved at bust, hips and thighs build; hip-length loose mermaid waves with a deep centre part; strawberry-blonde hair.\nExpression: a composed, self-assured look, subtle and relaxed.\nLegend, carried in her design and bearing: peerless solo courage, a steel whip-sword.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a knight-champion's armor — articulated plate with a heraldic tabard in her faction's colours, a plumed helm or circlet, a battle cape, her weapon at hand. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: full plate armor from neck to feet with big rounded pauldrons and a short heraldic tabard — a solid knight's silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: engraved steel vambraces; a gem-set steel gorget.\nDesign idea: The breastplate uses a solitary spearhead-shaped central locking plate braced by radiating ribs.\nColours: midnight indigo, black lacquer, ivory white, copper trim and a touch of rust brown, with small accents of crimson red and gold (Eastern Wu), deep plum purple and silver (the Sima Jin).\nSignature item: a steel whip-sword, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a stern northern empire of medieval high fantasy: black-stone citadels with blue banners, iron-shod heavy cavalry, snowy plains and pine forests, a court ruled by strict law, cold blue sigil-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "292aed069c61b38af2fddc41f4f45e48b7a61d5b2fdd50727c0a8ca900d3043f",
+  "prompt_sha256": "3bec40225ed330b791fc2161f9f04efc45fab1ac2e593b9c5d5ebaad4cb3328e",
+  "prompt_form": "en-prompt",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": []
+ },
+ "execution": "sam-wenyang-20261130-d782",
+ "imported": "2026-11-30",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "292aed069c61b38af2fddc41f4f45e48b7a61d5b2fdd50727c0a8ca900d3043f",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Selected full-body world image; adult character, reference identity and world materials visible.",
+   "Original retained; no regeneration."
+  ]
+ },
+ "acceptance": "User selected samguk 1, fantasy 5, mecha 2 and authorized completion and ordinary main update.",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}
