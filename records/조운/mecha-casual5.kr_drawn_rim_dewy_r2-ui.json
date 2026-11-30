@@ -1,0 +1,136 @@
+{
+ "atelier": "samguk",
+ "card": "조운",
+ "faction": "shu",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "조운_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_balcony",
+  "ofam": "resort",
+  "item": "rs_halter_romper",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "hair_tuck",
+  "left": "down",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "noon",
+  "evkind": "seasonal",
+  "ofree": true,
+  "ofreeRecent": "the grand staircase of an old castle; a sunny stone square with a fountain; a circus tent ring under a striped canopy; a cinema lobby with a popcorn counter; a high arched stone bridge over a canal of an old water town in fine rain; a present-day museum gallery of Three Kingdoms relics; an underwater palace hall behind great glass arches; a calm lake behind a tow boat; a Korean jjimjilbang hall with heated floors and sleeping mats — standing with her back gently arched and her weight shifted onto one hip; a steel catwalk high inside a giant hangar — standing at a work surface; a stage under a painted night sky of crystal stars — sitting on the ground; a grand museum hall with marble statues at night — standing; an underwater palace hall behind great glass arches — perched on a ledge or edge; the stone stairway up to an old city gate tower — loops the strap of a camera over her head",
+  "expr": "candid",
+  "preset": "stand_high_3q",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "조운_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhao Yun of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — calm, flawless courage, gleaming silver armor with white plumes, cutting through a hundred thousand enemies at Changban to save the infant heir, a body made all of courage, quiet modesty — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (sage green, earthen brown, soft white, pale gold trim and a touch of vermilion, with small accents of pure white and silver (Gongsun Zan)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes the form of her mecha world — a sleek metal charm, a tech tag, a glass-and-steel cup; no Chinese antique objects such as jade carvings, porcelain cups or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a silver dragon-crested spear) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the grand staircase of an old castle; a sunny stone square with a fountain; a circus tent ring under a striped canopy; a cinema lobby with a popcorn counter; a high arched stone bridge over a canal of an old water town in fine rain; a present-day museum gallery of Three Kingdoms relics; an underwater palace hall behind great glass arches; a calm lake behind a tow boat; a Korean jjimjilbang hall with heated floors and sleeping mats — standing with her back gently arched and her weight shifted onto one hip; a steel catwalk high inside a giant hangar — standing at a work surface; a stage under a painted night sky of crystal stars — sitting on the ground; a grand museum hall with marble statues at night — standing; an underwater palace hall behind great glass arches — perched on a ledge or edge; the stone stairway up to an old city gate tower — loops the strap of a camera over her head.\nPlace: …\nActivity: …\nPose: …\nFraming: …\nEvent (required — kind: a seasonal festivity of the year — blossom viewing, harvest day, a first-snow fair, summer night stalls (not a religious rite)): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.\nEvent distance: wide as above, or close (chest-up, waist-up, face-only), cause and reaction in frame; contrast this set's other events.\nTime of day (fixed): midday — bright even light — set your scene at this time.\nOutfit: … (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: toned athletic-curvy, full-busted with rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-11-30",
+ "record": "records/조운/mecha-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "조운",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "조운": {
+    "era": "nation",
+    "place": "nation_balcony",
+    "ofam": "resort",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stand_high_3q",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "tilt",
+    "camera": "high",
+    "right": "hair_tuck",
+    "left": "down",
+    "legs": "",
+    "gaze": "camera",
+    "item": "rs_halter_romper",
+    "expr": "candid",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "evkind": "seasonal",
+    "time": "noon",
+    "ofreeRecent": "the grand staircase of an old castle; a sunny stone square with a fountain; a circus tent ring under a striped canopy; a cinema lobby with a popcorn counter; a high arched stone bridge over a canal of an old water town in fine rain; a present-day museum gallery of Three Kingdoms relics; an underwater palace hall behind great glass arches; a calm lake behind a tow boat; a Korean jjimjilbang hall with heated floors and sleeping mats — standing with her back gently arched and her weight shifted onto one hip; a steel catwalk high inside a giant hangar — standing at a work surface; a stage under a painted night sky of crystal stars — sitting on the ground; a grand museum hall with marble statues at night — standing; an underwater palace hall behind great glass arches — perched on a ledge or edge; the stone stairway up to an old city gate tower — loops the strap of a camera over her head"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "5056a33e57d2db9b40e9074ab745e58108ada1b874e0f81a3368f1624719e8c3",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "e973c9aba0c57f404b2d1ac0a1add1adf6cd3f63a9f5dd3e0509143c893b16ef",
+  "retries": [],
+  "ref_sha256": "138da31a81af1b72d0f302a75efabeecae4839ed775e151db31ba249fe03c0f5",
+  "free_design": {
+   "Place": "a far-future colony first-blossom festival in a suspended garden plaza at midday",
+   "Activity": "a sudden release of hundreds of folded white paper gliders turns the air into a swirling mock battlefield; she calmly catches one glider while guarding a small ceremonial cake box against her body, repeating her legendary rescue in a joyous seasonal game",
+   "Pose": "she stands three-quarter front with knees softly flexed; her right forearm rises diagonally in front of her shoulder and right hand catches one paper glider, left forearm lies visibly across her stomach holding the cake box against her ribs; no hidden arms",
+   "Framing": "a wide vertical environmental frame with the plaza and airborne gliders dominant, her whole figure no larger than one third of the height, face directed toward the caught glider",
+   "Outfit": "a coral-orange sculpted cropped top made of three overlapping fan-shaped opaque panels with a deep neckline, a high-waisted fitted mini wrap skort with a long detachable back ribbon, bare shoulders and midriff, white platform sandals; contemporary festival clothes without armour, secure intimate coverage"
+  },
+  "free_prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhao Yun of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — calm, flawless courage, gleaming silver armor with white plumes, cutting through a hundred thousand enemies at Changban to save the infant heir, a body made all of courage, quiet modesty — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (sage green, earthen brown, soft white, pale gold trim and a touch of vermilion, with small accents of pure white and silver (Gongsun Zan)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes the form of her mecha world — a sleek metal charm, a tech tag, a glass-and-steel cup; no Chinese antique objects such as jade carvings, porcelain cups or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a silver dragon-crested spear) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the grand staircase of an old castle; a sunny stone square with a fountain; a circus tent ring under a striped canopy; a cinema lobby with a popcorn counter; a high arched stone bridge over a canal of an old water town in fine rain; a present-day museum gallery of Three Kingdoms relics; an underwater palace hall behind great glass arches; a calm lake behind a tow boat; a Korean jjimjilbang hall with heated floors and sleeping mats — standing with her back gently arched and her weight shifted onto one hip; a steel catwalk high inside a giant hangar — standing at a work surface; a stage under a painted night sky of crystal stars — sitting on the ground; a grand museum hall with marble statues at night — standing; an underwater palace hall behind great glass arches — perched on a ledge or edge; the stone stairway up to an old city gate tower — loops the strap of a camera over her head.\nPlace: a far-future colony first-blossom festival in a suspended garden plaza at midday\nActivity: a sudden release of hundreds of folded white paper gliders turns the air into a swirling mock battlefield; she calmly catches one glider while guarding a small ceremonial cake box against her body, repeating her legendary rescue in a joyous seasonal game\nPose: she stands three-quarter front with knees softly flexed; her right forearm rises diagonally in front of her shoulder and right hand catches one paper glider, left forearm lies visibly across her stomach holding the cake box against her ribs; no hidden arms\nFraming: a wide vertical environmental frame with the plaza and airborne gliders dominant, her whole figure no larger than one third of the height, face directed toward the caught glider\nEvent (required — kind: a seasonal festivity of the year — blossom viewing, harvest day, a first-snow fair, summer night stalls (not a religious rite)): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.\nEvent distance: wide as above, or close (chest-up, waist-up, face-only), cause and reaction in frame; contrast this set's other events.\nTime of day (fixed): midday — bright even light — set your scene at this time.\nOutfit: a coral-orange sculpted cropped top made of three overlapping fan-shaped opaque panels with a deep neckline, a high-waisted fitted mini wrap skort with a long detachable back ribbon, bare shoulders and midriff, white platform sandals; contemporary festival clothes without armour, secure intimate coverage (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: toned athletic-curvy, full-busted with rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "execution": "sam-zhaoyun-20261201",
+ "imported": "2026-12-01",
+ "acceptance": "user approval: 2026-12-01 selection 2,2,2 and normal main publication",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "GPT session",
+  "image_sha256": "5056a33e57d2db9b40e9074ab745e58108ada1b874e0f81a3368f1624719e8c3",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Source aspect ratio matches planned frame; character reference is the selected world image.",
+   "Visually reviewed: selected world identity retained, coherent visible arms and hands, no weapon carried in ordinary casual cuts, no readable captions or watermark.",
+   "Festival gliders and protected cake parcel are visible; she occupies more than the specified one-third of the frame."
+  ],
+  "cause": "Event/action or lighting text differs from static preset / framing in the generated interpretation."
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "atelier": "samguk",
+ "card": "조운",
+ "faction": "shu",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "조운_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "heritage",
+  "place": "heritage_archery",
+  "ofam": "winter_knit",
+  "item": "wk_ski_layer",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "note_tear",
+  "kind": "both",
+  "legs": "",
+  "gaze": "camera",
+  "time": "golden",
+  "evkind": "discovery",
+  "ofree": true,
+  "ofreeRecent": "the grand staircase of an old castle; a sunny stone square with a fountain; a circus tent ring under a striped canopy; a cinema lobby with a popcorn counter; a high arched stone bridge over a canal of an old water town in fine rain; a present-day museum gallery of Three Kingdoms relics; an underwater palace hall behind great glass arches; a calm lake behind a tow boat; a fashion runway under white spotlights — kneeling on the ground; a towering magic library where books drift slowly through the air between tall shelves — standing; a private karaoke room with spinning coloured lights — standing; a domed marble hammam with warm stone slabs and brass bowls — standing; overgrown jungle temple ruins — kneeling on the ground; an old Chengdu teahouse with bamboo chairs — standing",
+  "expr": "pensive",
+  "preset": "wrap_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "조운_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhao Yun of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — calm, flawless courage, gleaming silver armor with white plumes, cutting through a hundred thousand enemies at Changban to save the infant heir, a body made all of courage, quiet modesty — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (sage green, earthen brown, white jade, pale gold trim and a touch of vermilion, with small accents of pure white and silver (Gongsun Zan)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a silver dragon-crested spear) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the grand staircase of an old castle; a sunny stone square with a fountain; a circus tent ring under a striped canopy; a cinema lobby with a popcorn counter; a high arched stone bridge over a canal of an old water town in fine rain; a present-day museum gallery of Three Kingdoms relics; an underwater palace hall behind great glass arches; a calm lake behind a tow boat; a fashion runway under white spotlights — kneeling on the ground; a towering magic library where books drift slowly through the air between tall shelves — standing; a private karaoke room with spinning coloured lights — standing; a domed marble hammam with warm stone slabs and brass bowls — standing; overgrown jungle temple ruins — kneeling on the ground; an old Chengdu teahouse with bamboo chairs — standing.\nPlace: …\nActivity: …\nPose: …\nFraming: …\nEvent (required — kind: a discovery — she has just found, noticed or uncovered something remarkable): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.\nEvent distance: wide as above, or close (chest-up, waist-up, face-only), cause and reaction in frame; contrast this set's other events.\nTime of day (fixed): golden hour — warm low sun, long shadows — set your scene at this time.\nOutfit: … (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: toned athletic-curvy, full-busted with rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-11-30",
+ "record": "records/조운/fantasy-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "조운",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "조운": {
+    "era": "heritage",
+    "place": "heritage_archery",
+    "ofam": "winter_knit",
+    "treeV": 2,
+    "prop": "",
+    "preset": "wrap_close",
+    "use": "note_tear",
+    "kind": "both",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "legs": "",
+    "gaze": "camera",
+    "item": "wk_ski_layer",
+    "expr": "pensive",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "evkind": "discovery",
+    "time": "golden",
+    "ofreeRecent": "the grand staircase of an old castle; a sunny stone square with a fountain; a circus tent ring under a striped canopy; a cinema lobby with a popcorn counter; a high arched stone bridge over a canal of an old water town in fine rain; a present-day museum gallery of Three Kingdoms relics; an underwater palace hall behind great glass arches; a calm lake behind a tow boat; a fashion runway under white spotlights — kneeling on the ground; a towering magic library where books drift slowly through the air between tall shelves — standing; a private karaoke room with spinning coloured lights — standing; a domed marble hammam with warm stone slabs and brass bowls — standing; overgrown jungle temple ruins — kneeling on the ground; an old Chengdu teahouse with bamboo chairs — standing"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "8277aa7b2685e138ee68ed0f97fa7c550f0f9298965748c825f509fe9245ded8",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "fb15691323441aec07c7c163561a8d4172e4051799480b98087edc8e53835461",
+  "retries": [],
+  "ref_sha256": "4f3b925fe6dbd1bb0c41495b71914b2cd66547d91d48f1b32dbf9b668fdd5baf",
+  "free_design": {
+   "Place": "a medieval coastal picnic hollow among pale sand dunes, a shallow tide pool reflecting white indoor-like light from a sheltered pearl-stone grotto",
+   "Activity": "her lunch parcel has unfolded to reveal an astonishing tiny pearl nestled within an ordinary oyster shell; she stares at the small discovery as if a legendary treasure had arrived in her care",
+   "Pose": "she kneels facing three-quarter front, holding the opened shell in her right palm in front of her breastbone, left hand cupped directly beneath it to catch the pearl; both elbows rest naturally near her ribs with both arms visible",
+   "Framing": "a vertical waist-up view that shows her face, the pearl, both hands and the opened picnic cloth along the lower edge; discovery and reaction visible together",
+   "Outfit": "a cream fitted picnic playsuit with a deeply scalloped opaque neckline, bare shoulders, narrow crossed straps at the midriff and split tulip shorts, with a translucent detachable shoulder kerchief; the outfit is contemporary leisure fashion, no armour or regalia, fully covered intimate areas"
+  },
+  "free_prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhao Yun of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — calm, flawless courage, gleaming silver armor with white plumes, cutting through a hundred thousand enemies at Changban to save the infant heir, a body made all of courage, quiet modesty — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (sage green, earthen brown, white jade, pale gold trim and a touch of vermilion, with small accents of pure white and silver (Gongsun Zan)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a silver dragon-crested spear) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the grand staircase of an old castle; a sunny stone square with a fountain; a circus tent ring under a striped canopy; a cinema lobby with a popcorn counter; a high arched stone bridge over a canal of an old water town in fine rain; a present-day museum gallery of Three Kingdoms relics; an underwater palace hall behind great glass arches; a calm lake behind a tow boat; a fashion runway under white spotlights — kneeling on the ground; a towering magic library where books drift slowly through the air between tall shelves — standing; a private karaoke room with spinning coloured lights — standing; a domed marble hammam with warm stone slabs and brass bowls — standing; overgrown jungle temple ruins — kneeling on the ground; an old Chengdu teahouse with bamboo chairs — standing.\nPlace: a medieval coastal picnic hollow among pale sand dunes, a shallow tide pool reflecting white indoor-like light from a sheltered pearl-stone grotto\nActivity: her lunch parcel has unfolded to reveal an astonishing tiny pearl nestled within an ordinary oyster shell; she stares at the small discovery as if a legendary treasure had arrived in her care\nPose: she kneels facing three-quarter front, holding the opened shell in her right palm in front of her breastbone, left hand cupped directly beneath it to catch the pearl; both elbows rest naturally near her ribs with both arms visible\nFraming: a vertical waist-up view that shows her face, the pearl, both hands and the opened picnic cloth along the lower edge; discovery and reaction visible together\nEvent (required — kind: a discovery — she has just found, noticed or uncovered something remarkable): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.\nEvent distance: wide as above, or close (chest-up, waist-up, face-only), cause and reaction in frame; contrast this set's other events.\nTime of day (fixed): golden hour — warm low sun, long shadows — set your scene at this time.\nOutfit: a cream fitted picnic playsuit with a deeply scalloped opaque neckline, bare shoulders, narrow crossed straps at the midriff and split tulip shorts, with a translucent detachable shoulder kerchief; the outfit is contemporary leisure fashion, no armour or regalia, fully covered intimate areas (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: toned athletic-curvy, full-busted with rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "execution": "sam-zhaoyun-20261201",
+ "imported": "2026-12-01",
+ "acceptance": "user approval: 2026-12-01 selection 2,2,2 and normal main publication",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "GPT session",
+  "image_sha256": "8277aa7b2685e138ee68ed0f97fa7c550f0f9298965748c825f509fe9245ded8",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Source aspect ratio matches planned frame; character reference is the selected world image.",
+   "Visually reviewed: selected world identity retained, coherent visible arms and hands, no weapon carried in ordinary casual cuts, no readable captions or watermark.",
+   "The discovery, shell and lunch parcel are visible; light reads warm sunset rather than the fixed indoor-white light."
+  ],
+  "cause": "Event/action or lighting text differs from static preset / framing in the generated interpretation."
+ }
+}
