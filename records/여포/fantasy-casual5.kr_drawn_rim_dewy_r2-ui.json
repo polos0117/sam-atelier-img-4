@@ -1,0 +1,138 @@
+{
+ "atelier": "samguk",
+ "card": "여포",
+ "faction": "qun",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "여포_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "fantasy",
+  "place": "fx_castle",
+  "ofam": "gothic",
+  "item": "gt_lace_dress",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "rail",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "day_indoor",
+  "evkind": "work_moment",
+  "ofree": true,
+  "ofreeRecent": "a hangar maintenance bay — standing; the grand staircase of an old castle — standing with one foot up on a step; A glass-domed orbital botanical garden at dawn — Dressed for a garden-guide role-play; A brightly lit orbital transit concourse at daytime indoors — After a loud parade has departed; a cedar-wood tub by the window of a mountain inn — perched on a ledge or edge; a traditional archery ground beside a temple wall — rests the pen from a notebook against her lips; a private karaoke room with spinning coloured lights — standing; a domed observation cupola of an orbital station of her world — holds a squeezable drink pouch loosely at chest height; a hot-spring resort's open-air pool — standing with one foot up on a step; an alchemist's potion workshop — standing; an editorial photo studio with a seamless backdrop and dramatic lights — reclining on her back; a lit dance stage or milonga floor — standing; a fashion runway under white spotlights — standing; an old brush-and-ink shop in a heritage quarter — standing",
+  "expr": "heavy_lidded",
+  "preset": "rail_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "여포_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Lü Bu of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — unmatched might — the greatest warrior under heaven, two long pheasant-tail plumes rising from her headpiece, a red-and-black war cape, proud and capricious, betrayal after betrayal — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (scarlet red, black lacquer, white plume accents, pale gold trim and a touch of sky blue, with small accents of blood crimson and black iron (Dong Zhuo)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (the Sky Piercer, a crescent-bladed fangtian ji halberd) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a hangar maintenance bay — standing; the grand staircase of an old castle — standing with one foot up on a step; A glass-domed orbital botanical garden at dawn — Dressed for a garden-guide role-play; A brightly lit orbital transit concourse at daytime indoors — After a loud parade has departed; a cedar-wood tub by the window of a mountain inn — perched on a ledge or edge; a traditional archery ground beside a temple wall — rests the pen from a notebook against her lips; a private karaoke room with spinning coloured lights — standing; a domed observation cupola of an orbital station of her world — holds a squeezable drink pouch loosely at chest height; a hot-spring resort's open-air pool — standing with one foot up on a step; an alchemist's potion workshop — standing; an editorial photo studio with a seamless backdrop and dramatic lights — reclining on her back; a lit dance stage or milonga floor — standing; a fashion runway under white spotlights — standing; an old brush-and-ink shop in a heritage quarter — standing.\nPlace: …\nActivity: …\nPose: …\nFraming: …\nEvent (required — kind: a moment that has just happened in the middle of her work or role): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.\nEvent distance: wide as above, or close (chest-up, waist-up, face-only), cause and reaction in frame; contrast this set's other events.\nTime of day (fixed): daytime indoors — bright, even light filling the room — set your scene at this time.\nOutfit: … (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-01",
+ "record": "records/여포/fantasy-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "여포",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "여포": {
+    "era": "fantasy",
+    "place": "fx_castle",
+    "ofam": "gothic",
+    "treeV": 2,
+    "prop": "",
+    "preset": "rail_high",
+    "use": "",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "rail",
+    "left": "natural",
+    "legs": "",
+    "gaze": "camera",
+    "item": "gt_lace_dress",
+    "expr": "heavy_lidded",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "evkind": "work_moment",
+    "time": "day_indoor",
+    "ofreeRecent": "a hangar maintenance bay — standing; the grand staircase of an old castle — standing with one foot up on a step; A glass-domed orbital botanical garden at dawn — Dressed for a garden-guide role-play; A brightly lit orbital transit concourse at daytime indoors — After a loud parade has departed; a cedar-wood tub by the window of a mountain inn — perched on a ledge or edge; a traditional archery ground beside a temple wall — rests the pen from a notebook against her lips; a private karaoke room with spinning coloured lights — standing; a domed observation cupola of an orbital station of her world — holds a squeezable drink pouch loosely at chest height; a hot-spring resort's open-air pool — standing with one foot up on a step; an alchemist's potion workshop — standing; an editorial photo studio with a seamless backdrop and dramatic lights — reclining on her back; a lit dance stage or milonga floor — standing; a fashion runway under white spotlights — standing; an old brush-and-ink shop in a heritage quarter — standing"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "model": "image_gen",
+  "size": [
+   1024,
+   1536
+  ],
+  "original_size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "8fea01df3d8125410ad4d45bf42b28b499ea5b2876d92917b7acad7a14b496ac",
+  "webp": {
+   "quality": 90,
+   "sha256": "a50bdb053ba73c17e67aeef985981ac6a1a296592407bb45796488d7608c8f4f"
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "256d2151220da8d4d8a6671f15cfa8dc04beb6949edfe1d7ce4cd92443ca4871",
+  "retries": [],
+  "free_design": {
+   "Place": "A sunlit indoor story hall in a medieval town, with bright even daylight filling the room.",
+   "Activity": "While volunteering as a storyteller, she snaps open an enormous illustrated folding book with her usual champion confidence. The entire accordion page has suddenly unfolded out into the aisle, and she pauses with a startled laugh while distant listeners duck beneath the expanding paper panorama.",
+   "Pose": "Standing at the end of a reading bench, torso three-quarter front; her right hand grips the book spine close to her chest and her left hand holds the far corner of the expanding page, elbows naturally separated.",
+   "Framing": "Wide vertical environmental shot; she is about one third of the frame, and the unfolding zigzag page and the distant audience reaction are visible. All printed illustration is abstract and contains no readable words.",
+   "Outfit": "A pale-jade asymmetric silk scarf dress with a securely lined sculpted bust, one bare shoulder, a tied open-back panel, a crescent waist cut-out and a high diagonal hem over fitted opaque shorts; soft suede ankle shoes, no armor or heraldic trim."
+  },
+  "free_prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Lü Bu of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — unmatched might — the greatest warrior under heaven, two long pheasant-tail plumes rising from her headpiece, a red-and-black war cape, proud and capricious, betrayal after betrayal — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (scarlet red, black lacquer, white plume accents, pale gold trim and a touch of sky blue, with small accents of blood crimson and black iron (Dong Zhuo)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (the Sky Piercer, a crescent-bladed fangtian ji halberd) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a hangar maintenance bay — standing; the grand staircase of an old castle — standing with one foot up on a step; A glass-domed orbital botanical garden at dawn — Dressed for a garden-guide role-play; A brightly lit orbital transit concourse at daytime indoors — After a loud parade has departed; a cedar-wood tub by the window of a mountain inn — perched on a ledge or edge; a traditional archery ground beside a temple wall — rests the pen from a notebook against her lips; a private karaoke room with spinning coloured lights — standing; a domed observation cupola of an orbital station of her world — holds a squeezable drink pouch loosely at chest height; a hot-spring resort's open-air pool — standing with one foot up on a step; an alchemist's potion workshop — standing; an editorial photo studio with a seamless backdrop and dramatic lights — reclining on her back; a lit dance stage or milonga floor — standing; a fashion runway under white spotlights — standing; an old brush-and-ink shop in a heritage quarter — standing.\nPlace: A sunlit indoor story hall in a medieval town, with bright even daylight filling the room.\nActivity: While volunteering as a storyteller, she snaps open an enormous illustrated folding book with her usual champion confidence. The entire accordion page has suddenly unfolded out into the aisle, and she pauses with a startled laugh while distant listeners duck beneath the expanding paper panorama.\nPose: Standing at the end of a reading bench, torso three-quarter front; her right hand grips the book spine close to her chest and her left hand holds the far corner of the expanding page, elbows naturally separated.\nFraming: Wide vertical environmental shot; she is about one third of the frame, and the unfolding zigzag page and the distant audience reaction are visible. All printed illustration is abstract and contains no readable words.\nEvent (required — kind: a moment that has just happened in the middle of her work or role): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.\nEvent distance: wide as above, or close (chest-up, waist-up, face-only), cause and reaction in frame; contrast this set's other events.\nTime of day (fixed): daytime indoors — bright, even light filling the room — set your scene at this time.\nOutfit: A pale-jade asymmetric silk scarf dress with a securely lined sculpted bust, one bare shoulder, a tied open-back panel, a crescent waist cut-out and a high diagonal hem over fitted opaque shorts; soft suede ankle shoes, no armor or heraldic trim. (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "execution": "sam-lvbu-20261201-09b054",
+ "imported": "2026-12-01",
+ "acceptance": "user approved completion and normal main updates; no force push or deletion",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "GPT visual inspection",
+  "image_sha256": "8fea01df3d8125410ad4d45bf42b28b499ea5b2876d92917b7acad7a14b496ac",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Face, hair color and build remain consistent with the selected reference; visible limbs connect naturally.",
+   "The designed event and new outfit are visible, but the heroine occupies more of the frame than the requested one-third environmental framing.",
+   "Large pheasant plumes from the reference remain instead of only a small off-duty accessory."
+  ]
+ }
+}
