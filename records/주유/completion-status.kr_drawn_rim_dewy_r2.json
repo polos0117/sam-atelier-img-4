@@ -1,15 +1,16 @@
 {
  "card": "주유",
  "execution": "sam-zhouyu-20261130",
- "status": "blocked",
+ "status": "complete",
  "selection": {
   "samguk": 2,
   "fantasy": 2,
   "mecha": 1
  },
- "reason": "fantasy-casual6 generated and displayed but response lacked output_hint; no local original saved; no regeneration.",
- "completed_images": 29,
- "missing": [
-  "주유_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp"
- ]
+ "completed_images": 30,
+ "missing": [],
+ "repaired": "fantasy-casual6",
+ "repair_date": "2026-12-01",
+ "repair_reason": "User authorized regeneration of missing original",
+ "previous_reason": "fantasy-casual6 generated and displayed but response lacked output_hint; no local original saved; no regeneration."
 }
