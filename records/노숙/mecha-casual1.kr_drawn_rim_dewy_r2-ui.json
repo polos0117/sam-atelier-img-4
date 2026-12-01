@@ -1,0 +1,143 @@
+{
+ "atelier": "samguk",
+ "card": "노숙",
+ "faction": "wu",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "노숙_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "high_waist",
+   "pattern": "stripe"
+  },
+  "era": "heritage",
+  "place": "heritage_redcliff",
+  "ofam": "swimwear",
+  "item": "sw_resort_widepants",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "worm",
+  "right": "hip",
+  "left": "down",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "noon",
+  "event": "r_strategist_umbrella",
+  "spot": "right_third",
+  "color": "neutral",
+  "shade": "white",
+  "expr": "calm",
+  "preset": "pin_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": []
+ },
+ "file": "노숙_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Lu Su of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — generous, sincere and far-sighted, warm scholarly robes, a calm diplomat's smile — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (scarlet, river teal, black lacquer, dark iron trim and a touch of amethyst). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: a present-day place where the Three Kingdoms is remembered — a museum of Han relics, a restored plank road, the Red Cliffs park, an old city wall, a Chengdu teahouse, the Wuhou Shrine, a Guan Yu temple, Baidicheng, the Changban Bridge, a film set, an opera dressing room, a calligraphy class or a festival street.\n\nSCENE (chosen):\nPlace: the riverside park at the Red Cliffs on the Yangtze — the red rock face, shallow water at the stony shore, wide sky\nEVENT — the picture is about this instant, caught mid-way: a sudden downpour has just broken and everyone is scattering — she, who saw it coming, is calmly snapping open the umbrella she brought and holding it out over a startled stranger.\nTime of day: midday — bright even light; light glittering off the water, dappling her skin.\nOutfit: a one-piece swimsuit worn with flowing wide-leg beach trousers in light silk — in crisp white with a crisp narrow stripe in a lighter tone; the outfit colour reads clearly at first glance; styled with a high-waisted line\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nEXPRESSION: a relaxed, unforced face, lips gently closed. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus; the people around her belong to the same event and react to it — everyone else runs for cover with their hands over their heads — same ground, light and style, sized for their distance, never posing beside her or facing the camera. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: petite and compact yet curvaceous — full bust and rounded hips on a small frame — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-01",
+ "record": "records/노숙/mecha-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "노숙",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "노숙": {
+    "era": "heritage",
+    "place": "heritage_redcliff",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "pin_lookback",
+    "use": "",
+    "posture": "stand_arch",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "worm",
+    "right": "hip",
+    "left": "down",
+    "legs": "",
+    "gaze": "camera",
+    "item": "sw_resort_widepants",
+    "expr": "calm",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "neutral",
+    "shade": "white",
+    "event": "r_strategist_umbrella",
+    "time": "noon",
+    "spot": "right_third",
+    "ostyle": {
+     "fit": "high_waist",
+     "pattern": "stripe"
+    }
+   }
+  }
+ },
+ "imported": "2026-12-02",
+ "execution": "sam-lusu-d9c12",
+ "acceptance": "user authorized completion and ordinary main push",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "17cc767b7ee1e1df490bcdb153c42b2e0ab9ca898209ee9c3e7795835a03c407",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "0b8bce2bd15599ce05eeb98a86dc8ef169a8777367d7f0f677aa23542b647c99",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "prompt_form": "en-prompt (generator exact)",
+  "prompt_sha256": "8b5b2afc8bf1e687a82ac6f229cb0db973fc7caca5b856914f0a13cee47d4114",
+  "reference_selection": 2,
+  "reference_design": "ours1",
+  "retries": []
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "0b8bce2bd15599ce05eeb98a86dc8ef169a8777367d7f0f677aa23542b647c99",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Rainy Red Cliffs setting, white swimwear and wide trousers, umbrella and reaching hand.",
+   "Facing-front rescue gesture overrides rear-arched base pose; second person large in foreground."
+  ],
+  "cause": "Base pose, event, reference identity and scene instructions compete; original retained."
+ }
+}
