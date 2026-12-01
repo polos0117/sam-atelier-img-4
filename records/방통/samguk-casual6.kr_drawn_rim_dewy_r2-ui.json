@@ -1,0 +1,141 @@
+{
+ "atelier": "samguk",
+ "card": "방통",
+ "faction": "shu",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "방통_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "heritage",
+  "place": "heritage_archery",
+  "ofam": "outdoor",
+  "item": "od_shacket",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "pocket",
+  "use": "sig_hold",
+  "kind": "hold",
+  "legs": "",
+  "gaze": "at_prop",
+  "time": "forenoon",
+  "evkind": "stillness",
+  "ofree": true,
+  "ofreeFamily": "roleplay",
+  "ofreeSitu": "free",
+  "ofreeRecent": "노래방 — 떨어지는 잔을 한 뼘 안에서 낚아채기; 세계의 달빛 숲 빈터 — 물약 병을 빛에 비춰 본다; 별빛 무대 — 잃어버린 줄 알았던 탬버린 찾기; 전통 활터 — 쉿 클로즈업; 찜질방 — 허리 젖혀 어깨 너머 돌아보기; 레트로 퓨처 집 — 서서 풍경 보는 뒷모습 — 풍경 속; 방울 공방 장인 일; 미래풍 스파 — 챙 넓은 밀짚모자 뒤에 얼굴 숨기기; a misty enchanted garden of moss — holds a violin and its bow loosely at her side; a flat dark rock in a pool at the foot of a tall waterfall — plays a long bamboo xiao flute with a red tassel; a themed concept café of pastel booths — types a message on a smartphone with both thumbs; a riverside cycle path with a parked bicycle — loops the strap of a camera over her head; a Peking opera dressing room — holds her keepsake up beside her face; a chandelier ballroom at a masquerade — holds a cocktail glass by the stem at chest height",
+  "expr": "relieved",
+  "preset": "pocket_look",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "방통_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Pang Tong of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — a cool, aloof genius who looks down on lesser minds and lets few see her worth, phoenix motifs, the chained-ships stratagem at Red Cliffs, fallen at the Slope of the Fallen Phoenix — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (jade green, earthen brown, white jade, bronze trim and a touch of sky blue, with small accents of crimson red and gold (Eastern Wu)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: 노래방 — 떨어지는 잔을 한 뼘 안에서 낚아채기; 세계의 달빛 숲 빈터 — 물약 병을 빛에 비춰 본다; 별빛 무대 — 잃어버린 줄 알았던 탬버린 찾기; 전통 활터 — 쉿 클로즈업; 찜질방 — 허리 젖혀 어깨 너머 돌아보기; 레트로 퓨처 집 — 서서 풍경 보는 뒷모습 — 풍경 속; 방울 공방 장인 일; 미래풍 스파 — 챙 넓은 밀짚모자 뒤에 얼굴 숨기기; a misty enchanted garden of moss — holds a violin and its bow loosely at her side; a flat dark rock in a pool at the foot of a tall waterfall — plays a long bamboo xiao flute with a red tassel; a themed concept café of pastel booths — types a message on a smartphone with both thumbs; a riverside cycle path with a parked bicycle — loops the strap of a camera over her head; a Peking opera dressing room — holds her keepsake up beside her face; a chandelier ballroom at a masquerade — holds a cocktail glass by the stem at chest height.\nPlace: An empty miniature-railway fairground platform after the final train has departed, in clear late-morning light.\nActivity: Having confidently calculated an impossible shortcut, she finds the barrier locked and the platform utterly empty; the sudden quiet leaves her holding the unused brass token. A hooked gate latch has tugged one corner of her short outer cape aside, revealing the secure fitted costume beneath.\nPose: She stops facing three-quarter front, weight on the forward foot; right arm bent in front showing the token on her open palm, left arm reaches down beside her hip to lift the cape clear of the latch.\nFraming: A wide environmental full-body vertical shot, empty track and locked barrier taking most of the frame, she occupies one third of frame height.\nOutfit family (required): role-play costume — any role-play costume outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nEvent (required — kind: an odd, quiet aftermath — stranded, left behind, or alone where there is usually a crowd): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.\nEvent distance: wide as above, or close (chest-up, waist-up, face-only), cause and reaction in frame; contrast this set's other events.\nTime of day (fixed): late morning — clear fresh daylight, soft short shadows — set your scene at this time.\nOutfit: An adult toy-railway signalmaster event costume: raspberry short military cape, ivory plunge-neck waistcoat, short tailored bubble shorts, a miniature round cap and low polished boots; fictional insignia only, no text; opaque secure coverage.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: toned athletic-curvy, full-busted with rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-01",
+ "record": "records/방통/samguk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "방통",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "방통": {
+    "era": "heritage",
+    "place": "heritage_archery",
+    "ofam": "outdoor",
+    "treeV": 2,
+    "prop": "",
+    "preset": "pocket_look",
+    "use": "sig_hold",
+    "kind": "hold",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "prop",
+    "left": "pocket",
+    "legs": "",
+    "gaze": "at_prop",
+    "item": "od_shacket",
+    "expr": "relieved",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "evkind": "stillness",
+    "time": "forenoon",
+    "ofreeFamily": "roleplay",
+    "ofreeSitu": "free",
+    "ofreeRecent": "노래방 — 떨어지는 잔을 한 뼘 안에서 낚아채기; 세계의 달빛 숲 빈터 — 물약 병을 빛에 비춰 본다; 별빛 무대 — 잃어버린 줄 알았던 탬버린 찾기; 전통 활터 — 쉿 클로즈업; 찜질방 — 허리 젖혀 어깨 너머 돌아보기; 레트로 퓨처 집 — 서서 풍경 보는 뒷모습 — 풍경 속; 방울 공방 장인 일; 미래풍 스파 — 챙 넓은 밀짚모자 뒤에 얼굴 숨기기; a misty enchanted garden of moss — holds a violin and its bow loosely at her side; a flat dark rock in a pool at the foot of a tall waterfall — plays a long bamboo xiao flute with a red tassel; a themed concept café of pastel booths — types a message on a smartphone with both thumbs; a riverside cycle path with a parked bicycle — loops the strap of a camera over her head; a Peking opera dressing room — holds her keepsake up beside her face; a chandelier ballroom at a masquerade — holds a cocktail glass by the stem at chest height"
+   }
+  }
+ },
+ "generation": {
+  "free_design": {
+   "Place": "An empty miniature-railway fairground platform after the final train has departed, in clear late-morning light.",
+   "Activity": "Having confidently calculated an impossible shortcut, she finds the barrier locked and the platform utterly empty; the sudden quiet leaves her holding the unused brass token. A hooked gate latch has tugged one corner of her short outer cape aside, revealing the secure fitted costume beneath.",
+   "Pose": "She stops facing three-quarter front, weight on the forward foot; right arm bent in front showing the token on her open palm, left arm reaches down beside her hip to lift the cape clear of the latch.",
+   "Framing": "A wide environmental full-body vertical shot, empty track and locked barrier taking most of the frame, she occupies one third of frame height.",
+   "Outfit": "An adult toy-railway signalmaster event costume: raspberry short military cape, ivory plunge-neck waistcoat, short tailored bubble shorts, a miniature round cap and low polished boots; fictional insignia only, no text; opaque secure coverage."
+  },
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "bac1fdb48abaf5669f92eeb9c98e546ba926aa9ba85b9f0a42baa3d21a9ae6a5",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "3a8efc9124caf3a10c19eca4c333cb7bccf0ffa8cfbea3ba56fd63d088d1d42a",
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "5bff2ccdb7ff97e0026af7cbb65271532dbfcb117bbc47c493f6c7d94b84c2b9",
+  "free_prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Pang Tong of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — a cool, aloof genius who looks down on lesser minds and lets few see her worth, phoenix motifs, the chained-ships stratagem at Red Cliffs, fallen at the Slope of the Fallen Phoenix — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (jade green, earthen brown, white jade, bronze trim and a touch of sky blue, with small accents of crimson red and gold (Eastern Wu)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: 노래방 — 떨어지는 잔을 한 뼘 안에서 낚아채기; 세계의 달빛 숲 빈터 — 물약 병을 빛에 비춰 본다; 별빛 무대 — 잃어버린 줄 알았던 탬버린 찾기; 전통 활터 — 쉿 클로즈업; 찜질방 — 허리 젖혀 어깨 너머 돌아보기; 레트로 퓨처 집 — 서서 풍경 보는 뒷모습 — 풍경 속; 방울 공방 장인 일; 미래풍 스파 — 챙 넓은 밀짚모자 뒤에 얼굴 숨기기; a misty enchanted garden of moss — holds a violin and its bow loosely at her side; a flat dark rock in a pool at the foot of a tall waterfall — plays a long bamboo xiao flute with a red tassel; a themed concept café of pastel booths — types a message on a smartphone with both thumbs; a riverside cycle path with a parked bicycle — loops the strap of a camera over her head; a Peking opera dressing room — holds her keepsake up beside her face; a chandelier ballroom at a masquerade — holds a cocktail glass by the stem at chest height.\nPlace: An empty miniature-railway fairground platform after the final train has departed, in clear late-morning light.\nActivity: Having confidently calculated an impossible shortcut, she finds the barrier locked and the platform utterly empty; the sudden quiet leaves her holding the unused brass token. A hooked gate latch has tugged one corner of her short outer cape aside, revealing the secure fitted costume beneath.\nPose: She stops facing three-quarter front, weight on the forward foot; right arm bent in front showing the token on her open palm, left arm reaches down beside her hip to lift the cape clear of the latch.\nFraming: A wide environmental full-body vertical shot, empty track and locked barrier taking most of the frame, she occupies one third of frame height.\nOutfit family (required): role-play costume — any role-play costume outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nEvent (required — kind: an odd, quiet aftermath — stranded, left behind, or alone where there is usually a crowd): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.\nEvent distance: wide as above, or close (chest-up, waist-up, face-only), cause and reaction in frame; contrast this set's other events.\nTime of day (fixed): late morning — clear fresh daylight, soft short shadows — set your scene at this time.\nOutfit: An adult toy-railway signalmaster event costume: raspberry short military cape, ivory plunge-neck waistcoat, short tailored bubble shorts, a miniature round cap and low polished boots; fictional insignia only, no text; opaque secure coverage.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: toned athletic-curvy, full-busted with rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": []
+ },
+ "execution": "pangtong-807624",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "3a8efc9124caf3a10c19eca4c333cb7bccf0ffa8cfbea3ba56fd63d088d1d42a",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "선택한 세계컷과 얼굴·헤어·피부색을 비교 검수함.",
+   "장면에 드러난 팔·손의 연결을 확인함.",
+   "인물과 사건은 표현됐으나 인물이 요청한 화면 높이 1/3보다 크게 배치됐다. 원본 유지."
+  ]
+ },
+ "imported": "2026-12-01",
+ "acceptance": "user_approval_2026-12-01 — 선택 3,3,3; 완료 후 main 일반 반영 승인",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}
