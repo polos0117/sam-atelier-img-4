@@ -1,0 +1,120 @@
+{
+ "atelier": "samguk",
+ "card": "관우",
+ "faction": "shu",
+ "role": "general",
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "forest_green",
+   "age": "mid_20s",
+   "impression": "regal",
+   "skin_tone": "warm_beige",
+   "eye_size": "medium",
+   "eye_tilt": "level",
+   "mark": "winged_liner",
+   "expr": "calm",
+   "brows": "angled_sharp",
+   "nose": "straight_narrow",
+   "lips": "soft_medium",
+   "face_shape": "diamond",
+   "eyes": "deep_set"
+  },
+  "silhouette": {
+   "body": "tall_curvy",
+   "hair_color": "jet_black",
+   "hair": "ponytail",
+   "bangs": "straight"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "관우_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Guan Yu of the Romance of the Three Kingdoms, reimagined as an adult woman — the God of War of Shu, loyal unto death, famed for her magnificent long 'beard'.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a regal, imperious haughtiness; warm beige skin; diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin; deep-set eyes under a defined brow bone, level outer eye corners; sharply angled brows with a high peak; a straight, narrow nose with a high slim bridge; soft medium lips; forest-green eyes; sharp winged eyeliner.\nBody and hair: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist build; a long ponytail with blunt straight bangs; glossy jet-black hair.\nExpression: a relaxed, unforced face, lips gently closed, subtle and relaxed.\nLegend, carried in her design and bearing: unbending loyalty and pride, a ruddy red-tinged complexion and gracefully lifted almond eyes, her legendary beard reimagined as an immensely long, sleek black ponytail, green and gold as her colours.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as an assault-type mecha frame — heavy armor plates, thruster packs, reinforced limbs, her weapon rebuilt as a large mecha armament. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: several rigid jointed armor plates flaring from the waist like a skirt — plates, not cloth — with the legs showing between them. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: moss green, earthen brown, white jade, pale gold trim and a touch of peacock teal. Faction frame: jade-green and white plating with imperial-gold trims, organic layered armor like overlapping leaves, a resilient all-terrain frame, warm green glow lines.\nSignature item: the Green Dragon Crescent Blade, a long guandao with a dragon-head guard, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and a deep open chest window with natural cleavage framed by the chest plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Shu frontier colony on a jade-green moon: terraced garden cities under vast glass domes, a ringed gas giant filling the sky, an orbital elevator climbing into space, starship docks glowing green.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-01",
+ "record": "records/관우/mecha.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "관우",
+  "out": "world",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "관우|mecha": {}
+  },
+  "looks": {
+   "관우|mecha": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "관우|mecha": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "execution": "sam-guanyu-8770",
+ "imported": "2026-12-01",
+ "qa": {
+  "reviewer": "gpt",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "stronger",
+  "observations": [
+   "One adult woman, two arms and two legs visible; no obvious extra limbs.",
+   "Weapon shaft appears continuous; some blade tips approach the upper image edge.",
+   "Figure fills more of the frame than the prescribed four-fifths.",
+   "Dewy skin and painted MMORPG finish; facial proportions and fingers require user review at full size.",
+   "Some openings expose abdomen or thigh beyond the specified chest and upper arms.",
+   "Some armor markings resemble Chinese characters instead of abstract insignia."
+  ]
+ },
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "acceptance": "user selected 1 2 2; main publication authorized",
+ "generation": {
+  "tool": "image_gen",
+  "size": [
+   1024,
+   1536
+  ],
+  "variant": "ours1",
+  "png_sha256": "391f2aaf7fcbb42ccbb7796cbf42fb5d092ffcfeea075e3a614959e36212dc9b",
+  "prompt_sha256": "7c68fe001a5e3d605939b4bef5b1765f7157b145fb8eb866c664e86924a75472",
+  "prompt_file": "mecha-prompt.txt",
+  "retries": [],
+  "design": "ours",
+  "free_prompt": "A full-body character image, vertical 2:3 (1024×1536): Guan Yu of the Romance of the Three Kingdoms, reimagined as an adult woman — the God of War of Shu, loyal unto death, famed for her magnificent long 'beard'.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a regal, imperious haughtiness; warm beige skin; diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin; deep-set eyes under a defined brow bone, level outer eye corners; sharply angled brows with a high peak; a straight, narrow nose with a high slim bridge; soft medium lips; forest-green eyes; sharp winged eyeliner.\nBody and hair: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist build; a long ponytail with blunt straight bangs; glossy jet-black hair.\nExpression: a relaxed, unforced face, lips gently closed, subtle and relaxed.\nLegend, carried in her design and bearing: unbending loyalty and pride, a ruddy red-tinged complexion and gracefully lifted almond eyes, her legendary beard reimagined as an immensely long, sleek black ponytail, green and gold as her colours.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as an assault-type mecha frame — heavy armor plates, thruster packs, reinforced limbs, her weapon rebuilt as a large mecha armament. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: several rigid jointed armor plates flaring from the waist like a skirt — plates, not cloth — with the legs showing between them. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: moss green, earthen brown, white jade, pale gold trim and a touch of peacock teal. Faction frame: jade-green and white plating with imperial-gold trims, organic layered armor like overlapping leaves, a resilient all-terrain frame, warm green glow lines.\nSignature item: the Green Dragon Crescent Blade, a long guandao with a dragon-head guard, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and a deep open chest window with natural cleavage framed by the chest plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Shu frontier colony on a jade-green moon: terraced garden cities under vast glass domes, a ringed gas giant filling the sky, an orbital elevator climbing into space, starship docks glowing green.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "endpoint": "images/generations"
+ }
+}
