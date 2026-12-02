@@ -1,0 +1,117 @@
+{
+ "atelier": "samguk",
+ "card": "장비",
+ "faction": "shu",
+ "role": "general",
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "amber",
+   "age": "early_20s",
+   "impression": "fierce",
+   "skin_tone": "warm_beige",
+   "eye_size": "medium",
+   "eye_tilt": "up",
+   "mark": "smoky",
+   "expr": "proud",
+   "brows": "angled_sharp",
+   "nose": "straight_narrow",
+   "lips": "heart_full",
+   "face_shape": "heart",
+   "eyes": "deep_set"
+  },
+  "silhouette": {
+   "body": "curvy_athletic",
+   "hair_color": "jet_black",
+   "hair": "short_crop",
+   "bangs": "choppy"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "장비_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Zhang Fei of the Romance of the Three Kingdoms, reimagined as an adult woman — the thunder-voiced tiger general of Shu who held Changban Bridge alone.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a fierce, wild ferocity; warm beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin; deep-set eyes under a defined brow bone, outer eye corners lifted; sharply angled brows with a high peak; a straight, narrow nose with a high slim bridge; full, plush heart-shaped lips; amber eyes; smoky dark eye makeup.\nBody and hair: toned athletic-curvy, full-busted with rounded hips build; short cropped hair with choppy uneven bangs; glossy jet-black hair.\nExpression: a proud, poised look with a faint closed-lip smile, subtle and relaxed.\nLegend, carried in her design and bearing: a thunderous roar that turned an army back at Changban Bridge, wild temper and fierce joy, a love of wine, a striking wild beauty whose tiger-whiskered fierceness is reimagined as wild bristling hair and tiger-stripe trim.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as an assault-type mecha frame — heavy armor plates, thruster packs, reinforced limbs, her weapon rebuilt as a large mecha armament. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: a slender torso with oversized mechanical forearms and lower legs — huge gauntlets and boots — the contrast is the main shape. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: deep pine green, earthen brown, white jade, dark iron trim and a touch of plum wine. Faction frame: jade-green and white plating with imperial-gold trims, organic layered armor like overlapping leaves, a resilient all-terrain frame, warm green glow lines.\nSignature item: the Serpent Spear, a long zhangba spear with a wavy serpent-shaped blade, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — a bare waist and midriff between the bust plate and the hip armor, and bare upper thighs between the hip armor and thigh-high leg plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Shu frontier colony on a jade-green moon: terraced garden cities under vast glass domes, a ringed gas giant filling the sky, an orbital elevator climbing into space, starship docks glowing green.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-02",
+ "record": "records/장비/mecha.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "장비",
+  "out": "world",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "장비|mecha": {}
+  },
+  "looks": {
+   "장비|mecha": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "장비|mecha": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "execution": "sam-zhangfei-56c01",
+ "imported": "2026-12-02",
+ "acceptance": "User selected 1,2,1 and authorized completion and ordinary main push.",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "a95b36607f81dc7fcf57385c70f3a1f021ba157008f696c15a7ec4e89e00f8ff",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "variant": "ours1",
+  "reference_selection": 1,
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "95be3376b4dcf3bbb9acbcb90550bec34e07125313a7e23895672bb39d194d3f",
+  "retries": []
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "a95b36607f81dc7fcf57385c70f3a1f021ba157008f696c15a7ec4e89e00f8ff",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "One adult woman, joined arms and legs, full figure visible.",
+   "World-specific costume, spear and setting visible.",
+   "Selected by user from generated world sheet."
+  ]
+ }
+}
