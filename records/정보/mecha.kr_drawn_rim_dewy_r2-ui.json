@@ -1,0 +1,123 @@
+{
+  "atelier": "samguk",
+  "card": "정보",
+  "faction": "wu",
+  "role": "general",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "notes": {},
+  "look": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+  },
+  "design": {
+    "face": {
+      "eye_color": "amber",
+      "impression": "mature",
+      "expr": "calm",
+      "skin_tone": "fair",
+      "age": "early_30s",
+      "eye_size": "medium",
+      "eye_tilt": "up",
+      "mark": "smoky",
+      "brows": "feathered",
+      "nose": "upturned",
+      "lips": "thin_bow",
+      "face_shape": "oval",
+      "eyes": "deep_set"
+    },
+    "silhouette": {
+      "body": "willowy_curvy",
+      "hair_color": "bronze",
+      "hair": "undercut_sweep",
+      "bangs": "swept_back"
+    }
+  },
+  "shot": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+  },
+  "file": "정보_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "prompt": "A full-body character image, vertical 2:3 (1024×1536): Cheng Pu of the Romance of the Three Kingdoms, reimagined as an adult woman — the veteran who served three generations of the Sun family.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a mature, poised woman; fair skin; smooth oval face with a gently tapered chin; deep-set eyes under a defined brow bone, outer eye corners lifted; soft feathered brows; a small nose with an upturned tip; thin lips with a defined cupid's bow; amber eyes; smoky dark eye makeup.\nBody and hair: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist build; long hair swept to one side over a shaved undercut with hair swept back off the forehead; warm bronze hair.\nExpression: a relaxed, unforced face, lips gently closed, subtle and relaxed.\nLegend, carried in her design and bearing: seniority and steadfastness, a snake-headed spear, wise eyes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as an assault-type mecha frame — heavy armor plates, thruster packs, reinforced limbs, her weapon rebuilt as a large mecha armament. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: a slender torso with oversized mechanical forearms and lower legs — huge gauntlets and boots — the contrast is the main shape. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: crimson red, river teal, black lacquer, pale gold trim and a touch of serpent green. Faction frame: crimson and black lacquer plating with gold edges, streamlined naval hull shapes and fin binders, hydrojet thrusters, flame-orange glow lines.\nSignature item: a snake-headed spear, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and bare upper thighs between the hip armor and thigh-high leg plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Wu carrier fleet in orbit above an ocean world: crimson starships and carriers, a glowing nebula, the planet's blue oceans and storm clouds below, neon running lights on the hulls.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-02",
+  "record": "records/정보/mecha.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "정보",
+    "out": "world",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {
+      "정보|mecha": {}
+    },
+    "looks": {
+      "정보|mecha": {
+        "params": {},
+        "faceDesignOn": true,
+        "silhouetteOn": true,
+        "exposure": "bold"
+      }
+    },
+    "shots": {
+      "정보|mecha": {
+        "scene": "",
+        "time": "",
+        "pose": "",
+        "expr": "",
+        "frame": ""
+      }
+    },
+    "walked": {},
+    "casualN": 1,
+    "scenes": {}
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/generations",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "9c77e2580f0af319f151f9e2c748904acba6ffd0ac5e915765aa4685d3b76432",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "variant": "gpt1",
+    "prompt_form": "en-prompt",
+    "prompt_sha256": "eac78f70f6fa3ebd6e7244c82328f268a2e494bdf66a8919bbeed323df5baf81",
+    "retries": [],
+    "free_prompt": "SUMMARY: hairstyle a shoulder-length jellyfish cut with a blunt jaw-length outer cap, long fine tails to the waist and straight short bangs; costume silhouette large rectangular shoulder plates stacked in layers and hanging wide over both upper arms like tiered shields, with slim body armor — the shoulder plates make the shape; design idea three graduated metallic rib arcs brace the torso and meet at a serpent-head locking mechanism; face a dangerous femme-fatale poise — cool, calculating eyes behind a faint smile; expression calm\n\nA full-body character image, vertical 2:3 (1024×1536): Cheng Pu of the Romance of the Three Kingdoms, reimagined as an adult woman — the veteran who served three generations of the Sun family.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a dangerous femme-fatale poise — cool, calculating eyes behind a faint smile; porcelain-pale skin; angular face with defined cheekbones, a clean jaw angle and slight hollows under the cheekbones; hooded eyes with heavy upper lids; crimson eyes; soft rounded brows; a nose with a soft, rounded tip and natural width; full lips; lean cheeks with a slight hollow beneath the cheekbones; wide-set eyes; heavy upper lids.\nBody and hair: wasp-waisted — a full bust, an extremely narrow waist and dramatically wide, rounded hips and thighs build; a shoulder-length jellyfish cut with a blunt jaw-length outer cap, long fine tails to the waist and straight short bangs; bright amethyst-purple hair.\nExpression: a relaxed, unforced face, lips gently closed, subtle and relaxed.\nLegend, carried in her design and bearing: seniority and steadfastness, a snake-headed spear, wise eyes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as an assault-type mecha frame — heavy armor plates, thruster packs, reinforced limbs, her weapon rebuilt as a large mecha armament. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: large rectangular shoulder plates stacked in layers and hanging wide over both upper arms like tiered shields, with slim body armor — the shoulder plates make the shape. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: small antenna fins beside her jaw; a thin glowing waist ring.\nDesign idea: three graduated metallic rib arcs brace the torso and meet at a serpent-head locking mechanism.\nColours: crimson red, river teal, black lacquer, pale gold trim and a touch of serpent green. Faction frame: crimson and black lacquer plating with gold edges, streamlined naval hull shapes and fin binders, hydrojet thrusters, flame-orange glow lines.\nSignature item: a snake-headed spear, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and bare upper thighs between the hip armor and thigh-high leg plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Wu carrier fleet in orbit above an ocean world: crimson starships and carriers, a glowing nebula, the planet's blue oceans and storm clouds below, neon running lights on the hulls.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+    "design": "gpt_free",
+    "plan": "A",
+    "summary": "SUMMARY: hairstyle a shoulder-length jellyfish cut with a blunt jaw-length outer cap, long fine tails to the waist and straight short bangs; costume silhouette large rectangular shoulder plates stacked in layers and hanging wide over both upper arms like tiered shields, with slim body armor — the shoulder plates make the shape; design idea three graduated metallic rib arcs brace the torso and meet at a serpent-head locking mechanism; face a dangerous femme-fatale poise — cool, calculating eyes behind a faint smile; expression calm"
+  },
+  "execution": "sam-chengpu-e16d",
+  "selection_number": 5,
+  "qa": {
+    "reviewer": "gpt-session",
+    "image_sha256": "9c77e2580f0af319f151f9e2c748904acba6ffd0ac5e915765aa4685d3b76432",
+    "passed": true,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "One adult woman; two arms and two legs, connected naturally.",
+      "World costume and snake-headed spear present; no extra figure.",
+      "Whole figure and both feet are inside the frame.",
+      "No regeneration performed."
+    ]
+  },
+  "review": {
+    "reviewed": true,
+    "by": "user",
+    "result": "selected",
+    "selection": "2,1,5"
+  },
+  "imported": "2026-12-02",
+  "acceptance": "user selection 2,1,5; commit and normal main push authorized"
+}

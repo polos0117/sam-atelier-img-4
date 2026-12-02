@@ -1,0 +1,120 @@
+{
+  "atelier": "samguk",
+  "card": "정보",
+  "faction": "wu",
+  "role": "general",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "notes": {},
+  "look": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+  },
+  "design": {
+    "face": {
+      "eye_color": "amber",
+      "impression": "mature",
+      "expr": "calm",
+      "skin_tone": "fair",
+      "age": "early_30s",
+      "eye_size": "medium",
+      "eye_tilt": "up",
+      "mark": "smoky",
+      "brows": "feathered",
+      "nose": "upturned",
+      "lips": "thin_bow",
+      "face_shape": "v_line",
+      "eyes": "peach_blossom"
+    },
+    "silhouette": {
+      "body": "willowy_curvy",
+      "hair_color": "bronze",
+      "hair": "mermaid_waves",
+      "bangs": "wispy"
+    }
+  },
+  "shot": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+  },
+  "file": "정보_samguk_kr_drawn_rim_dewy_r2_f.webp",
+  "prompt": "A full-body character image, vertical 2:3 (1024×1536): Cheng Pu of the Romance of the Three Kingdoms, reimagined as an adult woman — the veteran who served three generations of the Sun family.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a mature, poised woman; fair skin; sharp V-line face with a slim, pointed chin; peach-blossom eyes with a soft, curved lower lid, outer eye corners lifted; soft feathered brows; a small nose with an upturned tip; thin lips with a defined cupid's bow; amber eyes; smoky dark eye makeup.\nBody and hair: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist build; very long loose mermaid waves to the waist with wispy see-through bangs; warm bronze hair.\nExpression: a relaxed, unforced face, lips gently closed, subtle and relaxed.\nLegend, carried in her design and bearing: seniority and steadfastness, a snake-headed spear, wise eyes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Three Kingdoms war general's armor — lamellar scale armor laced over a silk battle robe, beast-head shoulder guards, a plumed helmet or a war headband, a long war cape, her weapon at hand. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a dark close-fitting light outfit with minimal ornament and wrapped arms and legs — a sleek silhouette, face uncovered. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: crimson red, river teal, black lacquer, pale gold trim and a touch of serpent green.\nSignature item: a snake-headed spear. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Eastern Wu along the Yangtze, around 200–280 AD: the river capital Jianye, great war junks with crimson sails, river fortresses, southern rain and lotus marshes, the fire ships of the Red Cliffs.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 吳 or 程, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-02",
+  "record": "records/정보/samguk.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "정보",
+    "out": "world",
+    "world": "samguk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {
+      "정보|samguk": {}
+    },
+    "looks": {
+      "정보|samguk": {
+        "params": {},
+        "faceDesignOn": true,
+        "silhouetteOn": true,
+        "exposure": "bold"
+      }
+    },
+    "shots": {
+      "정보|samguk": {
+        "scene": "",
+        "time": "",
+        "pose": "",
+        "expr": "",
+        "frame": ""
+      }
+    },
+    "walked": {},
+    "casualN": 1,
+    "scenes": {}
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/generations",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "fbc6e05d58cd7a720c81a84684d02113217b32f487ec8544dbcafb0906bf14f0",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "variant": "ours1",
+    "prompt_form": "en-prompt",
+    "prompt_sha256": "14d86ceb7cb563f4df99bf1d89570a94e413e0a82107975e2df9b99b765af585",
+    "retries": [],
+    "free_prompt": "A full-body character image, vertical 2:3 (1024×1536): Cheng Pu of the Romance of the Three Kingdoms, reimagined as an adult woman — the veteran who served three generations of the Sun family.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a mature, poised woman; fair skin; sharp V-line face with a slim, pointed chin; peach-blossom eyes with a soft, curved lower lid, outer eye corners lifted; soft feathered brows; a small nose with an upturned tip; thin lips with a defined cupid's bow; amber eyes; smoky dark eye makeup.\nBody and hair: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist build; very long loose mermaid waves to the waist with wispy see-through bangs; warm bronze hair.\nExpression: a relaxed, unforced face, lips gently closed, subtle and relaxed.\nLegend, carried in her design and bearing: seniority and steadfastness, a snake-headed spear, wise eyes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Three Kingdoms war general's armor — lamellar scale armor laced over a silk battle robe, beast-head shoulder guards, a plumed helmet or a war headband, a long war cape, her weapon at hand. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a dark close-fitting light outfit with minimal ornament and wrapped arms and legs — a sleek silhouette, face uncovered. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: crimson red, river teal, black lacquer, pale gold trim and a touch of serpent green.\nSignature item: a snake-headed spear. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Eastern Wu along the Yangtze, around 200–280 AD: the river capital Jianye, great war junks with crimson sails, river fortresses, southern rain and lotus marshes, the fire ships of the Red Cliffs.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 吳 or 程, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+  },
+  "execution": "sam-chengpu-e16d",
+  "selection_number": 2,
+  "qa": {
+    "reviewer": "gpt-session",
+    "image_sha256": "fbc6e05d58cd7a720c81a84684d02113217b32f487ec8544dbcafb0906bf14f0",
+    "passed": true,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "One adult woman; two arms and two legs, connected naturally.",
+      "World costume and snake-headed spear present; no extra figure.",
+      "Whole figure and both feet are inside the frame.",
+      "No regeneration performed."
+    ]
+  },
+  "review": {
+    "reviewed": true,
+    "by": "user",
+    "result": "selected",
+    "selection": "2,1,5"
+  },
+  "imported": "2026-12-02",
+  "acceptance": "user selection 2,1,5; commit and normal main push authorized"
+}
