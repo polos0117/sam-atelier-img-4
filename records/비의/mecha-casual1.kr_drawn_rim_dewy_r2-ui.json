@@ -1,0 +1,132 @@
+{
+ "atelier": "samguk",
+ "card": "비의",
+ "faction": "shu",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "비의_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "water_infinity",
+  "ofam": "roleplay",
+  "item": "rp_idol_stage_sculpt",
+  "posture": "recline",
+  "support": "back_lounger",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "tilt",
+  "camera": "top",
+  "right": "behind_head",
+  "left": "natural",
+  "use": "",
+  "legs": "knee_up",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "golden",
+  "depth": "deep",
+  "color": "pastel",
+  "shade": "baby_blue",
+  "expr": "confident",
+  "preset": "recline_top",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": []
+ },
+ "file": "비의_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Fei Yi of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — effortless competence, famous for playing go while handling affairs of state — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (forest emerald, earthen brown, soft white, silver trim and a touch of ink black). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a rooftop infinity pool with the city skyline behind it\nTime of day: golden hour — warm low sun, long shadows; light glittering off the water, dappling her skin.\nOutfit: a K-pop idol stage outfit cut as a sculptural structured bodice with a flared peplum and a short skirt — sparkle, sheer side panels and a small headset microphone — in soft pastel baby blue; the outfit colour reads clearly at first glance\nPOSTURE: reclining on her back.\nSUPPORT: the lounger supports her back and head.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; head facing the camera straight on, both ears about equally visible; camera directly above her, looking straight down; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right arm bends behind her head, the hand cradling the back of her head, her elbow raised beside her head — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: one knee drawn up, the other leg resting flat.\nGAZE: she looks into the camera.\nEXPRESSION: a composed, self-assured look. Keep it subtle and natural, a light touch rather than acting: no sneer, glare, smirk-pulled cheek or chin lifted to look down at the viewer; her face stays relaxed and attractive. Her eyes are naturally open and clear, not heavy-lidded or half-closed; brows relaxed and even, neither raised on one side nor furrowed; lips softly closed or only just parted.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-02",
+ "record": "records/비의/mecha-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "비의",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "비의": {
+    "era": "now",
+    "place": "water_infinity",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "recline_top",
+    "use": "",
+    "posture": "recline",
+    "support": "back_lounger",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "tilt",
+    "camera": "top",
+    "right": "behind_head",
+    "left": "natural",
+    "legs": "knee_up",
+    "gaze": "camera",
+    "item": "rp_idol_stage_sculpt",
+    "expr": "confident",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "pastel",
+    "shade": "baby_blue",
+    "time": "golden",
+    "depth": "deep",
+    "turn": "front"
+   }
+  }
+ },
+ "execution": "sam-feiyi-65d7",
+ "imported": "2026-12-02",
+ "acceptance": "user approved publishing without reconfirmation",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "b2f1cef436a3d92927be470401df9ad6525b2bc60935b301e2edce579e05825f",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "8177b74c017673e0b61269d88ebace72a67de14c46deb4309684d2e50dcdb0a9",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "b4abe3d1a42a0e077b4dd4ea6ccdf170879a18915eb302546c9a32f9a4d47999",
+  "retries": []
+ },
+ "qa": {
+  "reviewer": "sam-feiyi-65d7",
+  "image_sha256": "8177b74c017673e0b61269d88ebace72a67de14c46deb4309684d2e50dcdb0a9",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "인피니티풀과 베이비 블루 아이돌 복장, 가로 기대 누운 구도",
+   "참고 얼굴과 자연스러운 양팔·다리 연결 확인"
+  ]
+ }
+}
