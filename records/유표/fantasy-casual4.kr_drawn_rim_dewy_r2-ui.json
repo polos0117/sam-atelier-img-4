@@ -1,0 +1,136 @@
+{
+ "atelier": "samguk",
+ "card": "유표",
+ "faction": "qun",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "유표_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "heritage",
+  "place": "heritage_tower",
+  "ofam": "subculture",
+  "item": "romantic_goth",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "v_eye",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "dusk",
+  "evkind": "seasonal",
+  "ofree": true,
+  "ofreeRecent": "a scholar's study stacked with bound bamboo slips — holds her keepsake in both hands in front of her; a lantern-lit old-town street at night — taps a tambourine against her hip; a whimsical night postal hall with brass pneumatic tubes — her courier tube has popped open too early and sent a small shower of blank envelopes into the air; an open-air commuter ferry deck under an overcast sky — she has secretly taken the last sesame bun from a picnic tin and is hiding it behind the folded blank envelope in her other hand; a Roman marble bath hall — chest-deep in the water; a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — sips a tall iced coffee in a clear cup with a straw through the straw; a neon-lit game arcade — standing; the upper balcony of a wooden pavilion with upturned eaves — lying on her front; a walk-in closet with open shelves — lying on her left side; a castle courtyard rose garden around a stone fountain — rests a red oil-paper umbrella open on her shoulder; a stage under a painted night sky of crystal stars — standing and leaning her upper body forward toward the camera from the hips; a mountain lodge with a front counter and a fireplace — holds her keepsake up beside her face; a hanfu photo studio with costume racks — standing close to a high shelf or line; a moonlit lotus pond with stepping stones and glowing fireflies — holds a wide-brimmed straw sun hat down on her head by the brim as the breeze tugs at it",
+  "expr": "soft_smile",
+  "preset": "veye_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "유표_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Liu Biao of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — cultured caution, scholar's robes, a well-kept library behind her — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (sea green, river blue, ivory, copper trim and a touch of ink black). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a scholar's study stacked with bound bamboo slips — holds her keepsake in both hands in front of her; a lantern-lit old-town street at night — taps a tambourine against her hip; a whimsical night postal hall with brass pneumatic tubes — her courier tube has popped open too early and sent a small shower of blank envelopes into the air; an open-air commuter ferry deck under an overcast sky — she has secretly taken the last sesame bun from a picnic tin and is hiding it behind the folded blank envelope in her other hand; a Roman marble bath hall — chest-deep in the water; a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — sips a tall iced coffee in a clear cup with a straw through the straw; a neon-lit game arcade — standing; the upper balcony of a wooden pavilion with upturned eaves — lying on her front; a walk-in closet with open shelves — lying on her left side; a castle courtyard rose garden around a stone fountain — rests a red oil-paper umbrella open on her shoulder; a stage under a painted night sky of crystal stars — standing and leaning her upper body forward toward the camera from the hips; a mountain lodge with a front counter and a fireplace — holds her keepsake up beside her face; a hanfu photo studio with costume racks — standing close to a high shelf or line; a moonlit lotus pond with stepping stones and glowing fireflies — holds a wide-brimmed straw sun hat down on her head by the brim as the breeze tugs at it.\nPlace: …\nActivity: …\nPose: …\nFraming: …\nEvent (required — kind: a seasonal festivity of the year — blossom viewing, harvest day, a first-snow fair, summer night stalls (not a religious rite)): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.\nEvent distance: wide as above, or close (chest-up, waist-up, face-only), cause and reaction in frame; contrast this set's other events.\nTime of day (fixed): dusk — blue hour, lights coming on — set your scene at this time.\nOutfit: … (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: voluptuous, generously curved at bust, hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-02",
+ "record": "records/유표/fantasy-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "유표",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "유표": {
+    "era": "heritage",
+    "place": "heritage_tower",
+    "ofam": "subculture",
+    "treeV": 2,
+    "prop": "",
+    "preset": "veye_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "v_eye",
+    "left": "out",
+    "legs": "",
+    "gaze": "camera",
+    "item": "romantic_goth",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "evkind": "seasonal",
+    "time": "dusk",
+    "ofreeRecent": "a scholar's study stacked with bound bamboo slips — holds her keepsake in both hands in front of her; a lantern-lit old-town street at night — taps a tambourine against her hip; a whimsical night postal hall with brass pneumatic tubes — her courier tube has popped open too early and sent a small shower of blank envelopes into the air; an open-air commuter ferry deck under an overcast sky — she has secretly taken the last sesame bun from a picnic tin and is hiding it behind the folded blank envelope in her other hand; a Roman marble bath hall — chest-deep in the water; a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — sips a tall iced coffee in a clear cup with a straw through the straw; a neon-lit game arcade — standing; the upper balcony of a wooden pavilion with upturned eaves — lying on her front; a walk-in closet with open shelves — lying on her left side; a castle courtyard rose garden around a stone fountain — rests a red oil-paper umbrella open on her shoulder; a stage under a painted night sky of crystal stars — standing and leaning her upper body forward toward the camera from the hips; a mountain lodge with a front counter and a fireplace — holds her keepsake up beside her face; a hanfu photo studio with costume racks — standing close to a high shelf or line; a moonlit lotus pond with stepping stones and glowing fireflies — holds a wide-brimmed straw sun hat down on her head by the brim as the breeze tugs at it"
+   }
+  }
+ },
+ "execution": "sam-liubiao-7de8",
+ "imported": "2026-12-03",
+ "acceptance": "User selected 6,2,3 and authorized completion and main updates; no exposure-censorship regeneration.",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "abaeafc3987702d3eb3dd967d115524f593338c227142f57ff2e54626f2b4a56",
+  "ref_sha256": "2578799b8c14ea7646dd891db4478ca79ded08b550155304f9ab4b9f64287dfe",
+  "variant": "ours1",
+  "prompt_sha256": "ca3ca34d1c2fc0564858a1bfe90e099cb099a432f8ad01ef1bddf02d6b2dec4a",
+  "prompt_form": "gpt-structured",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": [],
+  "free_design": {
+   "Place": "a first-snow fair in an alpine village square at blue-hour dusk, a temporary book-swap canopy and warm stalls in the distance",
+   "Activity": "her cautious first step onto the fresh snow has triggered the canopy to shed a soft avalanche onto her open blank book; she freezes mid-step with a surprised laugh as the book catches a mound of snow, a distant stallkeeper reacting with a smile",
+   "Pose": "front three-quarter standing step, her right arm holding the open book at waist level, left palm lifted beside her shoulder to catch a falling snowflake; arms and shoulders clearly visible",
+   "Framing": "wide vertical event view, her full figure one third of frame height, falling snow from canopy, glowing stalls and fresh tracks establishing the cause and reaction",
+   "Outfit": "a saffron asymmetric quilted mini cape-dress with a deep folded neckline, fitted opaque bodice, bare upper arms, short layered hem above the knees, cream fleece ankle boots and aubergine fingerless mitts"
+  },
+  "free_prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Liu Biao of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — cultured caution, scholar's robes, a well-kept library behind her — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (sea green, river blue, ivory, copper trim and a touch of ink black). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a scholar's study stacked with bound bamboo slips — holds her keepsake in both hands in front of her; a lantern-lit old-town street at night — taps a tambourine against her hip; a whimsical night postal hall with brass pneumatic tubes — her courier tube has popped open too early and sent a small shower of blank envelopes into the air; an open-air commuter ferry deck under an overcast sky — she has secretly taken the last sesame bun from a picnic tin and is hiding it behind the folded blank envelope in her other hand; a Roman marble bath hall — chest-deep in the water; a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — sips a tall iced coffee in a clear cup with a straw through the straw; a neon-lit game arcade — standing; the upper balcony of a wooden pavilion with upturned eaves — lying on her front; a walk-in closet with open shelves — lying on her left side; a castle courtyard rose garden around a stone fountain — rests a red oil-paper umbrella open on her shoulder; a stage under a painted night sky of crystal stars — standing and leaning her upper body forward toward the camera from the hips; a mountain lodge with a front counter and a fireplace — holds her keepsake up beside her face; a hanfu photo studio with costume racks — standing close to a high shelf or line; a moonlit lotus pond with stepping stones and glowing fireflies — holds a wide-brimmed straw sun hat down on her head by the brim as the breeze tugs at it.\nPlace: a first-snow fair in an alpine village square at blue-hour dusk, a temporary book-swap canopy and warm stalls in the distance\nActivity: her cautious first step onto the fresh snow has triggered the canopy to shed a soft avalanche onto her open blank book; she freezes mid-step with a surprised laugh as the book catches a mound of snow, a distant stallkeeper reacting with a smile\nPose: front three-quarter standing step, her right arm holding the open book at waist level, left palm lifted beside her shoulder to catch a falling snowflake; arms and shoulders clearly visible\nFraming: wide vertical event view, her full figure one third of frame height, falling snow from canopy, glowing stalls and fresh tracks establishing the cause and reaction\nEvent (required — kind: a seasonal festivity of the year — blossom viewing, harvest day, a first-snow fair, summer night stalls (not a religious rite)): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react. Compose it wide enough that the event and the place read first — she takes up no more than about a third of the frame.\nEvent distance: wide as above, or close (chest-up, waist-up, face-only), cause and reaction in frame; contrast this set's other events.\nTime of day (fixed): dusk — blue hour, lights coming on — set your scene at this time.\nOutfit: a saffron asymmetric quilted mini cape-dress with a deep folded neckline, fitted opaque bodice, bare upper arms, short layered hem above the knees, cream fleece ankle boots and aubergine fingerless mitts (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: voluptuous, generously curved at bust, hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "qa": {
+  "reviewer": "sam-liubiao-7de8",
+  "image_sha256": "abaeafc3987702d3eb3dd967d115524f593338c227142f57ff2e54626f2b4a56",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "First-snow book-stall incident, falling snow and open book visible; figure larger than requested.",
+   "Approved world identity retained; no extra or disconnected primary-figure limbs observed."
+  ],
+  "cause": "Generated framing or accessory interpretation differs from requested scene; original preserved under project rules."
+ }
+}
