@@ -7,15 +7,21 @@
     "fantasy": 4,
     "mecha": 5
   },
-  "status": "blocked",
+  "status": "complete_assets",
   "completed_worlds": 3,
-  "generated_daily": 0,
-  "remaining_daily": 27,
-  "blocker": {
+  "generated_daily": 27,
+  "remaining_daily": 0,
+  "restart": "All 27 planned daily and own cuts generated; original selected worlds retained. Check automatic registration before marking claim complete.",
+  "resumed_by": "user requested continuation",
+  "qa_summary": {
+    "anatomy_issues": 0,
+    "composition_or_wardrobe_deviations": 9,
+    "regenerations": 0
+  },
+  "previous_blocker": {
     "type": "usage_limit_reached",
     "http_status": 429,
     "resets_at": 1796217070,
     "message": "image_gen usage limit reached before any daily image was generated"
-  },
-  "restart": "Use saved selected original PNGs and daily-jobs.json. Do not regenerate selected world images. Daily pack already filled for six free scenes."
+  }
 }
