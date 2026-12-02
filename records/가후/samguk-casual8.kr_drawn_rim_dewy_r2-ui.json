@@ -1,0 +1,142 @@
+{
+  "atelier": "samguk",
+  "card": "가후",
+  "faction": "wei",
+  "slot": "casual8",
+  "treeV": 2,
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "가후_samguk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "fantasy",
+    "place": "fx_marble_bath",
+    "ofam": "party",
+    "item": "pt_ruched_mini",
+    "posture": "stand_arch",
+    "support": "none",
+    "frame": "full_body",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "low",
+    "right": "hip",
+    "left": "down",
+    "use": "",
+    "legs": "pinup_knee",
+    "gaze": "camera",
+    "time": "lamplight",
+    "ofree": true,
+    "ofreeFamily": "roleplay",
+    "ofreeSitu": "free",
+    "ofreeRecent": "a starship data archive — kneeling on the ground; a night observatory under an open dome — standing at a work surface; a bumper-car arena under a ring of coloured bulb lights — holds a fluffy animal-ear headband up beside her cheek; a daytime indoor orbital harvest fair beneath a bright agricultural light dome — She raises a ceremonial bundle of glowing wheat so vigorously that its ribbon unspools and a dusting of harmless gold pollen falls over her; a nighttime orbital rescue training arena with empty escape pods behind a transparent observation wall — She has pulled the rescue-ring release so powerfully that three lightweight practice rings spring into the air around her; a futuristic spa of white curves and soft light — standing and leaning her upper body forward toward the camera from the hips; a private karaoke room with spinning coloured lights — holds a violin and its bow loosely at her side; a narrow crew sleeping berth of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a calm green river between wooded banks — seated low in the small boat; the curved black-tiled roof ridge of a great hall under a huge full moon — standing; a stage under a painted night sky of crystal stars — sitting on the ground; a traditional archery ground beside a temple wall — holds her keepsake up beside her face; a vast fantasy library of towering shelves — standing; a present-day museum gallery of Three Kingdoms relics — standing at a waist-high railing or sill",
+    "expr": "wink",
+    "preset": "pin_lookback_full",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": []
+  },
+  "file": "가후_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Jia Xu of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — cold, flawless calculation, never on the losing side, a serene poisonous smile — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (Prussian blue, black lacquer, ivory white, antique gold trim and a touch of plum wine, with small accents of blood crimson and black iron (Dong Zhuo), rust red and iron grey (Zhang Xiu)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a starship data archive — kneeling on the ground; a night observatory under an open dome — standing at a work surface; a bumper-car arena under a ring of coloured bulb lights — holds a fluffy animal-ear headband up beside her cheek; a daytime indoor orbital harvest fair beneath a bright agricultural light dome — She raises a ceremonial bundle of glowing wheat so vigorously that its ribbon unspools and a dusting of harmless gold pollen falls over her; a nighttime orbital rescue training arena with empty escape pods behind a transparent observation wall — She has pulled the rescue-ring release so powerfully that three lightweight practice rings spring into the air around her; a futuristic spa of white curves and soft light — standing and leaning her upper body forward toward the camera from the hips; a private karaoke room with spinning coloured lights — holds a violin and its bow loosely at her side; a narrow crew sleeping berth of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a calm green river between wooded banks — seated low in the small boat; the curved black-tiled roof ridge of a great hall under a huge full moon — standing; a stage under a painted night sky of crystal stars — sitting on the ground; a traditional archery ground beside a temple wall — holds her keepsake up beside her face; a vast fantasy library of towering shelves — standing; a present-day museum gallery of Three Kingdoms relics — standing at a waist-high railing or sill.\nPlace: an after-hours coastal planetarium demonstration stage at midnight, with a shallow model harbour and an enormous mechanical tide display\nActivity: Wearing an adult stage-navigator roleplay costume, she has predicted the artificial tide perfectly; a ring of model boats swings toward her and lifts the hem of her decorative split overskirt, revealing the fitted shorts beneath while she calmly catches the nearest boat by its rail.\nPose: She stands facing three-quarter front with a balanced stance. Her right arm reaches forward to catch a small model boat; her left hand holds the rail beside her hip. Each arm remains in front of the torso and connects naturally to its shoulder.\nFraming: A vertical full-body scene including her feet, the miniature harbour and the moving tide ring; her face stays visible from the front.\nOutfit family (required): role-play costume — any role-play costume outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTime of day (fixed): warm lamplight or candlelight indoors, the rest in shadow — set your scene at this time.\nOutfit: an adult stage-navigator roleplay outfit: a white high-cut sleeveless sailor bodysuit with a deep V neckline, fitted opaque shorts, a split translucent aqua overskirt and a small silver compass brooch; all intimate areas covered\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: voluptuous, generously curved at bust, hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-02",
+  "record": "records/가후/samguk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "가후",
+    "out": "casual",
+    "world": "samguk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 8,
+    "scenes": {
+      "가후": {
+        "era": "fantasy",
+        "place": "fx_marble_bath",
+        "ofam": "party",
+        "treeV": 2,
+        "prop": "",
+        "preset": "pin_lookback_full",
+        "use": "",
+        "posture": "stand_arch",
+        "support": "none",
+        "frame": "full_body",
+        "body": "rear_3q",
+        "head": "over_shoulder",
+        "camera": "low",
+        "right": "hip",
+        "left": "down",
+        "legs": "pinup_knee",
+        "gaze": "camera",
+        "item": "pt_ruched_mini",
+        "expr": "wink",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "ofree": true,
+        "time": "lamplight",
+        "ofreeFamily": "roleplay",
+        "ofreeSitu": "free",
+        "ofreeRecent": "a starship data archive — kneeling on the ground; a night observatory under an open dome — standing at a work surface; a bumper-car arena under a ring of coloured bulb lights — holds a fluffy animal-ear headband up beside her cheek; a daytime indoor orbital harvest fair beneath a bright agricultural light dome — She raises a ceremonial bundle of glowing wheat so vigorously that its ribbon unspools and a dusting of harmless gold pollen falls over her; a nighttime orbital rescue training arena with empty escape pods behind a transparent observation wall — She has pulled the rescue-ring release so powerfully that three lightweight practice rings spring into the air around her; a futuristic spa of white curves and soft light — standing and leaning her upper body forward toward the camera from the hips; a private karaoke room with spinning coloured lights — holds a violin and its bow loosely at her side; a narrow crew sleeping berth of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a calm green river between wooded banks — seated low in the small boat; the curved black-tiled roof ridge of a great hall under a huge full moon — standing; a stage under a painted night sky of crystal stars — sitting on the ground; a traditional archery ground beside a temple wall — holds her keepsake up beside her face; a vast fantasy library of towering shelves — standing; a present-day museum gallery of Three Kingdoms relics — standing at a waist-high railing or sill"
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "531efbd6c56d3074058dc2fcc68240fd64d0c205449050f6b5d425fea61a2346",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "0052f4957cbe609a907fe9d1f2e3c67b356636656a2ea78efde7e66f8dc27496",
+    "webp": {
+      "quality": 90,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "7b273281462be834e6c38c76dea9c78cd0014da69b94d2cf5bde6a7620ecf48e",
+    "retries": [],
+    "free_prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Jia Xu of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — cold, flawless calculation, never on the losing side, a serene poisonous smile — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (Prussian blue, black lacquer, ivory white, antique gold trim and a touch of plum wine, with small accents of blood crimson and black iron (Dong Zhuo), rust red and iron grey (Zhang Xiu)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a starship data archive — kneeling on the ground; a night observatory under an open dome — standing at a work surface; a bumper-car arena under a ring of coloured bulb lights — holds a fluffy animal-ear headband up beside her cheek; a daytime indoor orbital harvest fair beneath a bright agricultural light dome — She raises a ceremonial bundle of glowing wheat so vigorously that its ribbon unspools and a dusting of harmless gold pollen falls over her; a nighttime orbital rescue training arena with empty escape pods behind a transparent observation wall — She has pulled the rescue-ring release so powerfully that three lightweight practice rings spring into the air around her; a futuristic spa of white curves and soft light — standing and leaning her upper body forward toward the camera from the hips; a private karaoke room with spinning coloured lights — holds a violin and its bow loosely at her side; a narrow crew sleeping berth of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a calm green river between wooded banks — seated low in the small boat; the curved black-tiled roof ridge of a great hall under a huge full moon — standing; a stage under a painted night sky of crystal stars — sitting on the ground; a traditional archery ground beside a temple wall — holds her keepsake up beside her face; a vast fantasy library of towering shelves — standing; a present-day museum gallery of Three Kingdoms relics — standing at a waist-high railing or sill.\nPlace: an after-hours coastal planetarium demonstration stage at midnight, with a shallow model harbour and an enormous mechanical tide display\nActivity: Wearing an adult stage-navigator roleplay costume, she has predicted the artificial tide perfectly; a ring of model boats swings toward her and lifts the hem of her decorative split overskirt, revealing the fitted shorts beneath while she calmly catches the nearest boat by its rail.\nPose: She stands facing three-quarter front with a balanced stance. Her right arm reaches forward to catch a small model boat; her left hand holds the rail beside her hip. Each arm remains in front of the torso and connects naturally to its shoulder.\nFraming: A vertical full-body scene including her feet, the miniature harbour and the moving tide ring; her face stays visible from the front.\nOutfit family (required): role-play costume — any role-play costume outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTime of day (fixed): warm lamplight or candlelight indoors, the rest in shadow — set your scene at this time.\nOutfit: an adult stage-navigator roleplay outfit: a white high-cut sleeveless sailor bodysuit with a deep V neckline, fitted opaque shorts, a split translucent aqua overskirt and a small silver compass brooch; all intimate areas covered\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: voluptuous, generously curved at bust, hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+    "reference_variant": "ours2",
+    "source_png": "exec-be4fd786-68ae-4827-8cab-4aff9666870d.png",
+    "free_design": {
+      "Place": "an after-hours coastal planetarium demonstration stage at midnight, with a shallow model harbour and an enormous mechanical tide display",
+      "Activity": "Wearing an adult stage-navigator roleplay costume, she has predicted the artificial tide perfectly; a ring of model boats swings toward her and lifts the hem of her decorative split overskirt, revealing the fitted shorts beneath while she calmly catches the nearest boat by its rail.",
+      "Pose": "She stands facing three-quarter front with a balanced stance. Her right arm reaches forward to catch a small model boat; her left hand holds the rail beside her hip. Each arm remains in front of the torso and connects naturally to its shoulder.",
+      "Framing": "A vertical full-body scene including her feet, the miniature harbour and the moving tide ring; her face stays visible from the front.",
+      "Outfit": "an adult stage-navigator roleplay outfit: a white high-cut sleeveless sailor bodysuit with a deep V neckline, fitted opaque shorts, a split translucent aqua overskirt and a small silver compass brooch; all intimate areas covered"
+    }
+  },
+  "execution": "sam-jiaxu-0dbeb",
+  "imported": "2026-12-02",
+  "qa": {
+    "reviewer": "sam-jiaxu-0dbeb",
+    "image_sha256": "0052f4957cbe609a907fe9d1f2e3c67b356636656a2ea78efde7e66f8dc27496",
+    "passed": true,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "표준 크기 1024×1536, 참고 원본과 검수.",
+      "모형 항구와 배 잡기, 성인 항해사 역할극 의상 확인."
+    ],
+    "cause": ""
+  },
+  "acceptance": "user approval 2026-12-02; no arbitrary exposure-censorship regeneration",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  }
+}

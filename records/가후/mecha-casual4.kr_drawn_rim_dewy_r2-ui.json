@@ -1,0 +1,143 @@
+{
+  "atelier": "samguk",
+  "card": "가후",
+  "faction": "wei",
+  "slot": "casual4",
+  "treeV": 2,
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "가후_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "now",
+    "place": "heritage_archery",
+    "ofam": "winter_knit",
+    "item": "wk_cable_knit",
+    "posture": "reach_up",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "over_shoulder",
+    "camera": "high",
+    "right": "reach_high",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "camera",
+    "time": "morning",
+    "ofree": true,
+    "ofreeFamily": "swimwear",
+    "ofreeSitu": "free",
+    "ofreeRecent": "a starship data archive — kneeling on the ground; a night observatory under an open dome — standing at a work surface; a bumper-car arena under a ring of coloured bulb lights — holds a fluffy animal-ear headband up beside her cheek; a daytime indoor orbital harvest fair beneath a bright agricultural light dome — She raises a ceremonial bundle of glowing wheat so vigorously that its ribbon unspools and a dusting of harmless gold pollen falls over her; a nighttime orbital rescue training arena with empty escape pods behind a transparent observation wall — She has pulled the rescue-ring release so powerfully that three lightweight practice rings spring into the air around her; a futuristic spa of white curves and soft light — standing and leaning her upper body forward toward the camera from the hips; a private karaoke room with spinning coloured lights — holds a violin and its bow loosely at her side; a narrow crew sleeping berth of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a retro-futurist home of rounded chrome appliances and soft panels — standing; a pilot ready room — standing close to a high shelf or line; a cinema lobby with a popcorn counter — standing at a waist-high railing or sill; a small mountain-path shrine at the Slope of the Fallen Phoenix — carries her keepsake low at her side; a chandelier ballroom at a masquerade — standing; terraced tea fields on a misty Sichuan hillside — sitting on the ground",
+    "expr": "amused",
+    "preset": "shelf_high_look",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": []
+  },
+  "file": "가후_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Jia Xu of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — cold, flawless calculation, never on the losing side, a serene poisonous smile — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (Prussian blue, black lacquer, ivory white, antique gold trim and a touch of plum wine, with small accents of blood crimson and black iron (Dong Zhuo), rust red and iron grey (Zhang Xiu)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a starship data archive — kneeling on the ground; a night observatory under an open dome — standing at a work surface; a bumper-car arena under a ring of coloured bulb lights — holds a fluffy animal-ear headband up beside her cheek; a daytime indoor orbital harvest fair beneath a bright agricultural light dome — She raises a ceremonial bundle of glowing wheat so vigorously that its ribbon unspools and a dusting of harmless gold pollen falls over her; a nighttime orbital rescue training arena with empty escape pods behind a transparent observation wall — She has pulled the rescue-ring release so powerfully that three lightweight practice rings spring into the air around her; a futuristic spa of white curves and soft light — standing and leaning her upper body forward toward the camera from the hips; a private karaoke room with spinning coloured lights — holds a violin and its bow loosely at her side; a narrow crew sleeping berth of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a retro-futurist home of rounded chrome appliances and soft panels — standing; a pilot ready room — standing close to a high shelf or line; a cinema lobby with a popcorn counter — standing at a waist-high railing or sill; a small mountain-path shrine at the Slope of the Fallen Phoenix — carries her keepsake low at her side; a chandelier ballroom at a masquerade — standing; terraced tea fields on a misty Sichuan hillside — sitting on the ground.\nPlace: an orbital hotel swimming lagoon under an artificial sunrise, empty white diving platforms curving over still blue water\nActivity: She has calculated the exact moment when the station rotates into sunrise; a maintenance air jet inflates her short translucent swim cape into a sail while her fitted swimwear stays secure, and she grips its two corners with calm amusement.\nPose: She stands balanced three-quarter front on a dry platform. Her right and left arms each extend forward to grip the matching cape corner; neither arm crosses behind her body or head.\nFraming: A vertical full-body composition with both feet on the dry platform, the inflated cape, the curved lagoon and the sunrise window visible.\nOutfit family (required): swimwear — any swimwear outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTime of day (fixed): early morning — low clean light, long soft shadows — set your scene at this time.\nOutfit: a cobalt-blue and neon-lime athletic two-piece swimsuit with a high-neck keyhole crop top, high-cut opaque bottoms and a short translucent white cape clipped at the collarbones; intimate areas securely covered\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: voluptuous, generously curved at bust, hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-02",
+  "record": "records/가후/mecha-casual4.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "가후",
+    "out": "casual",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 4,
+    "scenes": {
+      "가후": {
+        "era": "now",
+        "place": "heritage_archery",
+        "ofam": "winter_knit",
+        "treeV": 2,
+        "prop": "",
+        "preset": "shelf_high_look",
+        "use": "",
+        "posture": "reach_up",
+        "support": "none",
+        "frame": "three_quarter",
+        "body": "side",
+        "head": "over_shoulder",
+        "camera": "high",
+        "right": "reach_high",
+        "left": "natural",
+        "legs": "",
+        "gaze": "camera",
+        "item": "wk_cable_knit",
+        "expr": "amused",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "ofree": true,
+        "time": "morning",
+        "ofreeFamily": "swimwear",
+        "ofreeSitu": "free",
+        "ofreeRecent": "a starship data archive — kneeling on the ground; a night observatory under an open dome — standing at a work surface; a bumper-car arena under a ring of coloured bulb lights — holds a fluffy animal-ear headband up beside her cheek; a daytime indoor orbital harvest fair beneath a bright agricultural light dome — She raises a ceremonial bundle of glowing wheat so vigorously that its ribbon unspools and a dusting of harmless gold pollen falls over her; a nighttime orbital rescue training arena with empty escape pods behind a transparent observation wall — She has pulled the rescue-ring release so powerfully that three lightweight practice rings spring into the air around her; a futuristic spa of white curves and soft light — standing and leaning her upper body forward toward the camera from the hips; a private karaoke room with spinning coloured lights — holds a violin and its bow loosely at her side; a narrow crew sleeping berth of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a retro-futurist home of rounded chrome appliances and soft panels — standing; a pilot ready room — standing close to a high shelf or line; a cinema lobby with a popcorn counter — standing at a waist-high railing or sill; a small mountain-path shrine at the Slope of the Fallen Phoenix — carries her keepsake low at her side; a chandelier ballroom at a masquerade — standing; terraced tea fields on a misty Sichuan hillside — sitting on the ground"
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "31fe323eec90fed1e609045ca0a638dba9395cb3b6df8ffd1f9ccdb99d56689a",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "28a90dc0ba21a1e52ce5f7940d3331e94193f117c245ea52c168b2b6db65ad19",
+    "webp": {
+      "quality": 90,
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "fd1a663bd5683ec714a5b37b3e8c03489a9c3ddf2646c00a9a2b388fb113347e",
+    "retries": [],
+    "free_prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Jia Xu of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — cold, flawless calculation, never on the losing side, a serene poisonous smile — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (Prussian blue, black lacquer, ivory white, antique gold trim and a touch of plum wine, with small accents of blood crimson and black iron (Dong Zhuo), rust red and iron grey (Zhang Xiu)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a starship data archive — kneeling on the ground; a night observatory under an open dome — standing at a work surface; a bumper-car arena under a ring of coloured bulb lights — holds a fluffy animal-ear headband up beside her cheek; a daytime indoor orbital harvest fair beneath a bright agricultural light dome — She raises a ceremonial bundle of glowing wheat so vigorously that its ribbon unspools and a dusting of harmless gold pollen falls over her; a nighttime orbital rescue training arena with empty escape pods behind a transparent observation wall — She has pulled the rescue-ring release so powerfully that three lightweight practice rings spring into the air around her; a futuristic spa of white curves and soft light — standing and leaning her upper body forward toward the camera from the hips; a private karaoke room with spinning coloured lights — holds a violin and its bow loosely at her side; a narrow crew sleeping berth of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a retro-futurist home of rounded chrome appliances and soft panels — standing; a pilot ready room — standing close to a high shelf or line; a cinema lobby with a popcorn counter — standing at a waist-high railing or sill; a small mountain-path shrine at the Slope of the Fallen Phoenix — carries her keepsake low at her side; a chandelier ballroom at a masquerade — standing; terraced tea fields on a misty Sichuan hillside — sitting on the ground.\nPlace: an orbital hotel swimming lagoon under an artificial sunrise, empty white diving platforms curving over still blue water\nActivity: She has calculated the exact moment when the station rotates into sunrise; a maintenance air jet inflates her short translucent swim cape into a sail while her fitted swimwear stays secure, and she grips its two corners with calm amusement.\nPose: She stands balanced three-quarter front on a dry platform. Her right and left arms each extend forward to grip the matching cape corner; neither arm crosses behind her body or head.\nFraming: A vertical full-body composition with both feet on the dry platform, the inflated cape, the curved lagoon and the sunrise window visible.\nOutfit family (required): swimwear — any swimwear outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTime of day (fixed): early morning — low clean light, long soft shadows — set your scene at this time.\nOutfit: a cobalt-blue and neon-lime athletic two-piece swimsuit with a high-neck keyhole crop top, high-cut opaque bottoms and a short translucent white cape clipped at the collarbones; intimate areas securely covered\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: voluptuous, generously curved at bust, hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+    "reference_variant": "ours2",
+    "source_png": "exec-9fbfee84-08c9-42b5-a6f2-75bccd20caa8.png",
+    "free_design": {
+      "Place": "an orbital hotel swimming lagoon under an artificial sunrise, empty white diving platforms curving over still blue water",
+      "Activity": "She has calculated the exact moment when the station rotates into sunrise; a maintenance air jet inflates her short translucent swim cape into a sail while her fitted swimwear stays secure, and she grips its two corners with calm amusement.",
+      "Pose": "She stands balanced three-quarter front on a dry platform. Her right and left arms each extend forward to grip the matching cape corner; neither arm crosses behind her body or head.",
+      "Framing": "A vertical full-body composition with both feet on the dry platform, the inflated cape, the curved lagoon and the sunrise window visible.",
+      "Outfit": "a cobalt-blue and neon-lime athletic two-piece swimsuit with a high-neck keyhole crop top, high-cut opaque bottoms and a short translucent white cape clipped at the collarbones; intimate areas securely covered"
+    }
+  },
+  "execution": "sam-jiaxu-0dbeb",
+  "imported": "2026-12-02",
+  "qa": {
+    "reviewer": "sam-jiaxu-0dbeb",
+    "image_sha256": "28a90dc0ba21a1e52ce5f7940d3331e94193f117c245ea52c168b2b6db65ad19",
+    "passed": false,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "표준 크기 1024×1536, 참고 원본과 검수.",
+      "궤도 수영장의 수영복·망토를 양손으로 펴는 장면 확인.",
+      "기준 머리와 눈색이 일부 달라짐."
+    ],
+    "cause": "생성 결과의 구도·동작·헤어 또는 의상 차이 — 원문 프롬프트는 유지함."
+  },
+  "acceptance": "user approval 2026-12-02; no arbitrary exposure-censorship regeneration",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  }
+}

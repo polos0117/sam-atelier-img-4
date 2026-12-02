@@ -1,0 +1,127 @@
+{
+  "atelier": "samguk",
+  "card": "가후",
+  "faction": "wei",
+  "role": "strategist",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "notes": {},
+  "look": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+  },
+  "design": {
+    "face": {
+      "eye_color": "leaf_green",
+      "impression": "androgynous",
+      "expr": "cold_smile",
+      "skin_tone": "honey_tan",
+      "age": "early_30s",
+      "eye_size": "medium",
+      "eye_tilt": "up",
+      "mark": "red_lip",
+      "brows": "angled_sharp",
+      "nose": "aquiline",
+      "lips": "downturned",
+      "face_shape": "oval",
+      "eyes": "almond_wide",
+      "eye_spacing": "close",
+      "eye_detail": "long_lashes",
+      "cheeks": "lean"
+    },
+    "silhouette": {
+      "body": "voluptuous",
+      "hair_color": "cyan",
+      "hair": "side_swept",
+      "bangs": "side_locks",
+      "parting": "none"
+    },
+    "sil": "priestess",
+    "outfit_detail": [
+      "thigh_boots",
+      "fur_fold_collar"
+    ]
+  },
+  "shot": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+  },
+  "file": "가후_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "prompt": "A full-body character image, vertical 2:3 (1024×1536): Jia Xu of the Romance of the Three Kingdoms, reimagined as an adult woman — the strategist who crossed the age of chaos by calculation alone.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a striking androgynous handsomeness; light honey-beige skin; smooth oval face with a gently tapered chin, lean cheeks with a slight hollow beneath the cheekbones; long almond-shaped eyes, outer eye corners lifted, close-set eyes, long, thick lashes; sharply angled brows with a high peak; an aquiline nose with a visibly curved bridge; lips with softly downturned corners; leaf-green eyes; a soft rose-red tint on the lips.\nBody and hair: voluptuous, generously curved at bust, hips and thighs build; long side-swept hair with no bangs, long face-framing side locks and no visible parting; bright cyan hair.\nExpression: a faint cool smile, calm composed eyes, subtle and relaxed.\nLegend, carried in her design and bearing: cold, flawless calculation, never on the losing side, a serene poisonous smile.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: an archmage-strategist's robes — layered robes with runic embroidery, a high collar, a circlet, a staff or a grimoire, star-chart motifs. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a floor-length priestly vestment with gold-trimmed stoles and a tall head ornament — a long, devout silhouette. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: thigh-high leather boots; a folded fur collar.\nColours: Prussian blue, black lacquer, ivory white, antique gold trim and a touch of plum wine, with small accents of blood crimson and black iron (Dong Zhuo), rust red and iron grey (Zhang Xiu).\nSignature item: an abacus of black beads, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a stern northern empire of medieval high fantasy: black-stone citadels with blue banners, iron-shod heavy cavalry, snowy plains and pine forests, a court ruled by strict law, cold blue sigil-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-02",
+  "variant": 2,
+  "record": "records/가후/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "가후",
+    "out": "world",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {
+      "가후|fantasy": {}
+    },
+    "looks": {
+      "가후|fantasy": {
+        "params": {},
+        "faceDesignOn": true,
+        "silhouetteOn": true,
+        "exposure": "bold"
+      }
+    },
+    "shots": {
+      "가후|fantasy": {
+        "scene": "",
+        "time": "",
+        "pose": "",
+        "expr": "",
+        "frame": ""
+      }
+    },
+    "walked": {},
+    "casualN": 1,
+    "scenes": {}
+  },
+  "execution": "sam-jiaxu-0dbeb",
+  "imported": "2026-12-02",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/generations",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "ce4f488da2279d3559480c47ed41104c5965013e1668703d14fc29523d32935a",
+    "prompt_sha256": "eabb27e91a4c6cd41db0ddeb0fa2dced767111fcd545cc74f14a15a0e0980958",
+    "variant": "ours2",
+    "prompt_form": "en-prompt",
+    "free_prompt": null,
+    "webp": {
+      "quality": 90
+    },
+    "retries": [],
+    "selected_number": 3
+  },
+  "qa": {
+    "reviewer": "sam-jiaxu-0dbeb",
+    "passed": true,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "1024×1536, 전신과 두 발이 프레임 안에 있음.",
+      "검은 주판을 든 성인 여성 캐릭터, 세계별 의상과 배경 확인.",
+      "판타지 주판에 동물 문장 장식이 있음. 살아 있는 별도 생물은 아님."
+    ]
+  },
+  "review": {
+    "reviewed": true,
+    "by": "user",
+    "result": "selected",
+    "selection": 3
+  },
+  "acceptance": "user selection 2026-12-02: 3,3,4; final upload authorized"
+}
