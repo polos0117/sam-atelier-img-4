@@ -1,0 +1,398 @@
+{
+ "card": "강유",
+ "world": "samguk",
+ "seed": 333521948,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:the_king_of_fighters_2002/faithful · situ:wet · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/325883cf11d8/usage-index/sam-atelier-img,/workspace/scratch/325883cf11d8/usage-index/sam-atelier-img-2,/workspace/scratch/325883cf11d8/usage-index/sam-atelier-img-3,/workspace/scratch/325883cf11d8/usage-index/sam-atelier-img-4",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "waterpark_wave",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_wave",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_sculpt_ruffle_wave",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "light_wash",
+   "time": "neon",
+   "spot": "right_third",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "material": "glossy_swim",
+    "layer": "sheer_robe",
+    "acc": "hair_ribbon",
+    "pattern": "gradient"
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_cliff_pavilion",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wx_inn",
+   "use": "bowl_drink",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dt_wrap_crop",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "rose_gold",
+   "event": "qt_cup_slide",
+   "time": "golden",
+   "light": "dappled",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "material": "leather",
+    "layer": "cardigan",
+    "acc": "choker",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "gc_faithful",
+   "cosplay": {
+    "game": "the_king_of_fighters_2002",
+    "character": "Chang Koehan",
+    "cut": "faithful",
+    "round": 1,
+    "source": "game"
+   },
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "g_jiangwei_ninth",
+   "time": "night",
+   "spot": "low_small",
+   "depth": "deep",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_sequin_mini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "ink_teal",
+   "situ": "wet",
+   "time": "noon",
+   "turn": "front",
+   "ostyle": {
+    "fit": "bodycon"
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_calligraphy",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_vest_suit",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "encounter",
+   "time": "day_indoor",
+   "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a bright community kitchen beneath cool white overhead lamps — Her confident pancake flip has launched the pancake too high; an outdoor night swimming pool lit by underwater amber lamps — She has just tossed a pool ring cleanly over a floating peg and leans back proudly as the returning ring pulls the side drape of her swimsuit taut; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; a water park wave pool — standing balanced on her board; a small open pavilion with upturned eaves perched on a sheer mountain cliff above a sea of clouds — raises a coarse earthenware wine bowl to her lips; a stage under a painted night sky of crystal stars — sitting on the ground; a retro-futurist home of rounded chrome appliances and soft panels — standing and leaning her upper body forward toward the camera from the hips; an escape room dressed as an old study — standing; a traditional archery ground beside a temple wall — standing close to a high shelf or line",
+   "often": [
+    "missed"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vside_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "v_side",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_varsity",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "fluorescent",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "earrings",
+    "pattern": "check"
+   },
+   "moment": "crumb_lip",
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 바로 · 예의 바른 웃음",
+    "en": "she looks straight into the lens with her chin level and a small polite smile, her shoulders square",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_archery",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_vest_suit",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dawn",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a bright community kitchen beneath cool white overhead lamps — Her confident pancake flip has launched the pancake too high; an outdoor night swimming pool lit by underwater amber lamps — She has just tossed a pool ring cleanly over a floating peg and leans back proudly as the returning ring pulls the side drape of her swimsuit taut; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; a water park wave pool — standing balanced on her board; a small open pavilion with upturned eaves perched on a sheer mountain cliff above a sea of clouds — raises a coarse earthenware wine bowl to her lips; a stage under a painted night sky of crystal stars — sitting on the ground; a retro-futurist home of rounded chrome appliances and soft panels — standing and leaning her upper body forward toward the camera from the hips; an escape room dressed as an old study — standing; a traditional archery ground beside a temple wall — standing close to a high shelf or line",
+   "often": [
+    "missed"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_archery",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_rear",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "down",
+   "item": "od_rain_poncho",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "soft_grey",
+   "time": "overcast",
+   "weather": "autumn",
+   "light": "back",
+   "ostyle": {
+    "material": "corduroy",
+    "wear": "cuffed",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "earnest.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "목록 들고 한 줄씩",
+    "en": "she checks a written list held in her left hand, her shoulders squared and her head bent to it line by line",
+    "expr": "focused"
+   }
+  }
+ ]
+}
