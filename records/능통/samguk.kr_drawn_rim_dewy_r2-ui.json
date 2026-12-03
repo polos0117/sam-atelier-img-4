@@ -1,0 +1,127 @@
+{
+ "atelier": "samguk",
+ "card": "능통",
+ "faction": "wu",
+ "role": "general",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "obsidian",
+   "impression": "rugged",
+   "expr": "mildly_annoyed",
+   "skin_tone": "warm_beige",
+   "age": "mid_20s",
+   "eye_size": "large",
+   "eye_tilt": "down",
+   "mark": "gloss",
+   "brows": "high_arched",
+   "nose": "petite_straight",
+   "lips": "heart_full",
+   "face_shape": "diamond",
+   "eyes": "round_large",
+   "eye_detail": "long_lashes"
+  },
+  "silhouette": {
+   "body": "hourglass",
+   "hair_color": "snow_white",
+   "hair": "lion_mane",
+   "bangs": "asymmetric",
+   "hair_length": "waist",
+   "parting": "deep_side"
+  },
+  "sil": "back_banners",
+  "outfit_detail": [
+   "scale_mantlet",
+   "armored_tassets"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "능통_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Ling Tong of the Romance of the Three Kingdoms, reimagined as an adult woman — the young general who fought beside her father's killer.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a rugged, tough, outdoorsy look; warm beige skin; diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin; large eyes — round, open eyes, outer eye corners turned down, long, thick lashes; gracefully arched brows; petite straight nose; full, plush heart-shaped lips; near-black obsidian eyes; glossy nude lips.\nBody and hair: hourglass-figured — full bust and hips, distinctly narrow-waisted build; a huge mane of voluminous curls, falling to the waist with asymmetric bangs and a deep side parting; snow-white hair.\nLegend, carried in her design and bearing: burning pride, three-section staff, youthful grace.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Three Kingdoms war general's armor — lamellar scale armor laced over a silk battle robe, beast-head shoulder guards, a plumed helmet or a war headband, a long war cape, her weapon at hand. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: light lamellar armor with four small triangular war pennants on short poles mounted at her back, fanning up above her shoulders — the pennants make the shape. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: a bronze-scale shoulder mantlet; lamellar hip tassets.\nColours: deep madder red, river teal, black lacquer, copper trim and a touch of rust brown.\nSignature item: a three-section staff. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Eastern Wu along the Yangtze, around 200–280 AD: the river capital Jianye, great war junks with crimson sails, river fortresses, southern rain and lotus marshes, the fire ships of the Red Cliffs.\nPose: standing in a forward lunge with her shoulders thrust ahead, her weapon raised high, ready to swing, her other hand clenched into a fist.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 吳 or 凌, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-03",
+ "variant": 2,
+ "record": "records/능통/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "능통",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "능통|samguk": {}
+  },
+  "looks": {
+   "능통|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "능통|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "execution": "lingtong-765b",
+ "imported": "2026-12-03",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected",
+  "selection": 3
+ },
+ "acceptance": "user selected 3,1,5; commit and normal main update authorized",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "89c8d79a1914302ff99d5d3562c1e75366400e0dcf2d5cbfa16a21b980f4d9f0",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "variant": "ours2",
+  "design": "ours",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "b841f313f214a637b1d11b996d830053191b0a88cbf4b638d9ec3b01f63a3d75",
+  "free_prompt": null,
+  "selection": 3
+ },
+ "qa": {
+  "reviewer": "gpt-session",
+  "image_sha256": "89c8d79a1914302ff99d5d3562c1e75366400e0dcf2d5cbfa16a21b980f4d9f0",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "One adult woman; two connected arms and legs, both feet inside frame.",
+   "Selected by user. Three-section staff is rendered as a connected rigid pole / polearm rather than clearly articulated three segments. Preserved as generated."
+  ]
+ }
+}
