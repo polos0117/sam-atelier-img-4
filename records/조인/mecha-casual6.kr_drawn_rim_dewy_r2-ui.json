@@ -1,0 +1,140 @@
+{
+  "atelier": "samguk",
+  "card": "조인",
+  "faction": "wei",
+  "slot": "casual6",
+  "treeV": 2,
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "조인_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "era": "heritage",
+    "place": "heritage_gate_stairs",
+    "ofam": "streetwear",
+    "item": "sw_harness_shirt",
+    "posture": "half_kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "use": "sung_puton",
+    "legs": "",
+    "gaze": "",
+    "time": "dawn",
+    "ofree": true,
+    "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a bright community kitchen beneath cool white overhead lamps — Her confident pancake flip has launched the pancake too high; an outdoor night swimming pool lit by underwater amber lamps — She has just tossed a pool ring cleanly over a floating peg and leans back proudly as the returning ring pulls the side drape of her swimsuit taut; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; a small mountain-path shrine at the Slope of the Fallen Phoenix — standing with her back gently arched and her weight shifted onto one hip; the open palm of a towering giant mecha kneeling in its hangar — perched on a ledge or edge; an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge; a floating sky garden of hanging vines and flowering terraces above the clouds — standing and leaning her upper body forward toward the camera from the hips; a deep indoor diving pool with a large glass observation window set into its side wall — swimming breaststroke; a beach club of white daybeds and parasols on the sand — glides a slim tube of deep-red lipstick slowly across her lower lip",
+    "often": [
+      "missed"
+    ],
+    "expr": "gentle",
+    "preset": "half_kneel_both",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "calm",
+      "second": "tenacious"
+    }
+  },
+  "file": "조인_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Cao Ren of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — immovable defense, heavy layered armor, a calm commander behind a shield wall — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (dusk cobalt, black lacquer, ivory white, rose gold trim and a touch of ash grey). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a great iron tower shield) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a bright community kitchen beneath cool white overhead lamps — Her confident pancake flip has launched the pancake too high; an outdoor night swimming pool lit by underwater amber lamps — She has just tossed a pool ring cleanly over a floating peg and leans back proudly as the returning ring pulls the side drape of her swimsuit taut; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; a small mountain-path shrine at the Slope of the Fallen Phoenix — standing with her back gently arched and her weight shifted onto one hip; the open palm of a towering giant mecha kneeling in its hangar — perched on a ledge or edge; an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge; a floating sky garden of hanging vines and flowering terraces above the clouds — standing and leaning her upper body forward toward the camera from the hips; a deep indoor diving pool with a large glass observation window set into its side wall — swimming breaststroke; a beach club of white daybeds and parasols on the sand — glides a slim tube of deep-red lipstick slowly across her lower lip.\nUsed often lately in this atelier — pick something else: missed departures.\nPlace: …\nActivity: …\nPose: …\nFraming: …\nTemperament: calm, with a streak of tenacious — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): dawn — the first pale light, cool and quiet, the sky just turning — set your scene at this time.\nOutfit: … (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: strong and broad-shouldered with firm muscle, yet full-busted with wide rounded hips and a defined waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-03",
+  "record": "records/조인/mecha-casual6.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "조인",
+    "out": "casual",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 6,
+    "scenes": {
+      "조인": {
+        "era": "heritage",
+        "place": "heritage_gate_stairs",
+        "ofam": "streetwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "half_kneel_both",
+        "use": "sung_puton",
+        "posture": "half_kneel",
+        "support": "none",
+        "frame": "three_quarter",
+        "body": "front_3q",
+        "head": "tilt",
+        "camera": "eye",
+        "right": "prop",
+        "left": "prop",
+        "legs": "",
+        "gaze": "",
+        "item": "sw_harness_shirt",
+        "expr": "gentle",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "ofree": true,
+        "time": "dawn",
+        "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a bright community kitchen beneath cool white overhead lamps — Her confident pancake flip has launched the pancake too high; an outdoor night swimming pool lit by underwater amber lamps — She has just tossed a pool ring cleanly over a floating peg and leans back proudly as the returning ring pulls the side drape of her swimsuit taut; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; a small mountain-path shrine at the Slope of the Fallen Phoenix — standing with her back gently arched and her weight shifted onto one hip; the open palm of a towering giant mecha kneeling in its hangar — perched on a ledge or edge; an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge; a floating sky garden of hanging vines and flowering terraces above the clouds — standing and leaning her upper body forward toward the camera from the hips; a deep indoor diving pool with a large glass observation window set into its side wall — swimming breaststroke; a beach club of white daybeds and parasols on the sand — glides a slim tube of deep-red lipstick slowly across her lower lip",
+        "often": [
+          "missed"
+        ],
+        "temper": {
+          "base": "calm",
+          "second": "tenacious"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "6e5af37bc22468727da9069924b02e7b2627f8ede5884d5050a7251bc86f59ee",
+    "ref_sha256": "9c227eddde7197e6790cfa1bdd1e5687e9726f3f397a06cc6c0aef608a21cc6e",
+    "prompt_form": "en-prompt",
+    "prompt_sha256": "e599acc34fb2305bfd157ef56e4c2450befc650fe5ae34390b6d27ba5b7251b8",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "retries": [],
+    "free_prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Cao Ren of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — immovable defense, heavy layered armor, a calm commander behind a shield wall — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (dusk cobalt, black lacquer, ivory white, rose gold trim and a touch of ash grey). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a great iron tower shield) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a bright community kitchen beneath cool white overhead lamps — Her confident pancake flip has launched the pancake too high; an outdoor night swimming pool lit by underwater amber lamps — She has just tossed a pool ring cleanly over a floating peg and leans back proudly as the returning ring pulls the side drape of her swimsuit taut; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; a small mountain-path shrine at the Slope of the Fallen Phoenix — standing with her back gently arched and her weight shifted onto one hip; the open palm of a towering giant mecha kneeling in its hangar — perched on a ledge or edge; an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge; a floating sky garden of hanging vines and flowering terraces above the clouds — standing and leaning her upper body forward toward the camera from the hips; a deep indoor diving pool with a large glass observation window set into its side wall — swimming breaststroke; a beach club of white daybeds and parasols on the sand — glides a slim tube of deep-red lipstick slowly across her lower lip.\nUsed often lately in this atelier — pick something else: missed departures.\nPlace: a quiet cliffside hammock garden at first dawn, pale lilac sea mist below and an empty breakfast basket beside her\nActivity: she has claimed the most sheltered hammock and refuses to give up its warm spot, using her heel against its low wooden support to stop the hammock turning while she watches the sunrise\nPose: reclining diagonally in the net hammock, face toward the camera in three-quarter view; right forearm rests across her abdomen with the right hand loosely holding a folded napkin, left arm relaxed along the hammock edge with left fingers visible on the rope, no arm behind her head or trapped beneath her\nFraming: a vertical full seated-reclining view including head, both hands, hammock support and both feet within margins, morning horizon visible above her shoulder\nTemperament: calm, with a streak of tenacious — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): dawn — the first pale light, cool and quiet, the sky just turning — set your scene at this time.\nOutfit: a coral-apricot openwork crochet capelet over an opaque butter-cream sculpted crop top and tailored teal petal shorts, simple soft slip-on shoes; the capelet has a triangular collar opening and the shorts have overlapping petal panels rather than a catalog outfit (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: strong and broad-shouldered with firm muscle, yet full-busted with wide rounded hips and a defined waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+    "free_design": "Place: a quiet cliffside hammock garden at first dawn, pale lilac sea mist below and an empty breakfast basket beside her\nActivity: she has claimed the most sheltered hammock and refuses to give up its warm spot, using her heel against its low wooden support to stop the hammock turning while she watches the sunrise\nPose: reclining diagonally in the net hammock, face toward the camera in three-quarter view; right forearm rests across her abdomen with the right hand loosely holding a folded napkin, left arm relaxed along the hammock edge with left fingers visible on the rope, no arm behind her head or trapped beneath her\nFraming: a vertical full seated-reclining view including head, both hands, hammock support and both feet within margins, morning horizon visible above her shoulder\nOutfit: a coral-apricot openwork crochet capelet over an opaque butter-cream sculpted crop top and tailored teal petal shorts, simple soft slip-on shoes; the capelet has a triangular collar opening and the shorts have overlapping petal panels rather than a catalog outfit"
+  },
+  "execution": "sam-caoren-3258-20261203",
+  "imported": "2026-12-04",
+  "qa": {
+    "reviewer": "Codex",
+    "image_sha256": "6e5af37bc22468727da9069924b02e7b2627f8ede5884d5050a7251bc86f59ee",
+    "passed": false,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "새벽 해먹 휴식·양손과 양발·냅킨·나무 받침을 확인. 예정한 절벽 바닷가보다 공중 정원 풍경으로 구현됨."
+    ],
+    "cause": "생성 장면·자세의 편차. 원본 보존."
+  },
+  "acceptance": "사용자 세계컷 선택 1 6 2 및 완료 후 일반 main 반영 사전 승인",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  }
+}

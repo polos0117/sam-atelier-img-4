@@ -1,0 +1,388 @@
+{
+ "card": "조인",
+ "world": "fantasy",
+ "seed": 332325317,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:evangelion/cutout_dress · situ:undone · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/325883cf11d8/usage-index/sam-atelier-img,/workspace/scratch/325883cf11d8/usage-index/sam-atelier-img-2,/workspace/scratch/325883cf11d8/usage-index/sam-atelier-img-3,/workspace/scratch/325883cf11d8/usage-index/sam-atelier-img-4",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_redcliff",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_strap",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "strap_slip",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_sculpt_panel",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "gingham",
+   "time": "dawn",
+   "weather": "fog",
+   "turn": "left",
+   "ostyle": {
+    "layer": "boyfriend_shirt",
+    "acc": "hair_clip",
+    "pattern": "animal"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "calm.camera.4+tenacious.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄 · 쥔 것을 하얗게 움켜쥠",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried; her left hand keeps a white-knuckled grip on what she was holding",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_moon_glade",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ba_hammam_set",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "topaz",
+   "event": "fam_ba_turban_slip",
+   "time": "night",
+   "hair": "down",
+   "turn": "front",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_cutout_dress",
+   "cosplay": {
+    "game": "evangelion",
+    "character": "Misato Katsuragi",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime"
+   },
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "g_caoren_rescue",
+   "time": "forenoon",
+   "light": "dappled",
+   "spot": "right_third",
+   "view": "foreground",
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "amuse_carousel",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_low",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "edge_brace",
+   "left": "natural",
+   "legs": "dangle",
+   "gaze": "camera",
+   "item": "sw_varsity",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "undone",
+   "time": "neon",
+   "light": "side",
+   "spot": "left_third",
+   "turn": "right",
+   "ostyle": {
+    "wear": "layer_peek",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "calm.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 반듯이 · 고요",
+    "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "water_dive_pool",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_close",
+   "use": "",
+   "posture": "swim",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_harness_shirt",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "work_moment",
+   "time": "day_indoor",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a bright community kitchen beneath cool white overhead lamps — Her confident pancake flip has launched the pancake too high; an outdoor night swimming pool lit by underwater amber lamps — She has just tossed a pool ring cleanly over a floating peg and leans back proudly as the returning ring pulls the side drape of her swimsuit taut; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; the riverside park at the Red Cliffs on the Yangtze — standing with her back gently arched and her weight shifted onto one hip; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — lying on her front; a university festival lane of booths under bunting and paper lanterns — standing close to a high shelf or line; an amusement-park carousel at rest — perched on a ledge or edge; a night observatory under an open dome — standing; a mirrored labyrinth of endless reflections and soft coloured light — standing",
+   "often": [
+    "missed"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_observatory",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "hw2_dark_angel_jumpsuit",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "lamplight",
+   "light": "low_warm",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "calm.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개만 돌려 소란을 봄",
+    "en": "she has turned her head to watch the bustle with her chin level, her right hand resting still on her bag, nothing about her hurried",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 7,
+   "era": "nation",
+   "place": "nation_platform",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rs_tiered_maxi",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a bright community kitchen beneath cool white overhead lamps — Her confident pancake flip has launched the pancake too high; an outdoor night swimming pool lit by underwater amber lamps — She has just tossed a pool ring cleanly over a floating peg and leans back proudly as the returning ring pulls the side drape of her swimsuit taut; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; the riverside park at the Red Cliffs on the Yangtze — standing with her back gently arched and her weight shifted onto one hip; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — lying on her front; a university festival lane of booths under bunting and paper lanterns — standing close to a high shelf or line; an amusement-park carousel at rest — perched on a ledge or edge; a night observatory under an open dome — standing; a mirrored labyrinth of endless reflections and soft coloured light — standing",
+   "often": [
+    "missed"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ed_pleat_column",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "midnight_navy",
+   "time": "day_indoor",
+   "light": "top",
+   "turn": "front",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "calm.camera.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "미동 없이 브이 · 어깨 수평",
+    "en": "she holds perfectly still with her shoulders level, her right hand holding a plain V sign upright beside her cheek, two fingers clearly up, her head straight and square to the lens",
+    "expr": "calm"
+   }
+  }
+ ]
+}
