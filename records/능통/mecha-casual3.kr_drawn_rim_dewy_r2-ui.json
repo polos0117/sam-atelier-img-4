@@ -142,7 +142,7 @@
  "generation": {
   "tool": "image_gen",
   "endpoint": "images/edits",
-  "ref_sha256": "d02194925e579dba2ead40b5d17471b418ca40dbf07f627bb57ae701488da735",
+  "ref_sha256": "f6377c79480227afdd779ecdd7deaf42ce1a27304ae2af7bfcea9d339622fcc7",
   "size": [
    1024,
    1536
@@ -166,7 +166,9 @@
    "cut": "swim",
    "round": 1,
    "source": "anime"
-  }
+  },
+  "registered_ref_sha256": "d02194925e579dba2ead40b5d17471b418ca40dbf07f627bb57ae701488da735",
+  "ref_source_format": "PNG"
  },
  "qa": {
   "reviewer": "gpt-session",

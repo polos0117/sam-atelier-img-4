@@ -73,7 +73,7 @@
  "generation": {
   "tool": "image_gen",
   "endpoint": "images/edits",
-  "ref_sha256": "bff0e72c54589b7db94a1c31cd638cf1dca62983a4944c123cec225e8dd1e97f",
+  "ref_sha256": "89c8d79a1914302ff99d5d3562c1e75366400e0dcf2d5cbfa16a21b980f4d9f0",
   "size": [
    1024,
    1536
@@ -94,7 +94,9 @@
    "level": "bold",
    "tries": 1,
    "blocked": []
-  }
+  },
+  "registered_ref_sha256": "bff0e72c54589b7db94a1c31cd638cf1dca62983a4944c123cec225e8dd1e97f",
+  "ref_source_format": "PNG"
  },
  "qa": {
   "reviewer": "gpt-session",
