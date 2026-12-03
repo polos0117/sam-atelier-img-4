@@ -1,0 +1,179 @@
+{
+ "atelier": "samguk",
+ "card": "하후연",
+ "faction": "wei",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "하후연_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "knit",
+   "acc": "round_glasses",
+   "pattern": "houndstooth"
+  },
+  "era": "now",
+  "place": "evening_museum",
+  "ofam": "office",
+  "item": "of_cropped_blazer",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "down",
+  "use": "popcorn_hold",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "lamplight",
+  "light": "top",
+  "spot": "left_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "mono",
+  "shade": "charcoal",
+  "denier": "d80",
+  "expr": "serious",
+  "preset": "walk_side_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "fiery.stranger.1",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "돌아서서 손가락으로 따짐",
+   "en": "she has rounded on someone just out of frame, her left hand jabbing a finger at them, her shoulders pushed forward",
+   "expr": "mildly_annoyed"
+  }
+ },
+ "file": "하후연_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Xiahou Yuan of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — astonishing speed and daring raids, a sleek light armor built for movement, wind always in her hair, fallen at Dingjun Mountain — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (dusk cobalt, black lacquer, ivory white, bronze trim and a touch of deep crimson). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a pair of light sabers) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a grand museum hall with marble statues at night\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a cropped boxy blazer over a fitted camisole and a high-waisted midi skirt — in charcoal grey with a small houndstooth weave; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier nylon; shorts, skirts, leather, denim and other heavy materials stay opaque; styled with a soft fine-knit texture and thin round wire-rimmed glasses\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she has rounded on someone just out of frame, her left hand jabbing a finger at them, her shoulders pushed forward. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nPROP: with her own right hand she hugs a striped tub of popcorn against her side; it is all she holds.\nLEGS: mid-stride, one heel lifting.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust — keep this exact build from the attached image, neither slimmer nor fuller.\n\nMIDRIFF: wherever her stomach is bare, it shows a soft, subtle six-pack — lightly defined abdominal segments in two neat columns of three on a flat, firm, toned midriff; feminine and gently shaded, an athletic woman's abs, never a hard, deeply carved bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-03",
+ "record": "records/하후연/mecha-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "하후연",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "하후연": {
+    "era": "now",
+    "place": "evening_museum",
+    "ofam": "office",
+    "treeV": 2,
+    "prop": "",
+    "preset": "walk_side_low",
+    "use": "popcorn_hold",
+    "posture": "walk",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "prop",
+    "left": "down",
+    "legs": "walk_stride",
+    "gaze": "horizon",
+    "item": "of_cropped_blazer",
+    "expr": "serious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "mono",
+    "shade": "charcoal",
+    "denier": "d80",
+    "time": "lamplight",
+    "light": "top",
+    "spot": "left_third",
+    "depth": "deep",
+    "view": "foreground",
+    "turn": "left",
+    "ostyle": {
+     "material": "knit",
+     "acc": "round_glasses",
+     "pattern": "houndstooth"
+    },
+    "temper": {
+     "base": "fiery",
+     "second": "nimble"
+    },
+    "reaction": {
+     "id": "fiery.stranger.1",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "돌아서서 손가락으로 따짐",
+     "en": "she has rounded on someone just out of frame, her left hand jabbing a finger at them, her shoulders pushed forward",
+     "expr": "mildly_annoyed"
+    }
+   }
+  }
+ },
+ "execution": "sam-xiahouyuan-857f",
+ "imported": "2026-12-03",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "c7a9f87c6fecd11e98e4cf6a9f1cb254dbfd2d851da7e7292d54b520058bb023",
+  "ref_sha256": "912f10362f2c372b0c8e25cfedf74967501f2f8c6a9e893d4d19b58c8ddc8b47",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "91b17a1f830a90206f9f3f95f3e7b665d63fb9551a8ed1bd99950e20af4b9243",
+  "retries": [],
+  "usage_source": {
+   "file": "sam-atelier/data/casual-index.json",
+   "rows": 8434,
+   "built": "2026-12-02T23:57:26.152Z",
+   "method": "usage-only summaries; no other character images or full historical records copied"
+  }
+ },
+ "acceptance": "user authorized generation, registration, and ordinary main push; preserve generated originals",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "gpt-session",
+  "image_sha256": "c7a9f87c6fecd11e98e4cf6a9f1cb254dbfd2d851da7e7292d54b520058bb023",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "첨부한 해당 세계컷의 머리색과 인물 인상을 유지하며 의상은 일상 장면에 맞게 교체됨.",
+   "보이는 팔과 손의 연결에 추가 팔다리나 떠 있는 손은 관찰되지 않음. 소품에 가린 손가락은 전부 판독할 수 없음.",
+   "실제 원본의 화면비가 계획과 일치함. 친밀 부위는 의상으로 가려짐."
+  ]
+ }
+}

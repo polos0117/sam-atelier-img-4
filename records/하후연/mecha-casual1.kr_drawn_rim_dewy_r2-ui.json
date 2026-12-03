@@ -1,0 +1,173 @@
+{
+ "atelier": "samguk",
+ "card": "하후연",
+ "faction": "wei",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "하후연_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "water_infinity",
+  "ofam": "lingerie",
+  "item": "lg_couture_drape",
+  "posture": "recline",
+  "support": "back_lounger",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "high",
+  "right": "behind_head",
+  "left": "prop",
+  "use": "towel_hold",
+  "legs": "legs_extended",
+  "gaze": "camera",
+  "turn": "left",
+  "weather": "summer",
+  "time": "forenoon",
+  "event": "tr_vanguard_plunge",
+  "light": "side",
+  "spot": "right_third",
+  "color": "earth",
+  "shade": "camel",
+  "expr": "determined",
+  "preset": "lounger_drink",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "fiery.any.2",
+   "sit": "ev.challenge",
+   "lead": "base",
+   "gap": false,
+   "ko": "턱 쳐들고 어깨 딱 · 이",
+   "en": "she has jerked her chin up and squared her shoulders hard, her whole upper body rigid and her teeth bared",
+   "expr": "determined"
+  }
+ },
+ "file": "하후연_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Xiahou Yuan of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — astonishing speed and daring raids, a sleek light armor built for movement, wind always in her hair, fallen at Dingjun Mountain — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (dusk cobalt, black lacquer, ivory white, bronze trim and a touch of deep crimson). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a pair of light sabers) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a rooftop infinity pool with the city skyline behind it\nEVENT — the picture is about this instant, caught mid-way: everyone is hesitating at the edge of the cold water — she has already charged in first, spray flying up around her knees, glancing back.\nWeather / season: high summer — strong sunlight and deep shadows.\nTime of day: late morning — clear fresh daylight, soft short shadows; light glittering off the water, dappling her skin.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a draped satin bustier gathered into a large knot at the bust over matching briefs — in warm camel; the outfit colour reads clearly at first glance\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has jerked her chin up and squared her shoulders hard, her whole upper body rigid and her teeth bared. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus; the people around her belong to the same event and react to it — the others at the edge hug their arms and hop from foot to foot — same ground, light and style, sized for their distance, never posing beside her or facing the camera. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust — keep this exact build from the attached image, neither slimmer nor fuller.\n\nMIDRIFF: wherever her stomach is bare, it shows a soft, subtle six-pack — lightly defined abdominal segments in two neat columns of three on a flat, firm, toned midriff; feminine and gently shaded, an athletic woman's abs, never a hard, deeply carved bodybuilder six-pack. If her outfit covers her stomach, keep it covered.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-03",
+ "record": "records/하후연/mecha-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "하후연",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "하후연": {
+    "era": "now",
+    "place": "water_infinity",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "lounger_drink",
+    "use": "towel_hold",
+    "posture": "recline",
+    "support": "back_lounger",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "high",
+    "right": "behind_head",
+    "left": "prop",
+    "legs": "legs_extended",
+    "gaze": "camera",
+    "item": "lg_couture_drape",
+    "expr": "determined",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "earth",
+    "shade": "camel",
+    "event": "tr_vanguard_plunge",
+    "time": "forenoon",
+    "weather": "summer",
+    "light": "side",
+    "spot": "right_third",
+    "turn": "left",
+    "ostyle": {
+     "pattern": "plain"
+    },
+    "temper": {
+     "base": "fiery",
+     "second": "nimble"
+    },
+    "reaction": {
+     "id": "fiery.any.2",
+     "sit": "ev.challenge",
+     "lead": "base",
+     "gap": false,
+     "ko": "턱 쳐들고 어깨 딱 · 이",
+     "en": "she has jerked her chin up and squared her shoulders hard, her whole upper body rigid and her teeth bared",
+     "expr": "determined"
+    }
+   }
+  }
+ },
+ "execution": "sam-xiahouyuan-857f",
+ "imported": "2026-12-03",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "cad0423c3424fc65e4f1ab0117c2164da4f700ae4a495138acb3729a7a80d424",
+  "ref_sha256": "912f10362f2c372b0c8e25cfedf74967501f2f8c6a9e893d4d19b58c8ddc8b47",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "79279ad7df24d8312a5df8198d4f784d811858ce5aa7e64f01249a96e476c1ac",
+  "retries": [],
+  "usage_source": {
+   "file": "sam-atelier/data/casual-index.json",
+   "rows": 8434,
+   "built": "2026-12-02T23:57:26.152Z",
+   "method": "usage-only summaries; no other character images or full historical records copied"
+  }
+ },
+ "acceptance": "user authorized generation, registration, and ordinary main push; preserve generated originals",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "gpt-session",
+  "image_sha256": "cad0423c3424fc65e4f1ab0117c2164da4f700ae4a495138acb3729a7a80d424",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "첨부한 해당 세계컷의 머리색과 인물 인상을 유지하며 의상은 일상 장면에 맞게 교체됨.",
+   "보이는 팔과 손의 연결에 추가 팔다리나 떠 있는 손은 관찰되지 않음. 소품에 가린 손가락은 전부 판독할 수 없음.",
+   "실제 원본의 화면비가 계획과 일치함. 친밀 부위는 의상으로 가려짐."
+  ]
+ }
+}
