@@ -1,0 +1,174 @@
+{
+ "atelier": "samguk",
+ "card": "황충",
+ "faction": "shu",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "황충_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "leather",
+   "wear": "sleeves_up",
+   "acc": "cap_backward"
+  },
+  "era": "heritage",
+  "place": "heritage_festival",
+  "ofam": "streetwear",
+  "item": "sw_print_tee",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "down",
+  "use": "ou_shoulder",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "dawn",
+  "event": "tr_fletch_gust",
+  "hair": "one_side",
+  "light": "back",
+  "view": "foreground",
+  "color": "mono",
+  "shade": "black_white",
+  "denier": "d60",
+  "expr": "surprised",
+  "preset": "walk_side_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "bravado"
+  },
+  "reaction": {
+   "id": "bravado.ev",
+   "sit": "ev.mishap",
+   "lead": "second",
+   "gap": false,
+   "ko": "다 계획이었다는 듯 가슴 폄",
+   "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+   "expr": "confident"
+  }
+ },
+ "file": "황충_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Huang Zhong of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — a seasoned veteran whose aim never fails, silver-streaked hair worn proudly, a heavy saber at her hip, the victory at Dingjun Mountain — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (moss green, earthen brown, white jade, copper trim and a touch of vermilion, with small accents of teal green and river blue (Liu Biao)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a great recurved war bow with a quiver of red-fletched arrows) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: a present-day place where the Three Kingdoms is remembered — a museum of Han relics, a restored plank road, the Red Cliffs park, an old city wall, a Chengdu teahouse, the Wuhou Shrine, a Guan Yu temple, Baidicheng, the Changban Bridge, a film set, an opera dressing room, a calligraphy class or a festival street.\n\nSCENE (chosen):\nPlace: a Three Kingdoms festival street — a costume parade, red banners, paper lanterns and stalls along an old-town lane\nEVENT — the picture is about this instant, caught mid-way: she was trimming feathers for her arrows when a gust has scattered the whole pile — feathers are whirling up around her as she snatches at them, a half-finished shaft clamped under her arm.\nTime of day: dawn — the first pale light, cool and quiet, the sky just turning; a pale lilac sky, mist low on the ground.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: an oversized abstract-print tee knotted at the hip over fitted bike shorts — in black with a single crisp white accent; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 60-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 40-denier nylon; shorts, skirts, leather, denim and other heavy materials stay opaque; styled with supple matte leather, sleeves pushed up to the elbows and a baseball cap worn backwards\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly below, looking up at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-03",
+ "refDesign": "gpt_free",
+ "record": "records/황충/fantasy-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "황충",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 8,
+  "scenes": {
+   "황충": {
+    "era": "heritage",
+    "place": "heritage_festival",
+    "ofam": "streetwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "walk_side_low",
+    "use": "ou_shoulder",
+    "posture": "walk",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "prop",
+    "left": "down",
+    "legs": "walk_stride",
+    "gaze": "horizon",
+    "item": "sw_print_tee",
+    "expr": "surprised",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "mono",
+    "shade": "black_white",
+    "denier": "d60",
+    "event": "tr_fletch_gust",
+    "time": "dawn",
+    "hair": "one_side",
+    "light": "back",
+    "view": "foreground",
+    "turn": "left",
+    "ostyle": {
+     "material": "leather",
+     "wear": "sleeves_up",
+     "acc": "cap_backward"
+    },
+    "temper": {
+     "base": "bold",
+     "second": "bravado"
+    },
+    "reaction": {
+     "id": "bravado.ev",
+     "sit": "ev.mishap",
+     "lead": "second",
+     "gap": false,
+     "ko": "다 계획이었다는 듯 가슴 폄",
+     "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+     "expr": "confident"
+    }
+   }
+  }
+ },
+ "execution": "gpt-huangzhong-99e5f5",
+ "imported": "2026-12-03",
+ "acceptance": "user selected 3,5,4; authorized generation and ordinary main push",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "e341f2c3a0d4ead0f4fb7471e152b2dc89be44d6673f7ec370ab6d6a77d6c508",
+  "ref_sha256": "c7ff077caaa7df06c90e3f04b886adf3d4ebbff64a676f91cf3a8feb00689d7e",
+  "prompt_sha256": "fbe7f631be626ae550e84c83666141fab104e35924010aefd99feb6562baada3",
+  "prompt_form": "gpt-structured",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": []
+ },
+ "qa": {
+  "reviewer": "gpt-huangzhong-99e5f5",
+  "image_sha256": "e341f2c3a0d4ead0f4fb7471e152b2dc89be44d6673f7ec370ab6d6a77d6c508",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "선택 세계컷의 머리색·헤어와 얼굴 인상을 유지함.",
+   "추가 팔·다리 또는 분리된 손은 관찰되지 않음.",
+   "장면별 의상과 신체 가림을 유지함."
+  ]
+ }
+}

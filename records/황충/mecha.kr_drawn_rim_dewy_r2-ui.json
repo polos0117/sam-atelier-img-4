@@ -1,0 +1,121 @@
+{
+ "atelier": "samguk",
+ "card": "황충",
+ "faction": "shu",
+ "role": "general",
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "dark_brown",
+   "impression": "cool",
+   "expr": "smug",
+   "skin_tone": "porcelain",
+   "age": "late_20s",
+   "eye_size": "large",
+   "eye_tilt": "up",
+   "mark": "red_lip",
+   "brows": "high_arched",
+   "nose": "high_bridge",
+   "lips": "downturned",
+   "face_shape": "diamond",
+   "eyes": "sleepy",
+   "eye_detail": "long_lashes"
+  },
+  "silhouette": {
+   "body": "voluptuous",
+   "hair_color": "hot_pink",
+   "hair": "windswept_long",
+   "bangs": "one_eye",
+   "parting": "deep_side"
+  },
+  "sil": "full_armor",
+  "outfit_detail": [
+   "light_panel_cape",
+   "front_tassets"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "황충_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Huang Zhong of the Romance of the Three Kingdoms, reimagined as an adult woman — the veteran archer of Shu who outshone the young at Dingjun Mountain.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: late twenties — a clear adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a cool, aloof beauty; porcelain-pale skin; diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin; large eyes — sleepy, half-lidded eyes, outer eye corners lifted, long, thick lashes; gracefully arched brows; a slim nose with a high, refined bridge; lips with softly downturned corners; dark brown eyes, not amber or gold; a soft rose-red tint on the lips.\nBody and hair: voluptuous, generously curved at bust, hips and thighs build; very long hair streaming sideways in the wind with long bangs falling over one eye and a deep side parting; hot-pink hair.\nLegend, carried in her design and bearing: a seasoned veteran whose aim never fails, silver-streaked hair worn proudly, a heavy saber at her hip, the victory at Dingjun Mountain.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as an assault-type mecha frame — heavy armor plates, thruster packs, reinforced limbs, her weapon rebuilt as a large mecha armament. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: complete full-body armor with plates joined seamlessly from neck to feet — bare skin only on the face and where EXPOSURE allows, dense visible seams and joints. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: a short rigid light-panel cape; knee-length hinged front tassets.\nColours: celadon green, earthen brown, white jade, polished gold trim and a touch of ember orange, with small accents of teal green and river blue (Liu Biao). Faction frame: jade-green and white plating with imperial-gold trims, organic layered armor like overlapping leaves, a resilient all-terrain frame, warm green glow lines.\nSignature item: a great recurved war bow with a quiver of red-fletched arrows, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — a deep open chest window with natural cleavage framed by the chest plates, and bare upper thighs between the hip armor and thigh-high leg plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Shu frontier colony on a jade-green moon: terraced garden cities under vast glass domes, a ringed gas giant filling the sky, an orbital elevator climbing into space, starship docks glowing green.\nPose: standing with her feet planted wide and her chest out, her weapon swung up across her shoulders, chin raised toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-03",
+ "variant": 2,
+ "record": "records/황충/mecha.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "황충",
+  "out": "world",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "황충|mecha": {}
+  },
+  "looks": {
+   "황충|mecha": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "황충|mecha": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "ours2",
+  "design": "ours",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "2b14fc7374c05d83a223c22749ed2616aa50ff3605378b4433a10e288774dad2",
+  "prompt_sha256": "d41f187c6b1e2791f9eff4243ec522ef6dbc43176a20cac8a595d75648499b65",
+  "prompt_form": "en-prompt",
+  "webp": {
+   "quality": 90
+  },
+  "selected_number": 4,
+  "ref_webp_sha256": "ec8cb40adc33ea8e160570d1135bd9ca5f4d089107e10728ec3446df98e69e1a"
+ },
+ "execution": "gpt-huangzhong-99e5f5",
+ "imported": "2026-12-03",
+ "qa": {
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "선택 세계컷 원본 유지. 전신·세계 구분 확인. 무기 끝과 가장자리의 근접은 원본대로 보존."
+  ]
+ },
+ "acceptance": "user_selected_3_5_4",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}

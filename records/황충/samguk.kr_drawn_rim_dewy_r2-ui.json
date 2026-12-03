@@ -1,0 +1,120 @@
+{
+ "atelier": "samguk",
+ "card": "황충",
+ "faction": "shu",
+ "role": "general",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "dark_brown",
+   "impression": "cool",
+   "expr": "smug",
+   "skin_tone": "porcelain",
+   "age": "late_20s",
+   "eye_size": "small",
+   "eye_tilt": "up",
+   "mark": "red_lip",
+   "brows": "high_arched",
+   "nose": "high_bridge",
+   "lips": "downturned",
+   "face_shape": "oval",
+   "eyes": "phoenix",
+   "eye_detail": "long_lashes"
+  },
+  "silhouette": {
+   "body": "voluptuous",
+   "hair_color": "hot_pink",
+   "hair": "twin_loops",
+   "bangs": "choppy"
+  },
+  "sil": "layered_skirt",
+  "outfit_detail": [
+   "banded_collar",
+   "small_guan"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "황충_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Huang Zhong of the Romance of the Three Kingdoms, reimagined as an adult woman — the veteran archer of Shu who outshone the young at Dingjun Mountain.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: late twenties — a clear adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a cool, aloof beauty; porcelain-pale skin; smooth oval face with a gently tapered chin; smaller eyes — long phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible, not squinting, outer eye corners lifted, long, thick lashes; gracefully arched brows; a slim nose with a high, refined bridge; lips with softly downturned corners; dark brown eyes, not amber or gold; a soft rose-red tint on the lips.\nBody and hair: voluptuous, generously curved at bust, hips and thighs build; two hair loops pinned high on the crown with choppy uneven bangs; hot-pink hair.\nLegend, carried in her design and bearing: a seasoned veteran whose aim never fails, silver-streaked hair worn proudly, a heavy saber at her hip, the victory at Dingjun Mountain.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Three Kingdoms war general's armor — lamellar scale armor laced over a silk battle robe, beast-head shoulder guards, a plumed helmet or a war headband, a long war cape, her weapon at hand. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a lamellar breastplate above, many layers of silk skirt flaring wide below the waist — firm above, flowing below. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: an embroidered-band cross collar; a small lacquered crown cap.\nColours: celadon green, earthen brown, white jade, polished gold trim and a touch of ember orange, with small accents of teal green and river blue (Liu Biao).\nSignature item: a great recurved war bow with a quiver of red-fletched arrows. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Shu Han in the Sichuan basin, around 208–263 AD: the city of Chengdu, cliffside plank roads over gorges, mist-wrapped mountains and bamboo forests, peach orchards, green-and-gold banners.\nPose: standing with her feet planted wide and her chest out, her weapon swung up across her shoulders, chin raised toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 蜀 or 黃, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-03",
+ "variant": 2,
+ "record": "records/황충/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "황충",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "황충|samguk": {}
+  },
+  "looks": {
+   "황충|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "황충|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "ours2",
+  "design": "ours",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "00d2195a61fe1314d74c1aea6bdcc63eb8ec926d7e514c49d8dc2d6f09ad958e",
+  "prompt_sha256": "cb47b021d2ffd3607f5d9c5a28e379979fb53d3b2742d716df20d5d279b06dc5",
+  "prompt_form": "en-prompt",
+  "webp": {
+   "quality": 90
+  },
+  "selected_number": 3,
+  "ref_webp_sha256": "6dccf482c6cf3e6d7226108bee1e80a2c615947eeee2faddf0257185226a8717"
+ },
+ "execution": "gpt-huangzhong-99e5f5",
+ "imported": "2026-12-03",
+ "qa": {
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "선택 세계컷 원본 유지. 전신·세계 구분 확인. 무기 끝과 가장자리의 근접은 원본대로 보존."
+  ]
+ },
+ "acceptance": "user_selected_3_5_4",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}
