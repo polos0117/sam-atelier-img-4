@@ -1,0 +1,118 @@
+{
+ "atelier": "samguk",
+ "card": "유언",
+ "faction": "qun",
+ "role": "lord",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "violet",
+   "impression": "haughty",
+   "expr": "cold_smile",
+   "skin_tone": "golden_tan",
+   "age": "early_20s",
+   "eye_size": "medium",
+   "eye_tilt": "level",
+   "mark": "blush",
+   "brows": "straight_thin",
+   "nose": "high_bridge",
+   "lips": "full_wide",
+   "face_shape": "oval",
+   "eyes": "narrow_upturned"
+  },
+  "silhouette": {
+   "body": "hourglass",
+   "hair_color": "coral_pink",
+   "hair": "jellyfish_cut",
+   "bangs": "side_swept"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "유언_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "SUMMARY: hairstyle twin looped buns with two straight chest-length tails and blunt brow-length bangs; costume silhouette a short fitted jacket over a long skirt tied high under the bust and flaring wide to the ankles, with a long ribbon belt trailing from the high waist to the floor — a high-waisted, wide-skirted silhouette; design idea The high sash locks into a pair of bell-shaped interlocking clasps that bear the weight of the skirt.; face gently long oval face with a slender jaw; expression a bold, self-assured confidence — a direct, steady gaze\nA full-body character image, vertical 2:3 (1024×1536): Liu Yan of the Romance of the Three Kingdoms, reimagined as an adult woman — the imperial clansman who sought Yi Province for its \"air of the Son of Heaven\" and built imperial carriages.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a bold, self-assured confidence — a direct, steady gaze; fair skin; gently long oval face with a slender jaw; round, open eyes; azure-blue eyes; thin, high-arched brows; a straight, narrow nose with a high slim bridge; small bow-shaped lips with a defined cupid's bow; lean cheeks with a slight hollow beneath the cheekbones; wide-set eyes; heavy upper lids.\nBody and hair: toned athletic-curvy, full-busted with rounded hips build; twin looped buns with two straight chest-length tails and blunt brow-length bangs; glossy jet-black hair.\nLegend, carried in her design and bearing: veiled ambition, a governor's robe embroidered beyond her rank, a carriage-bell tassel.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Han-dynasty ruler's regalia — layered silk robes in her faction's colours with broad embroidered sleeves, a jade-and-gold guan headpiece or a mian crown with beaded strings, jade pendants at the sash, a ceremonial jian sword at the belt. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a short fitted jacket over a long skirt tied high under the bust and flaring wide to the ankles, with a long ribbon belt trailing from the high waist to the floor — a high-waisted, wide-skirted silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: three layered collar edges; upturned cloud-toe shoes.\nDesign idea: The high sash locks into a pair of bell-shaped interlocking clasps that bear the weight of the skirt.\nColours: juniper green, ochre, cream, blackened steel trim and a touch of rust brown.\nSignature item: a gilded carriage bell. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: the chaos of the late Eastern Han, around 184–200 AD: burning Luoyang, the Hulao Pass, Yellow Turban fields, warlord camps of rival banners, frontier steppe and the southern jungles of the Nanman.\nPose: standing tall with her head level and one shoulder turned a little aside, her bell laid back against her shoulder, pinched at its lower end between two fingertips, as if bored of it.\nStance and hands: Both feet set naturally, head level and face toward the viewer.\nSetting detail: An empty ceremonial terrace with layered gateways receding behind her.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 雄 or 劉, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.\n\n",
+ "date": "2026-12-03",
+ "record": "records/유언/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "유언",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "유언|samguk": {}
+  },
+  "looks": {
+   "유언|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "유언|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "8d6d3d39e7ff6681edbddafbc1c9571fca0bb2e41850e5728211d6c8b6a43a3a",
+  "prompt_sha256": "18a4a60032ec0ce9294f50ca5c95b146372b8c0027e5b26a3a04bf988f094b55",
+  "prompt_form": "en-prompt",
+  "variant": "gpt2",
+  "design": "gpt_free",
+  "webp": {
+   "quality": 90
+  },
+  "selected_number": 6,
+  "free_prompt": "SUMMARY: hairstyle twin looped buns with two straight chest-length tails and blunt brow-length bangs; costume silhouette a short fitted jacket over a long skirt tied high under the bust and flaring wide to the ankles, with a long ribbon belt trailing from the high waist to the floor — a high-waisted, wide-skirted silhouette; design idea The high sash locks into a pair of bell-shaped interlocking clasps that bear the weight of the skirt.; face gently long oval face with a slender jaw; expression a bold, self-assured confidence — a direct, steady gaze\nA full-body character image, vertical 2:3 (1024×1536): Liu Yan of the Romance of the Three Kingdoms, reimagined as an adult woman — the imperial clansman who sought Yi Province for its \"air of the Son of Heaven\" and built imperial carriages.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a bold, self-assured confidence — a direct, steady gaze; fair skin; gently long oval face with a slender jaw; round, open eyes; azure-blue eyes; thin, high-arched brows; a straight, narrow nose with a high slim bridge; small bow-shaped lips with a defined cupid's bow; lean cheeks with a slight hollow beneath the cheekbones; wide-set eyes; heavy upper lids.\nBody and hair: toned athletic-curvy, full-busted with rounded hips build; twin looped buns with two straight chest-length tails and blunt brow-length bangs; glossy jet-black hair.\nLegend, carried in her design and bearing: veiled ambition, a governor's robe embroidered beyond her rank, a carriage-bell tassel.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Han-dynasty ruler's regalia — layered silk robes in her faction's colours with broad embroidered sleeves, a jade-and-gold guan headpiece or a mian crown with beaded strings, jade pendants at the sash, a ceremonial jian sword at the belt. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a short fitted jacket over a long skirt tied high under the bust and flaring wide to the ankles, with a long ribbon belt trailing from the high waist to the floor — a high-waisted, wide-skirted silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: three layered collar edges; upturned cloud-toe shoes.\nDesign idea: The high sash locks into a pair of bell-shaped interlocking clasps that bear the weight of the skirt.\nColours: juniper green, ochre, cream, blackened steel trim and a touch of rust brown.\nSignature item: a gilded carriage bell. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: the chaos of the late Eastern Han, around 184–200 AD: burning Luoyang, the Hulao Pass, Yellow Turban fields, warlord camps of rival banners, frontier steppe and the southern jungles of the Nanman.\nPose: standing tall with her head level and one shoulder turned a little aside, her bell laid back against her shoulder, pinched at its lower end between two fingertips, as if bored of it.\nStance and hands: Both feet set naturally, head level and face toward the viewer.\nSetting detail: An empty ceremonial terrace with layered gateways receding behind her.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 雄 or 劉, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.\n\n",
+  "summary": "SUMMARY: hairstyle twin looped buns with two straight chest-length tails and blunt brow-length bangs; costume silhouette a short fitted jacket over a long skirt tied high under the bust and flaring wide to the ankles, with a long ribbon belt trailing from the high waist to the floor — a high-waisted, wide-skirted silhouette; design idea The high sash locks into a pair of bell-shaped interlocking clasps that bear the weight of the skirt.; face gently long oval face with a slender jaw; expression a bold, self-assured confidence — a direct, steady gaze",
+  "hair_family": "twin styles"
+ },
+ "execution": "sam-liuyan-ea8b",
+ "imported": "2026-12-03",
+ "qa": {
+  "reviewer": "gpt",
+  "size": "1024x1536",
+  "observations": [
+   "Single adult woman; complete figure with feet inside frame; chosen image preserved."
+  ],
+  "selection": "pending",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match"
+ },
+ "acceptance": "User selected 6.6.4; authorized image and dex commits and normal main push; no force push or deletion.",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}
