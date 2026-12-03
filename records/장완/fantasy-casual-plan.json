@@ -1,0 +1,400 @@
+{
+ "card": "장완",
+ "world": "fantasy",
+ "seed": 302110104,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:mobile_suit_gundam/micro_bikini · situ:sheer_light · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/431ffe021d6b/sam-atelier-img/records,/workspace/scratch/99e5f5cd40fe/sam-atelier-img/records,/workspace/scratch/99e5f5cd40fe/sam-atelier-img-4/records,/workspace/scratch/afa3bae34394/sam-atelier-img/records,/workspace/worktrees/lingtong-img4-765b/records,/workspace/worktrees/sam-atelier-img-4/records",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_wall_use",
+   "use": "bouquet_wrap",
+   "kind": "both",
+   "posture": "sit_floor",
+   "support": "back_wall",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "sport_bikini",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "kelly",
+   "event": "tr_careful_stones",
+   "time": "noon",
+   "turn": "right",
+   "ostyle": {
+    "material": "textured_swim",
+    "fit": "high_waist",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_spirit_spring",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "lap",
+   "left": "floor_brace",
+   "legs": "cross_legged",
+   "gaze": "horizon",
+   "item": "hoodie_shorts",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "peach",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "material": "knit",
+    "acc": "anklet",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.familiar.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "곧게 앉아 살핌",
+    "en": "she pauses with her back straight and her head bent a little over her own things, simply taking stock of them",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_lookback",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_micro_bikini",
+   "cosplay": {
+    "game": "mobile_suit_gundam",
+    "character": "Haman Karn",
+    "cut": "micro_bikini",
+    "round": 1,
+    "source": "anime"
+   },
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "lost_found.instant_photo",
+   "time": "lamplight",
+   "light": "low_warm",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "멈춰서 고개만 살짝",
+    "en": "she has gone completely still with her head tilted a little toward it, her shoulders relaxed and her back straight",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_low_squat",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "low_shelf",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "camera",
+   "item": "flowing_train",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "espresso",
+   "situ": "sheer_light",
+   "time": "dawn",
+   "weather": "spring",
+   "light": "back",
+   "spot": "right_third",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_calligraphy",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "note_think",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "coverall_tied",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "breakdown",
+   "time": "day_indoor",
+   "ofreeRecent": "a spaceport departure lounge — standing and leaning her upper body forward toward the camera from the hips; a convention photo zone under ring lights — holds a slim tube of deep-red lipstick; a quiet indoor hotel float pool at night — she rests after swimming; a misty enchanted garden of moss — holds her keepsake up beside her face; a contemporary first-snow street fair on a clear late morning — having given away her own warm seat twice; the Wuhou Shrine in Chengdu — standing at a waist-high railing or sill; a busy street market of food stalls and strung bulbs — standing; a starship data archive — standing; a sunlit white marble temple — straightens the wrapping paper around a small bouquet; a clear spring glowing with soft blue light in a mossy grotto — sitting on the ground; a neon-lit game arcade — seated on a chair; a floating sky garden of hanging vines and flowering terraces above the clouds — crouching down low; a training gym with a heavy bag — standing; the stone stairway up to an old city gate tower — holds her keepsake in both hands in front of her",
+   "often": [
+    "ring_toss"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cs_showgirl_mini_dress",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "day_indoor",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a spaceport departure lounge — standing and leaning her upper body forward toward the camera from the hips; a convention photo zone under ring lights — holds a slim tube of deep-red lipstick; a quiet indoor hotel float pool at night — she rests after swimming; a misty enchanted garden of moss — holds her keepsake up beside her face; a contemporary first-snow street fair on a clear late morning — having given away her own warm seat twice; the Wuhou Shrine in Chengdu — standing at a waist-high railing or sill; a busy street market of food stalls and strung bulbs — standing; a starship data archive — standing; a sunlit white marble temple — straightens the wrapping paper around a small bouquet; a clear spring glowing with soft blue light in a mossy grotto — sitting on the ground; a neon-lit game arcade — seated on a chair; a floating sky garden of hanging vines and flowering terraces above the clouds — crouching down low; a training gym with a heavy bag — standing; the stone stairway up to an old city gate tower — holds her keepsake in both hands in front of her",
+   "often": [
+    "ring_toss"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "sports_gym",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "festival_chain",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "fluorescent",
+   "hair": "braid",
+   "light": "top",
+   "turn": "right",
+   "ostyle": {
+    "fit": "tailored",
+    "layer": "cropped_jacket"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_gate_stairs",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "wrap_close",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_vest_suit",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "chambray",
+   "time": "morning",
+   "weather": "snow",
+   "hair": "hat",
+   "light": "dappled",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "material": "linen",
+    "wear": "sleeves_up",
+    "acc": "brooch",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 반듯이 · 고요",
+    "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+    "expr": "calm"
+   }
+  }
+ ]
+}
