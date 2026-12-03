@@ -1,0 +1,391 @@
+{
+ "card": "도겸",
+ "world": "fantasy",
+ "seed": 752467,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:street_fighter_2/corset · situ:wind · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/99e5f5cd40fe/sam-atelier-img-4/records,/workspace/scratch/afa3bae34394/sam-atelier-img/records,/workspace/worktrees/lingtong-img4-765b/records,/workspace/worktrees/xiahouyuan-img4-857f/records",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "night_bar",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "embroidered_corset",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "sapphire",
+   "time": "lamplight",
+   "hair": "side_tail",
+   "turn": "right",
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "moment": "cream_nose",
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_forest",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "light_slip",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "jet",
+   "event": "qt_first_sip",
+   "time": "morning",
+   "weather": "autumn",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "layer": "cardigan",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "gentle.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 풀림",
+    "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+    "expr": "nostalgic"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_lookback",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "knee_up",
+   "gaze": "camera",
+   "item": "gc_corset",
+   "cosplay": {
+    "game": "street_fighter_2",
+    "character": "Cammy",
+    "cut": "corset",
+    "round": 1,
+    "source": "game"
+   },
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "wind",
+   "time": "night",
+   "weather": "rain",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "evening_opera",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "marker_suit",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "ivory",
+   "time": "fluorescent",
+   "turn": "left",
+   "ostyle": {
+    "material": "ribbed",
+    "acc": "baseball_cap"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_full",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "floor_front",
+   "left": "head_rest",
+   "legs": "legs_bent_side",
+   "gaze": "camera",
+   "item": "pinup_bikini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "day_indoor",
+   "ofreeRecent": "a hangar maintenance bay — standing; a circus tent ring under a striped canopy — standing; a night-time tram stop beside a closed amusement arcade with colored neon reflections on wet pavement — She challenges a stubborn vending machine to return her coin; a Korean jjimjilbang hall with heated floors and sleeping mats — draws a face sheet mask out of its foil packet; a little planetarium event lounge after closing — Still in her adult comet-performer costume after the audience has left; a vast fantasy library of towering shelves — holds a small hand lantern low at her side; the splash pool at the foot of tall twisting water slides — bites into a wedge of watermelon held in both hands; a park inside a rotating space colony — slips a bookmark between the pages of a book before closing it; a neon-lit bar counter with backlit bottles — standing and leaning her upper body forward toward the camera from the hips; a mossy path under ancient oaks with shafts of light — lying on her front; a stage under a painted night sky of crystal stars — lying on her left side; the grand lobby and staircase of an opera house — holds her keepsake up beside her face; the top of a restored ancient city wall — holds a silver flute resting against her shoulder; a chandelier ballroom at a masquerade — standing",
+   "often": [
+    "ring_toss"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_wall",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_high_prop",
+   "use": "flute_hold",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "cs_mermaid_show_leotard",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "lavender",
+   "denier": "d80",
+   "time": "forenoon",
+   "turn": "right",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "gothic_lolita",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "denier": "d40",
+   "event": "tr_bun_hand",
+   "time": "day_indoor",
+   "spot": "left_third",
+   "ostyle": {
+    "layer": "cropped_jacket",
+    "acc": "beret"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "heritage_wuzhang",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "treasure_hunter",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "prank",
+   "time": "noon",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a hangar maintenance bay — standing; a circus tent ring under a striped canopy — standing; a night-time tram stop beside a closed amusement arcade with colored neon reflections on wet pavement — She challenges a stubborn vending machine to return her coin; a Korean jjimjilbang hall with heated floors and sleeping mats — draws a face sheet mask out of its foil packet; a little planetarium event lounge after closing — Still in her adult comet-performer costume after the audience has left; a vast fantasy library of towering shelves — holds a small hand lantern low at her side; the splash pool at the foot of tall twisting water slides — bites into a wedge of watermelon held in both hands; a park inside a rotating space colony — slips a bookmark between the pages of a book before closing it; a neon-lit bar counter with backlit bottles — standing and leaning her upper body forward toward the camera from the hips; a mossy path under ancient oaks with shafts of light — lying on her front; a stage under a painted night sky of crystal stars — lying on her left side; the grand lobby and staircase of an opera house — holds her keepsake up beside her face; the top of a restored ancient city wall — holds a silver flute resting against her shoulder; a chandelier ballroom at a masquerade — standing",
+   "often": [
+    "ring_toss"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   }
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "card": "도겸",
+ "world": "samguk",
+ "seed": 752466,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:evangelion/lingerie · roleplay · situ:strap · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/99e5f5cd40fe/sam-atelier-img-4/records,/workspace/scratch/afa3bae34394/sam-atelier-img/records,/workspace/worktrees/lingtong-img4-765b/records,/workspace/worktrees/xiahouyuan-img4-857f/records",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "spa_hammam",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "lg_sheer_mesh_dress",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "neon_lime",
+   "time": "day_indoor",
+   "hair": "twin_tails",
+   "light": "top",
+   "spot": "low_small",
+   "depth": "deep",
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "gentle.face.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 따뜻한 눈",
+    "en": "her head is tilted with a soft, warm look, her eyes gentle and her shoulders relaxed and rounded",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bamboo_tops",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wx_roof_leap",
+   "use": "",
+   "posture": "qinggong_leap",
+   "support": "qinggong",
+   "frame": "full_body",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "apron_knit_dress",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "muted_coral",
+   "denier": "d80",
+   "time": "dusk",
+   "weather": "snow",
+   "light": "back",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_lingerie",
+   "cosplay": {
+    "game": "evangelion",
+    "character": "Ritsuko Akagi",
+    "cut": "lingerie",
+    "round": 1,
+    "source": "anime"
+   },
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "lamplight",
+   "hair": "tied",
+   "depth": "flat",
+   "turn": "right",
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_cloudpavilion",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shush_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "shush",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cs_mermaid_show_tailored",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a hangar maintenance bay — standing; a circus tent ring under a striped canopy — standing; a night-time tram stop beside a closed amusement arcade with colored neon reflections on wet pavement — She challenges a stubborn vending machine to return her coin; a Korean jjimjilbang hall with heated floors and sleeping mats — draws a face sheet mask out of its foil packet; a little planetarium event lounge after closing — Still in her adult comet-performer costume after the audience has left; a vast fantasy library of towering shelves — holds a small hand lantern low at her side; the splash pool at the foot of tall twisting water slides — bites into a wedge of watermelon held in both hands; a park inside a rotating space colony — slips a bookmark between the pages of a book before closing it; a domed marble hammam with warm stone slabs and brass bowls — sitting on the ground; high above a dense bamboo forest — mid-air in a graceful qinggong leap; an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips; a riverside pavilion tower over the Yangtze — holds her keepsake at chest height; an indoor climbing wall of coloured holds — standing; a mirrored labyrinth of endless reflections and soft coloured light — standing at a waist-high railing or sill",
+   "often": [
+    "ring_toss"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_tower",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_cup",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "trad_goth",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "dawn",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "layer": "cropped_jacket",
+    "acc": "cap_backward"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_low",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "hip",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "hollywood_bias",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "celebration",
+   "time": "day_indoor",
+   "ofreeRecent": "a hangar maintenance bay — standing; a circus tent ring under a striped canopy — standing; a night-time tram stop beside a closed amusement arcade with colored neon reflections on wet pavement — She challenges a stubborn vending machine to return her coin; a Korean jjimjilbang hall with heated floors and sleeping mats — draws a face sheet mask out of its foil packet; a little planetarium event lounge after closing — Still in her adult comet-performer costume after the audience has left; a vast fantasy library of towering shelves — holds a small hand lantern low at her side; the splash pool at the foot of tall twisting water slides — bites into a wedge of watermelon held in both hands; a park inside a rotating space colony — slips a bookmark between the pages of a book before closing it; a domed marble hammam with warm stone slabs and brass bowls — sitting on the ground; high above a dense bamboo forest — mid-air in a graceful qinggong leap; an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips; a riverside pavilion tower over the Yangtze — holds her keepsake at chest height; an indoor climbing wall of coloured holds — standing; a mirrored labyrinth of endless reflections and soft coloured light — standing at a waist-high railing or sill",
+   "often": [
+    "ring_toss"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "sports_wall",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_wool_coat",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "mid_wash",
+   "event": "qt_strand_tuck",
+   "time": "fluorescent",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "hair_clip",
+    "pattern": "houndstooth"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "rp_cheer_costume_corset",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "g_taoqian_keys",
+   "time": "lamplight",
+   "hair": "pinned_up",
+   "spot": "left_third",
+   "ostyle": {
+    "layer": "stockings_garter",
+    "acc": "hair_ribbon"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "drowsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}
