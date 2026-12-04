@@ -1,0 +1,168 @@
+{
+ "atelier": "samguk",
+ "card": "동윤",
+ "faction": "shu",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "동윤_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "matte_tech",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "repair_kiosk",
+  "ofam": "active",
+  "item": "archery_top",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front",
+  "head": "tilt",
+  "camera": "floor",
+  "right": "v_eye",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "weather": "snow",
+  "time": "overcast",
+  "event": "qt_whisper",
+  "depth": "flat",
+  "color": "pattern",
+  "shade": "lilac_stripe",
+  "expr": "soft_smile",
+  "preset": "veye_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "frugal"
+  },
+  "reaction": {
+   "id": "earnest.any.2",
+   "sit": "ev.encounter",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 펴고 고개 듦 · 등 곧게",
+   "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+   "expr": "focused"
+  }
+ },
+ "file": "동윤_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Dong Yun of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — upright and austere, dark formal robes, unbending integrity — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep green, earthen brown, soft white, rose gold trim and a touch of lapis blue). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a small repair kiosk with a cluttered workbench, a low stool, tools hanging on the wall and an open shutter onto the street\nEVENT — the picture is about this instant, caught mid-way: someone just out of frame has leaned in to whisper something — she has gone still.\nWeather / season: a snowy day — snow falls or lies outside, with frost on any window.\nTime of day: an overcast day — soft, shadowless grey-white light; soft even light, colours calm, no hard shadows.\nOutfit: a fitted archery top with an arm guard — in lilac-and-white stripes; the outfit colour reads clearly at first glance; styled with matte, smooth performance fabric\nACTION: she is caught in the middle of the event, not posing for anyone — her hands, shoulders and gaze do what the event needs; one clear, readable action, with its cause in the frame beside her. She does not look at or play to the camera unless the event makes her.\nREACTION: she draws her shoulders back and lifts her head, her back perfectly straight and her chin level. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a close-up of her face and hair; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a wall or backdrop of the place close behind her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: slender-limbed yet full-busted with rounded hips and a narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-04",
+ "record": "records/동윤/samguk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "동윤",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "동윤": {
+    "era": "now",
+    "place": "repair_kiosk",
+    "ofam": "active",
+    "treeV": 2,
+    "prop": "",
+    "preset": "veye_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front",
+    "head": "tilt",
+    "camera": "floor",
+    "right": "v_eye",
+    "left": "out",
+    "legs": "",
+    "gaze": "camera",
+    "item": "archery_top",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "pattern",
+    "shade": "lilac_stripe",
+    "event": "qt_whisper",
+    "time": "overcast",
+    "weather": "snow",
+    "depth": "flat",
+    "turn": "front",
+    "ostyle": {
+     "material": "matte_tech",
+     "pattern": "plain"
+    },
+    "temper": {
+     "base": "earnest",
+     "second": "frugal"
+    },
+    "reaction": {
+     "id": "earnest.any.2",
+     "sit": "ev.encounter",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 펴고 고개 듦 · 등 곧게",
+     "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+     "expr": "focused"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "variant": "ours2",
+  "ref_sha256": "53de06c95dfed0170c240cbfecd7e153019ab337a758c5d0756b4c22a5b7baf1",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "1d1787a7c2d22a56c1892da507fb60917ecf0b38df0c3453ceda8cbbc53cc389",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "6ae4e1a8bd5aa8f570be3d461b5d1b9ea8588c03fa09c5e911f6da12fe2efa73",
+  "source_path": "/workspace/scratch/6bcec6b1301a/generated_images/exec-ec9b2d44-43eb-4c79-a97f-54a0740be806.png"
+ },
+ "execution": "sam-dongyun-6bcec6",
+ "imported": "2026-12-04",
+ "acceptance": "user approved commit and normal main push; selection 4 3 4",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "gpt-session",
+  "image_sha256": "1d1787a7c2d22a56c1892da507fb60917ecf0b38df0c3453ceda8cbbc53cc389",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Close-up reaction to a nearby whisper; base V-sign preset is superseded by the event.",
+   "Reviewed original/contact-sheet view for identity, limb connections and framing.",
+   "Source aspect matches planned aspect; larger same-aspect output resized with LANCZOS."
+  ]
+ }
+}

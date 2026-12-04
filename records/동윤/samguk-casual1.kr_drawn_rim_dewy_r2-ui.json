@@ -1,0 +1,166 @@
+{
+ "atelier": "samguk",
+ "card": "동윤",
+ "faction": "shu",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "동윤_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles"
+  },
+  "era": "now",
+  "place": "water_yacht",
+  "ofam": "lingerie",
+  "item": "lg_sheer_tulle_cape",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "worm",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "walk_stride",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "morning",
+  "moment": "sunscreen_streak",
+  "light": "back",
+  "depth": "deep",
+  "color": "dusty",
+  "shade": "dusty_sage",
+  "expr": "sensual",
+  "preset": "worm_walk",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "frugal"
+  },
+  "reaction": {
+   "id": "earnest.camera.3+frugal.accent",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "렌즈를 바로 · 예의 바른 웃음 · 맹물 한 잔만",
+   "en": "she looks straight into the lens with her chin level and a small polite smile, her shoulders square; her right hand holds only a plain glass of water",
+   "expr": "serious"
+  }
+ },
+ "file": "동윤_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Dong Yun of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — upright and austere, dark formal robes, unbending integrity — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep green, earthen brown, soft white, rose gold trim and a touch of lapis blue). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: the cushioned foredeck of a moored yacht\nTime of day: early morning — low clean light, long soft shadows; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: an unblended streak of sunscreen shows on her shoulder.\nOutfit: a lingerie set under a short sheer tulle cape tied at the throat — in dusty grey-sage green; the outfit colour reads clearly at first glance; styled with a few thin stacked bangles on one wrist\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she looks straight into the lens with her chin level and a small polite smile, her shoulders square; her right hand holds only a plain glass of water. Her right arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: mid-stride, one heel lifting.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: slender-limbed yet full-busted with rounded hips and a narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-04",
+ "record": "records/동윤/samguk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "동윤",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "동윤": {
+    "era": "now",
+    "place": "water_yacht",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "worm_walk",
+    "use": "",
+    "posture": "walk",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "worm",
+    "right": "natural",
+    "left": "natural",
+    "legs": "walk_stride",
+    "gaze": "camera",
+    "item": "lg_sheer_tulle_cape",
+    "expr": "sensual",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "dusty",
+    "shade": "dusty_sage",
+    "time": "morning",
+    "light": "back",
+    "depth": "deep",
+    "turn": "right",
+    "ostyle": {
+     "acc": "bangles"
+    },
+    "moment": "sunscreen_streak",
+    "temper": {
+     "base": "earnest",
+     "second": "frugal"
+    },
+    "reaction": {
+     "id": "earnest.camera.3+frugal.accent",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "렌즈를 바로 · 예의 바른 웃음 · 맹물 한 잔만",
+     "en": "she looks straight into the lens with her chin level and a small polite smile, her shoulders square; her right hand holds only a plain glass of water",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "variant": "ours2",
+  "ref_sha256": "53de06c95dfed0170c240cbfecd7e153019ab337a758c5d0756b4c22a5b7baf1",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "5491337f881282efe659aa014e9c7cab37347d312f7c36d9c6286166909f465a",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "b18595bbe186a507f9f20b0bd8db32f71baa0426b025c8998a464738f4b7c6a6",
+  "source_path": "/workspace/scratch/6bcec6b1301a/generated_images/exec-bc652cb5-1f20-42b2-b5cd-09eeba88ea66.png"
+ },
+ "execution": "sam-dongyun-6bcec6",
+ "imported": "2026-12-04",
+ "acceptance": "user approved commit and normal main push; selection 4 3 4",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "gpt-session",
+  "image_sha256": "5491337f881282efe659aa014e9c7cab37347d312f7c36d9c6286166909f465a",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Walking on a yacht deck with a water glass, ponytail and facial identity retained.",
+   "Reviewed original/contact-sheet view for identity, limb connections and framing.",
+   "Source aspect matches planned aspect; larger same-aspect output resized with LANCZOS."
+  ]
+ }
+}

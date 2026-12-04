@@ -1,0 +1,174 @@
+{
+ "atelier": "samguk",
+ "card": "동윤",
+ "faction": "shu",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "동윤_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "off_shoulder",
+   "fit": "oversized",
+   "layer": "apron",
+   "pattern": "paisley"
+  },
+  "era": "nation",
+  "place": "nation_spaceport_lounge",
+  "ofam": "homewear",
+  "item": "knit_dress_home",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "tilt",
+  "camera": "high",
+  "right": "hair_tuck",
+  "left": "down",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "night",
+  "event": "tr_frugal_ricecake",
+  "light": "low_warm",
+  "depth": "layered",
+  "view": "glass",
+  "color": "mono",
+  "shade": "graphite",
+  "expr": "serious",
+  "preset": "stand_high_3q",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "frugal"
+  },
+  "reaction": {
+   "id": "earnest.any.1",
+   "sit": "ev.encounter",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 반듯 · 정면으로",
+   "en": "she squares her shoulders and straightens her back, facing everything head-on",
+   "expr": "serious"
+  }
+ },
+ "file": "동윤_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Dong Yun of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — upright and austere, dark formal robes, unbending integrity — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep green, earthen brown, soft white, rose gold trim and a touch of lapis blue). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes the form of her mecha world — a sleek metal charm, a tech tag, a glass-and-steel cup; no Chinese antique objects such as jade carvings, porcelain cups or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside her own world — the world of the attached image — as if she simply lives there: year 2190, the Shu frontier colony on a jade-green moon: terraced garden cities under vast glass domes, a ringed gas giant filling the sky, an orbital elevator climbing into space, starship docks glowing green. Its architecture, props, light and weather show the world; no second character, no readable text other than abstract heraldic or insignia shapes — never letters or Chinese characters. Her clothes stay the everyday outfit SCENE describes, not regalia or armor.\n\nSCENE (chosen):\nPlace: a spaceport departure lounge — tall windows onto a launch pad where a shuttle lifts off on a column of light, rows of seats and a small café counter\nEVENT — the picture is about this instant, caught mid-way: a visitor has just presented her with a lavish jewelled box — she is gently pushing it back across the table with both hands and taking only the single plain rice cake from the side of the tray.\nTime of day: night — the scene lit by lamps, screens or windows, dark outside; lamps lit inside, the window dark with night.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a soft body-hugging knit dress — in graphite grey with black trim and a fine paisley print; the outfit colour reads clearly at first glance; styled with worn slipping down off one shoulder, a relaxed oversized fit and a simple linen apron tied over it\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she squares her shoulders and straightens her back, facing everything head-on. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly above, looking down at her; a second space shows beyond her through an opening — a door, an arch or a window; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus; the people around her belong to the same event and react to it — the visitor blinks at the returned box — same ground, light and style, sized for their distance, never posing beside her or facing the camera. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: slender-limbed yet full-busted with rounded hips and a narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-04",
+ "record": "records/동윤/mecha-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "동윤",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "동윤": {
+    "era": "nation",
+    "place": "nation_spaceport_lounge",
+    "ofam": "homewear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "stand_high_3q",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "tilt",
+    "camera": "high",
+    "right": "hair_tuck",
+    "left": "down",
+    "legs": "",
+    "gaze": "camera",
+    "item": "knit_dress_home",
+    "expr": "serious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "mono",
+    "shade": "graphite",
+    "event": "tr_frugal_ricecake",
+    "time": "night",
+    "light": "low_warm",
+    "depth": "layered",
+    "view": "glass",
+    "turn": "right",
+    "ostyle": {
+     "wear": "off_shoulder",
+     "fit": "oversized",
+     "layer": "apron",
+     "pattern": "paisley"
+    },
+    "temper": {
+     "base": "earnest",
+     "second": "frugal"
+    },
+    "reaction": {
+     "id": "earnest.any.1",
+     "sit": "ev.encounter",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 반듯 · 정면으로",
+     "en": "she squares her shoulders and straightens her back, facing everything head-on",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "variant": "ours2",
+  "ref_sha256": "a1658f687b845003714804fe71cd3c938913ef746499e94b0d9329310c1b5f7e",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "e06be930953aefaaee4640f07d25416adc7421ea2093829fb647b6c61e4a5161",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "c9e75ec223024536fad68b6703d3a8c6244388eb10c042abfe1688da89b1c097",
+  "source_path": "/workspace/scratch/6bcec6b1301a/generated_images/exec-cc1309bd-6971-4b28-857f-15bfa19b12f4.png"
+ },
+ "execution": "sam-dongyun-6bcec6",
+ "imported": "2026-12-04",
+ "acceptance": "user approved commit and normal main push; selection 4 3 4",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "gpt-session",
+  "image_sha256": "e06be930953aefaaee4640f07d25416adc7421ea2093829fb647b6c61e4a5161",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Spaceport gift-refusal event: plain snack chosen beside closed gift box, both hands clear.",
+   "Reviewed original/contact-sheet view for identity, limb connections and framing.",
+   "Source aspect matches planned aspect; larger same-aspect output resized with LANCZOS."
+  ]
+ }
+}
