@@ -1,0 +1,122 @@
+{
+ "atelier": "samguk",
+ "card": "맹획",
+ "faction": "qun",
+ "role": "general",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "silver",
+   "impression": "glamorous",
+   "expr": "smug",
+   "skin_tone": "deep_brown",
+   "age": "mid_20s",
+   "eye_size": "medium",
+   "eye_tilt": "down",
+   "mark": "sun_kissed",
+   "brows": "straight_short",
+   "nose": "pointed_tip",
+   "lips": "downturned",
+   "face_shape": "round",
+   "eyes": "doe",
+   "eye_detail": "aegyo_sal"
+  },
+  "silhouette": {
+   "body": "athletic_hourglass",
+   "hair_color": "ink_blue",
+   "hair": "horn_locks",
+   "bangs": "one_eye",
+   "parting": "deep_side"
+  },
+  "sil": "desert_nomad",
+  "outfit_detail": [
+   "studded_belt",
+   "mail_mantle"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "맹획_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Meng Huo of the Romance of the Three Kingdoms, reimagined as an adult woman — the Nanman king captured seven times and released seven times.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a glamorous, sultry allure; deep brown skin; softly rounded adult face with gentle cheekbones and a defined chin; large, round doe eyes with a soft lower lid, outer eye corners turned down, a soft, plump aegyo-sal fold under the eyes; short, straight brows; a slim nose with a delicately pointed tip; lips with softly downturned corners; silver-grey eyes; a sun-kissed flush across the nose and cheeks.\nBody and hair: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips build; two stiff locks rising from her head like horns with long bangs falling over one eye and a deep side parting; deep ink-blue hair.\nLegend, carried in her design and bearing: proud stubbornness and final loyalty, beast-tooth necklace, tribal gold.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a knight-champion's armor — articulated plate with a heraldic tabard in her faction's colours, a plumed helm or circlet, a battle cape, her weapon at hand. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: long scarves and cloth wraps layered over her head, shoulders and waist, billowing wide trousers and leather belts — a layered, windblown silhouette. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: a wide brass-buckled studded belt; a chainmail shoulder mantle.\nColours: betel red, jade green, dark wood brown, copper trim and a touch of amber.\nSignature item: a great southern broadsword, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: the shattered realms of medieval high fantasy, an age of rival warlords after a fallen empire: a ruined imperial capital, mercenary camps, border keeps, outlaw marches and wild southern jungles, dark violet battle-magic.\nPose: standing tall with her head level and one shoulder turned a little aside, her weapon hanging point-down at her side from two fingertips, one brow raised at the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-04",
+ "variant": 2,
+ "record": "records/맹획/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "맹획",
+  "out": "world",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "맹획|fantasy": {}
+  },
+  "looks": {
+   "맹획|fantasy": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "맹획|fantasy": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "ddeeb69b6837511c89341045eb956f835648fa2ded6fc07542b4ab01e0c4e68c",
+  "webp": {
+   "quality": 90
+  },
+  "variant": "ours2",
+  "selected_number": 3,
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "0b794b582cc5fef6b77d523c32b4db04cf96949c75121c5c8bee724f4ade35ca"
+ },
+ "execution": "sam-menghuo-a5b887-20261204",
+ "imported": "2026-12-04",
+ "acceptance": "user selected 6 3 4; main push authorized",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "ddeeb69b6837511c89341045eb956f835648fa2ded6fc07542b4ab01e0c4e68c",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "One adult woman and full figure visible.",
+   "Skin tone lighter than specification; head slightly raised; original preserved."
+  ]
+ },
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}
