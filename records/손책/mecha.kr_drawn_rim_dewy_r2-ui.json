@@ -1,0 +1,119 @@
+{
+ "atelier": "samguk",
+ "card": "손책",
+ "faction": "wu",
+ "role": "lord",
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "coral",
+   "impression": "glamorous",
+   "expr": "proud",
+   "skin_tone": "warm_beige",
+   "age": "mid_20s",
+   "eye_size": "medium",
+   "eye_tilt": "down",
+   "mark": "scar",
+   "brows": "soft_round",
+   "nose": "straight_narrow",
+   "lips": "full_wide",
+   "face_shape": "round",
+   "eyes": "peach_blossom"
+  },
+  "silhouette": {
+   "body": "pear_curvy",
+   "hair_color": "flame_orange",
+   "hair": "side_braid",
+   "bangs": "one_eye"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "손책_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "SUMMARY: hairstyle waist-length hair with a centre part, the upper half gathered into a high topknot and the lower half falling in two straight tails; costume silhouette petal-shaped armor plates opening outward in several layers from her shoulders and hips like a blooming flower, legs showing between the hip petals — a blossoming silhouette; design idea Six nested petal plates open from a central sternum lock, making conquest read as expanding armour.; face a shy, bashful sweetness — a lowered gaze and a faint blush; expression bright smile\n\nA full-body character image, vertical 2:3 (1024×1536): Sun Ce of the Romance of the Three Kingdoms, reimagined as an adult woman — the Little Conqueror who carved out Jiangdong in six years.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a shy, bashful sweetness — a lowered gaze and a faint blush; porcelain-pale skin; angular face with defined cheekbones, a clean jaw angle and slight hollows under the cheekbones; long phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible, not squinting; dark brown eyes, not amber or gold; thin, high-arched brows; a small nose with an upturned tip; lips with softly downturned corners; soft, full cheeks; close-set eyes; heavy upper lids.\nBody and hair: muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips build; waist-length hair with a centre part, the upper half gathered into a high topknot and the lower half falling in two straight tails; electric-blue hair.\nLegend, carried in her design and bearing: dazzling charisma and reckless courage, a bright red-and-gold battle armor, a beloved smile.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as a command-type mecha — crowned head unit with an antenna crest, cape-like binder wings, heavy chest plating with an emblem core, a flagship back unit. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: petal-shaped armor plates opening outward in several layers from her shoulders and hips like a blooming flower, legs showing between the hip petals — a blossoming silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: glowing stacked ring bracers; small antenna fins beside her jaw.\nDesign idea: Six nested petal plates open from a central sternum lock, making conquest read as expanding armour.\nColours: crimson red, river teal, black lacquer, rose gold trim and a touch of saffron yellow. Faction frame: crimson and black lacquer plating with gold edges, streamlined naval hull shapes and fin binders, hydrojet thrusters, flame-orange glow lines.\nSignature item: a pair of tonfa-like batons with red tassels, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and a deep open chest window with natural cleavage framed by the chest plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Wu carrier fleet in orbit above an ocean world: crimson starships and carriers, a glowing nebula, the planet's blue oceans and storm clouds below, neon running lights on the hulls.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon resting over one shoulder, a bright smile.\nStance and hands: head level and face forward, both feet planted naturally; one baton rests over her shoulder while her free hand holds the second at her side.\nSetting detail: an orbital fleet observation deck with distant crimson-lit carrier silhouettes.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-04",
+ "record": "records/손책/mecha.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "손책",
+  "out": "world",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "손책|mecha": {}
+  },
+  "looks": {
+   "손책|mecha": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "손책|mecha": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "gpt1",
+  "selected_number": 5,
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "9e3fe27a2da59ece1b6988f9a5157fe7494c7894bab29f212edbae11a2a9004f",
+  "prompt_sha256": "5465f1bd0b4d788f5fa392d09a9896062419569bc28b729c4e5c00f0bd530763",
+  "prompt_form": "en-prompt",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "design": "gpt_free",
+  "free_prompt": "SUMMARY: hairstyle waist-length hair with a centre part, the upper half gathered into a high topknot and the lower half falling in two straight tails; costume silhouette petal-shaped armor plates opening outward in several layers from her shoulders and hips like a blooming flower, legs showing between the hip petals — a blossoming silhouette; design idea Six nested petal plates open from a central sternum lock, making conquest read as expanding armour.; face a shy, bashful sweetness — a lowered gaze and a faint blush; expression bright smile\n\nA full-body character image, vertical 2:3 (1024×1536): Sun Ce of the Romance of the Three Kingdoms, reimagined as an adult woman — the Little Conqueror who carved out Jiangdong in six years.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a shy, bashful sweetness — a lowered gaze and a faint blush; porcelain-pale skin; angular face with defined cheekbones, a clean jaw angle and slight hollows under the cheekbones; long phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible, not squinting; dark brown eyes, not amber or gold; thin, high-arched brows; a small nose with an upturned tip; lips with softly downturned corners; soft, full cheeks; close-set eyes; heavy upper lids.\nBody and hair: muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips build; waist-length hair with a centre part, the upper half gathered into a high topknot and the lower half falling in two straight tails; electric-blue hair.\nLegend, carried in her design and bearing: dazzling charisma and reckless courage, a bright red-and-gold battle armor, a beloved smile.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as a command-type mecha — crowned head unit with an antenna crest, cape-like binder wings, heavy chest plating with an emblem core, a flagship back unit. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: petal-shaped armor plates opening outward in several layers from her shoulders and hips like a blooming flower, legs showing between the hip petals — a blossoming silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: glowing stacked ring bracers; small antenna fins beside her jaw.\nDesign idea: Six nested petal plates open from a central sternum lock, making conquest read as expanding armour.\nColours: crimson red, river teal, black lacquer, rose gold trim and a touch of saffron yellow. Faction frame: crimson and black lacquer plating with gold edges, streamlined naval hull shapes and fin binders, hydrojet thrusters, flame-orange glow lines.\nSignature item: a pair of tonfa-like batons with red tassels, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and a deep open chest window with natural cleavage framed by the chest plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Wu carrier fleet in orbit above an ocean world: crimson starships and carriers, a glowing nebula, the planet's blue oceans and storm clouds below, neon running lights on the hulls.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon resting over one shoulder, a bright smile.\nStance and hands: head level and face forward, both feet planted naturally; one baton rests over her shoulder while her free hand holds the second at her side.\nSetting detail: an orbital fleet observation deck with distant crimson-lit carrier silhouettes.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "plan": "A",
+  "summary": "SUMMARY: hairstyle waist-length hair with a centre part, the upper half gathered into a high topknot and the lower half falling in two straight tails; costume silhouette petal-shaped armor plates opening outward in several layers from her shoulders and hips like a blooming flower, legs showing between the hip petals — a blossoming silhouette; design idea Six nested petal plates open from a central sternum lock, making conquest read as expanding armour.; face a shy, bashful sweetness — a lowered gaze and a faint blush; expression bright smile"
+ },
+ "execution": "sam-sunce-fa721",
+ "imported": "2026-12-04",
+ "qa": {
+  "reviewer": "sam-sunce-fa721",
+  "image_sha256": "9e3fe27a2da59ece1b6988f9a5157fe7494c7894bab29f212edbae11a2a9004f",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "User selected this original.",
+   "Head slightly tilted and rendering smoother than requested brushwork; original preserved."
+  ]
+ },
+ "acceptance": "User selected 4 5 5; commit and normal main publication authorized.",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}

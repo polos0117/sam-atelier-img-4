@@ -1,0 +1,174 @@
+{
+ "atelier": "samguk",
+ "card": "손책",
+ "faction": "wu",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "손책_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "embroidery",
+   "layer": "boyfriend_shirt",
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "glamping_tent",
+  "ofam": "lingerie",
+  "item": "lg_out_bustier_skirt",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "floor",
+  "right": "prop",
+  "left": "out",
+  "use": "wand_blow",
+  "legs": "",
+  "gaze": "",
+  "turn": "right",
+  "time": "fluorescent",
+  "event": "surprise_flowers",
+  "hair": "tucked",
+  "light": "side",
+  "depth": "flat",
+  "color": "pattern",
+  "shade": "leaf",
+  "expr": "soft_smile",
+  "preset": "raise_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "cheerful",
+   "second": "bold"
+  },
+  "reaction": {
+   "id": "cheerful.any.1",
+   "sit": "ev.festive",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 들고 몸 통통",
+   "en": "her shoulders are lifted high and her whole upper body bounces along with the moment",
+   "expr": "soft_smile"
+  }
+ },
+ "file": "손책_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Sun Ce of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — dazzling charisma and reckless courage, a bright red-and-gold battle armor, a beloved smile — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (vermilion, river teal, black lacquer, copper trim and a touch of amber). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a pair of tonfa-like batons with red tassels) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: inside a canvas bell tent at a glamping site — a low bed of white quilts, fairy lights, layered rugs and the door flap tied open onto the trees\nEVENT — the picture is about this instant, caught mid-way: a huge bouquet has just been delivered to her — she is hugging it to her chest with both arms, burying her face in the flowers.\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a structured bustier worn as a top with a high-waisted pencil skirt — in a tropical leaf print in green and sunny yellow; the outfit colour reads clearly at first glance; styled with tone-on-tone embroidery, an oversized men's dress shirt thrown on over it, half-buttoned with the sleeves rolled and a few thin stacked bangles on one wrist\nACTION: she is caught in the middle of the event, not posing for anyone — her hands, shoulders and gaze do what the event needs; one clear, readable action, with its cause in the frame beside her. She does not look at or play to the camera unless the event makes her.\nREACTION: her shoulders are lifted high and her whole upper body bounces along with the moment. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera low, near the ground — level with her face when she sits, kneels or lies on the floor or a bed, looking up at her when she stands; a wall or backdrop of the place close behind her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-04",
+ "record": "records/손책/samguk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "손책",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "손책": {
+    "era": "now",
+    "place": "glamping_tent",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "raise_chest",
+    "use": "wand_blow",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "floor",
+    "right": "prop",
+    "left": "out",
+    "legs": "",
+    "gaze": "",
+    "item": "lg_out_bustier_skirt",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "pattern",
+    "shade": "leaf",
+    "event": "surprise_flowers",
+    "time": "fluorescent",
+    "hair": "tucked",
+    "light": "side",
+    "depth": "flat",
+    "turn": "right",
+    "ostyle": {
+     "material": "embroidery",
+     "layer": "boyfriend_shirt",
+     "acc": "bangles",
+     "pattern": "plain"
+    },
+    "temper": {
+     "base": "cheerful",
+     "second": "bold"
+    },
+    "reaction": {
+     "id": "cheerful.any.1",
+     "sit": "ev.festive",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 들고 몸 통통",
+     "en": "her shoulders are lifted high and her whole upper body bounces along with the moment",
+     "expr": "soft_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "85b23f9a4ccc02eb3d65f2dd7fc1af8efca08daa61a2f09abdd4d0e2de01f613",
+  "ref_sha256": "2276c2272cbd32e6ac3eb6139513a91b4a27ac9b805bddf39ec9938249a49ec0",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "1a4310def0029a8f92e77ad3658600623fbd598d55afe6b1a7db2b2844fec6e7",
+  "source_selection": 4
+ },
+ "execution": "sam-sunce-fa721",
+ "imported": "2026-12-04",
+ "acceptance": "User selected 4 5 5; automatic image publication and normal main update authorized.",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "sam-sunce-fa721",
+  "image_sha256": "85b23f9a4ccc02eb3d65f2dd7fc1af8efca08daa61a2f09abdd4d0e2de01f613",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Generated with the selected world original attached.",
+   "Correct aspect ratio; original retained.",
+   "No obvious additional or disconnected protagonist limbs in visual review.",
+   "Expression is a broad closed-eye smile rather than a subtle expression."
+  ]
+ }
+}

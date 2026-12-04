@@ -1,0 +1,119 @@
+{
+ "atelier": "samguk",
+ "card": "손책",
+ "faction": "wu",
+ "role": "lord",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "coral",
+   "impression": "glamorous",
+   "expr": "proud",
+   "skin_tone": "warm_beige",
+   "age": "mid_20s",
+   "eye_size": "medium",
+   "eye_tilt": "down",
+   "mark": "scar",
+   "brows": "soft_round",
+   "nose": "straight_narrow",
+   "lips": "full_wide",
+   "face_shape": "heart",
+   "eyes": "deep_set"
+  },
+  "silhouette": {
+   "body": "pear_curvy",
+   "hair_color": "flame_orange",
+   "hair": "double_buns",
+   "bangs": "straight"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "손책_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "SUMMARY: hairstyle a high sculptural cloud updo with a visible left side part and several short curled temple strands; costume silhouette a fitted breastplate and pauldrons above a gown skirt flaring to the floor — an elegant lady-knight silhouette; design idea Six stepped steel ridges fan across the breastplate like a widening river delta.; face a clear, innocent purity; expression bright smile\n\nA full-body character image, vertical 2:3 (1024×1536): Sun Ce of the Romance of the Three Kingdoms, reimagined as an adult woman — the Little Conqueror who carved out Jiangdong in six years.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a clear, innocent purity; porcelain-pale skin; face with high cheekbones narrowing sharply to a small chin; long phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible, not squinting; clear aqua eyes; thick, straight brows; a nose with a soft, rounded tip and natural width; soft medium lips; lean cheeks with a slight hollow beneath the cheekbones; close-set eyes; a soft, plump aegyo-sal fold under the eyes.\nBody and hair: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist build; a high sculptural cloud updo with a visible left side part and several short curled temple strands; rose-gold hair.\nLegend, carried in her design and bearing: dazzling charisma and reckless courage, a bright red-and-gold battle armor, a beloved smile.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a medieval monarch's regalia — a crown or circlet, an ornate breastplate under a fur-trimmed royal mantle, heraldic embroidery in her faction's colours, a sword of state. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a fitted breastplate and pauldrons above a gown skirt flaring to the floor — an elegant lady-knight silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: slashed forearm sleeves with bright lining; a folded fur collar.\nDesign idea: Six stepped steel ridges fan across the breastplate like a widening river delta.\nColours: crimson red, river teal, black lacquer, rose gold trim and a touch of saffron yellow.\nSignature item: a pair of tonfa-like batons with red tassels, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a river-and-sea kingdom of medieval high fantasy: a vast river delta, crimson-sailed galleons and war galleys, harbor fortresses of red stone, fire magic dancing over dark water.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon resting over one shoulder, a bright smile.\nStance and hands: head level and face forward, both feet planted naturally; one baton rests over her shoulder while her free hand holds the second at her side.\nSetting detail: a red-stone harbour terrace above distant crimson galleons and small fire-magic reflections.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-04",
+ "record": "records/손책/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "손책",
+  "out": "world",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "손책|fantasy": {}
+  },
+  "looks": {
+   "손책|fantasy": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "손책|fantasy": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "gpt1",
+  "selected_number": 5,
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "f8f580a7bf03d4fefb5395ee97e26d51d644d8d96777aac36a35c176e7f0581c",
+  "prompt_sha256": "3e996cc6ad19e5b0a3e90f76fc6f191469ce0408fa537b807d0883103652274d",
+  "prompt_form": "en-prompt",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "design": "gpt_free",
+  "free_prompt": "SUMMARY: hairstyle a high sculptural cloud updo with a visible left side part and several short curled temple strands; costume silhouette a fitted breastplate and pauldrons above a gown skirt flaring to the floor — an elegant lady-knight silhouette; design idea Six stepped steel ridges fan across the breastplate like a widening river delta.; face a clear, innocent purity; expression bright smile\n\nA full-body character image, vertical 2:3 (1024×1536): Sun Ce of the Romance of the Three Kingdoms, reimagined as an adult woman — the Little Conqueror who carved out Jiangdong in six years.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a clear, innocent purity; porcelain-pale skin; face with high cheekbones narrowing sharply to a small chin; long phoenix eyes with sharply lifted outer corners, fully open with the iris clearly visible, not squinting; clear aqua eyes; thick, straight brows; a nose with a soft, rounded tip and natural width; soft medium lips; lean cheeks with a slight hollow beneath the cheekbones; close-set eyes; a soft, plump aegyo-sal fold under the eyes.\nBody and hair: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist build; a high sculptural cloud updo with a visible left side part and several short curled temple strands; rose-gold hair.\nLegend, carried in her design and bearing: dazzling charisma and reckless courage, a bright red-and-gold battle armor, a beloved smile.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a medieval monarch's regalia — a crown or circlet, an ornate breastplate under a fur-trimmed royal mantle, heraldic embroidery in her faction's colours, a sword of state. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a fitted breastplate and pauldrons above a gown skirt flaring to the floor — an elegant lady-knight silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: slashed forearm sleeves with bright lining; a folded fur collar.\nDesign idea: Six stepped steel ridges fan across the breastplate like a widening river delta.\nColours: crimson red, river teal, black lacquer, rose gold trim and a touch of saffron yellow.\nSignature item: a pair of tonfa-like batons with red tassels, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a river-and-sea kingdom of medieval high fantasy: a vast river delta, crimson-sailed galleons and war galleys, harbor fortresses of red stone, fire magic dancing over dark water.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon resting over one shoulder, a bright smile.\nStance and hands: head level and face forward, both feet planted naturally; one baton rests over her shoulder while her free hand holds the second at her side.\nSetting detail: a red-stone harbour terrace above distant crimson galleons and small fire-magic reflections.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "plan": "A",
+  "summary": "SUMMARY: hairstyle a high sculptural cloud updo with a visible left side part and several short curled temple strands; costume silhouette a fitted breastplate and pauldrons above a gown skirt flaring to the floor — an elegant lady-knight silhouette; design idea Six stepped steel ridges fan across the breastplate like a widening river delta.; face a clear, innocent purity; expression bright smile"
+ },
+ "execution": "sam-sunce-fa721",
+ "imported": "2026-12-04",
+ "qa": {
+  "reviewer": "sam-sunce-fa721",
+  "image_sha256": "f8f580a7bf03d4fefb5395ee97e26d51d644d8d96777aac36a35c176e7f0581c",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "User selected this original.",
+   "Head slightly tilted and rendering smoother than requested brushwork; original preserved."
+  ]
+ },
+ "acceptance": "User selected 4 5 5; commit and normal main publication authorized.",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}

@@ -1,0 +1,403 @@
+{
+ "card": "손책",
+ "world": "mecha",
+ "seed": 72104057,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "required": "lingerie · nation · cosplay:war_of_genesis_3/cutout_dress · situ:strap · free:swimwear+free",
+ "usageSource": "data/casual-index.json @ 2026-12-04T07:01:38.695Z",
+ "cosplayRead": "data/casual-index.json; existing atlas compact index",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "kayak_river",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_paddle",
+   "use": "paddle_stroke",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "lg_out_bralette_suit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "dusty_blue",
+   "time": "night",
+   "light": "side",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "moment": "water_trail",
+   "temper": {
+    "base": "cheerful",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "cheerful.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 기울여 말 걸기 · 어깨 들썩",
+    "en": "she has turned to chat with someone just out of frame, her whole upper body leaning toward them and her shoulders bouncing",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bridge_holo",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "cup_sip",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw_hoodie_dress",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "chambray",
+   "event": "qt_cup_slide",
+   "time": "lamplight",
+   "weather": "rain",
+   "depth": "flat",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "pattern": "dot"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_side_low",
+   "use": "violin_rest",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "gc_cutout_dress",
+   "cosplay": {
+    "game": "war_of_genesis_3",
+    "character": "Ashley",
+    "cut": "cutout_dress",
+    "round": 2,
+    "source": "game"
+   },
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_bold_volunteer",
+   "time": "night",
+   "turn": "left",
+   "temper": {
+    "base": "cheerful",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "nation",
+   "place": "nation_laundry",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "hip",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "rs_tiered_maxi",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "discovery",
+   "time": "noon",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "an empty neon-lit indoor funfair bell tower at night, with a padded bell striker and a heavy velvet entrance curtain — in her role as the moon-bell herald, she has insisted on sounding the ninth bell herself; pulling the curtain aside catches the long decorative side streamer of her costume on the curtain tie, drawing it upward to show her upper thigh while the fitted costume base stays secure; a brightly lit indoor grocery self-checkout lane beneath cool white overhead lights, with a rolling citrus display and a closing lane gate — a toppled display has sent nine oranges racing toward the lane gate; she lunges to stop the last orange with her open shopping bag before it rolls beneath the gate, determined to save every one, while a startled adult shop worker remains small and soft in the far background; a private candlelit dessert dining room, a round pudding plate on a low table and a tall translucent paper screen behind it — she has secretly taken the ninth and final pudding and is trying to hide its empty dish behind a folded napkin just as a long shadow crosses the paper screen; rather than giving up the last bite, she freezes with her spoon held close to her mouth, straightens her shoulders and keeps her expression solemn; a sunlit private balcony breakfast nook in late morning, with an adjustable canvas sunshade and an untouched tea tray — she has decided to finish breakfast outside despite the stubborn sunshade; pulling its cord lifts the loose side flounce of her lounge garment where it is caught around the chair arm, briefly baring the side of her waist and thigh above the secure opaque base while she stays perfectly composed; a bright indoor public-library reading alcove at midday, with a padded window bench and an automatic book-return slot beside it — a battered old training journal has just slid unexpectedly out of the return slot into her lap; recognising the nine coloured cloth tabs of her former teacher, she jerks upright to catch it while still holding her half-eaten lunch roll, her shoulders suddenly squared with resolve; a private glass-roofed campsite sleeping terrace at dawn, pale mist around a hanging woven daybed — she refuses to abandon her warm sleeping spot even as the dawn bell rings; as she stretches an arm to stop the hanging bed turning, the loose decorative side panel of her sleep set catches on its woven rim and lifts, exposing the side of her thigh above her securely fitted matching briefs; a deserted riverside open-air cinema at golden hour, rows of empty folding chairs facing a blank screen and the exit gate standing open — she stayed perfectly upright through the closing music out of respect, and only now realises that everyone else has already left; a paper cup rolls past while she still holds the last unopened programme; a small public planetarium demonstration stage at night, the room lit by projector lamps and a dark window — off duty in an adult planetarium-guide role-play costume, she demonstrates an eclipse with two plain discs, stopping herself mid-lecture when the inflatable demonstration moon drifts past her shoulder; her collar scarf has caught on the moon stand and pulled the scarf loose, exposing one shoulder while her top stays secure; a calm green river between wooded banks — dips a long paddle into the water in a slow stroke; the bridge of a warship of her world — brings a cup to her lips; a stage under a painted night sky of crystal stars — holds a violin and its bow loosely at her side; the lounge of an airship gondola — holds a smartphone to her ear; an old stone chapel lit by candles — straightens the wrapping paper around a small bouquet; a restored wooden plank road bolted to a sheer cliff in Sichuan — holds a small hand lantern low at her side",
+   "often": [
+    "pastry",
+    "race",
+    "confetti"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "bold"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "airship_cabin",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "phone_call",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_blazer_dress",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "leaf",
+   "denier": "d80",
+   "time": "fluorescent",
+   "light": "back",
+   "turn": "right",
+   "ostyle": {
+    "wear": "collar_open",
+    "acc": "square_glasses"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "cheerful.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 보며 깔깔",
+    "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "bouquet_wrap",
+   "kind": "both",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_tube_cargo",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "lavender",
+   "situ": "strap",
+   "time": "overcast",
+   "weather": "autumn",
+   "hair": "tied",
+   "light": "low_warm",
+   "turn": "front",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "animal"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "cheerful.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 들고 몸 통통",
+    "en": "her shoulders are lifted high and her whole upper body bounces along with the moment",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_inkshop",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hang_line",
+   "use": "box_shelf",
+   "kind": "both",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_track_jacket",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "forenoon",
+   "ofreeRecent": "an empty neon-lit indoor funfair bell tower at night, with a padded bell striker and a heavy velvet entrance curtain — in her role as the moon-bell herald, she has insisted on sounding the ninth bell herself; pulling the curtain aside catches the long decorative side streamer of her costume on the curtain tie, drawing it upward to show her upper thigh while the fitted costume base stays secure; a brightly lit indoor grocery self-checkout lane beneath cool white overhead lights, with a rolling citrus display and a closing lane gate — a toppled display has sent nine oranges racing toward the lane gate; she lunges to stop the last orange with her open shopping bag before it rolls beneath the gate, determined to save every one, while a startled adult shop worker remains small and soft in the far background; a private candlelit dessert dining room, a round pudding plate on a low table and a tall translucent paper screen behind it — she has secretly taken the ninth and final pudding and is trying to hide its empty dish behind a folded napkin just as a long shadow crosses the paper screen; rather than giving up the last bite, she freezes with her spoon held close to her mouth, straightens her shoulders and keeps her expression solemn; a sunlit private balcony breakfast nook in late morning, with an adjustable canvas sunshade and an untouched tea tray — she has decided to finish breakfast outside despite the stubborn sunshade; pulling its cord lifts the loose side flounce of her lounge garment where it is caught around the chair arm, briefly baring the side of her waist and thigh above the secure opaque base while she stays perfectly composed; a bright indoor public-library reading alcove at midday, with a padded window bench and an automatic book-return slot beside it — a battered old training journal has just slid unexpectedly out of the return slot into her lap; recognising the nine coloured cloth tabs of her former teacher, she jerks upright to catch it while still holding her half-eaten lunch roll, her shoulders suddenly squared with resolve; a private glass-roofed campsite sleeping terrace at dawn, pale mist around a hanging woven daybed — she refuses to abandon her warm sleeping spot even as the dawn bell rings; as she stretches an arm to stop the hanging bed turning, the loose decorative side panel of her sleep set catches on its woven rim and lifts, exposing the side of her thigh above her securely fitted matching briefs; a deserted riverside open-air cinema at golden hour, rows of empty folding chairs facing a blank screen and the exit gate standing open — she stayed perfectly upright through the closing music out of respect, and only now realises that everyone else has already left; a paper cup rolls past while she still holds the last unopened programme; a small public planetarium demonstration stage at night, the room lit by projector lamps and a dark window — off duty in an adult planetarium-guide role-play costume, she demonstrates an eclipse with two plain discs, stopping herself mid-lecture when the inflatable demonstration moon drifts past her shoulder; her collar scarf has caught on the moon stand and pulled the scarf loose, exposing one shoulder while her top stays secure; a calm green river between wooded banks — dips a long paddle into the water in a slow stroke; the bridge of a warship of her world — brings a cup to her lips; a stage under a painted night sky of crystal stars — holds a violin and its bow loosely at her side; the lounge of an airship gondola — holds a smartphone to her ear; an old stone chapel lit by candles — straightens the wrapping paper around a small bouquet; a restored wooden plank road bolted to a sheer cliff in Sichuan — holds a small hand lantern low at her side",
+   "often": [
+    "pastry",
+    "race",
+    "confetti"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "bold"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_plank",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "lantern_low",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "wk_hood_knit",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "topaz",
+   "event": "fam_wk_long_sleeves",
+   "time": "morning",
+   "light": "dappled",
+   "ostyle": {
+    "fit": "oversized",
+    "layer": "cardigan",
+    "pattern": "houndstooth"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}
