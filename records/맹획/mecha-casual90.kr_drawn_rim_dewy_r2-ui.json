@@ -81,7 +81,7 @@
   "prompt_sha256": "2fb7e4de6c39a64614837c488984e5d2cd56242dc51fbc7b87ba7a19d2c11774",
   "own": {
    "level": "bold",
-   "tries": 1,
+   "tries": 2,
    "blocked": []
   },
   "redo": {
