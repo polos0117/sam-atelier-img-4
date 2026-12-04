@@ -107,14 +107,15 @@
  "qa": {
   "reviewer": "gpt-session",
   "reviewed": true,
-  "anatomy": "no gross limb-count issue observed",
+  "anatomy": "ok",
   "exposure": "match",
   "observations": [
    "One adult woman, front-facing full figure with head and feet inside the frame.",
    "World-specific costume and setting reviewed on the labelled contact sheet.",
    "Both human arms and hands connected; fine finger details require final selected-image review."
   ],
-  "passed": true
+  "passed": true,
+  "image_sha256": "63d294876476ff13600b9c53217c3298cf8273e1cf3ee41310579f894baff8c5"
  },
  "acceptance": "user selection 4 3 4; main push approved",
  "review": {

@@ -109,7 +109,7 @@
  "qa": {
   "reviewer": "gpt-session",
   "reviewed": true,
-  "anatomy": "no gross limb-count issue observed",
+  "anatomy": "ok",
   "exposure": "match",
   "observations": [
    "One adult woman, front-facing full figure with head and feet inside the frame.",
@@ -117,7 +117,8 @@
    "Both human arms and hands connected; fine finger details require final selected-image review.",
    "Mechanical backpack tool arms are present; these are equipment, separate from the two human arms."
   ],
-  "passed": true
+  "passed": true,
+  "image_sha256": "ebedc4a96f13e0eacbf4081bf3918257c39df86ac742e2b87f195f4321c58e03"
  },
  "acceptance": "user selection 4 3 4; main push approved",
  "review": {
