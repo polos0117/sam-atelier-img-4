@@ -1,0 +1,158 @@
+{
+ "atelier": "samguk",
+ "card": "사섭",
+ "faction": "qun",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "사섭_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "wrap_side",
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "nation",
+  "place": "nation_room",
+  "ofam": "bath",
+  "item": "robe_over_swim",
+  "posture": "lie_side",
+  "support": "side_floor",
+  "frame": "full_body",
+  "body": "front",
+  "head": "with_body",
+  "camera": "top",
+  "right": "floor_front",
+  "left": "head_rest",
+  "use": "",
+  "legs": "legs_bent_side",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "day_indoor",
+  "event": "tr_read_bump",
+  "light": "dappled",
+  "spot": "left_third",
+  "color": "denim",
+  "shade": "denim_white",
+  "expr": "flustered",
+  "preset": "lie_side_top",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "curious",
+   "second": "elegant"
+  },
+  "reaction": null
+ },
+ "file": "사섭_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Shi Xie of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — scholarly rule, southern splendor, tropical silks — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (parrot green, lotus pink, lacquer red, rose gold trim and a touch of ash grey). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes the form of her medieval western-fantasy kingdom — a carved pendant, a pewter goblet, a leather-bound charm, a brass lantern; no Chinese antique objects such as jade carvings, porcelain cups or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside her own world — the world of the attached image — as if she simply lives there: the shattered realms of medieval high fantasy, an age of rival warlords after a fallen empire: a ruined imperial capital, mercenary camps, border keeps, outlaw marches and wild southern jungles, dark violet battle-magic. Its architecture, props, light and weather show the world; no second character, no readable text other than abstract heraldic or insignia shapes — never letters or Chinese characters. Her clothes stay the everyday outfit SCENE describes, not regalia or armor.\n\nSCENE (chosen):\nPlace: her tower bedchamber in a stone castle — a canopy bed, tapestries, a tall arched window and a candle-lit vanity\nEVENT — the picture is about this instant, caught mid-way: she has been reading while walking and has just walked straight into a pillar — the open book is still pressed to her nose, her free hand rubbing her forehead.\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a spa robe open over a swimsuit — in denim blue with crisp white; the outfit colour reads clearly at first glance; styled with wrapped and fastened at one side and a few thin stacked bangles on one wrist\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera directly above her, looking straight down; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: a slightly flustered look with a light blush. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth; her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus; the people around her belong to the same event and react to it — someone nearby hides a smile behind a hand — same ground, light and style, sized for their distance, never posing beside her or facing the camera. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-05",
+ "refDesign": "gpt_free",
+ "record": "records/사섭/fantasy-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "사섭",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "사섭": {
+    "era": "nation",
+    "place": "nation_room",
+    "ofam": "bath",
+    "treeV": 2,
+    "prop": "",
+    "preset": "lie_side_top",
+    "use": "",
+    "posture": "lie_side",
+    "support": "side_floor",
+    "frame": "full_body",
+    "body": "front",
+    "head": "with_body",
+    "camera": "top",
+    "right": "floor_front",
+    "left": "head_rest",
+    "legs": "legs_bent_side",
+    "gaze": "camera",
+    "item": "robe_over_swim",
+    "expr": "flustered",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "denim",
+    "shade": "denim_white",
+    "event": "tr_read_bump",
+    "time": "day_indoor",
+    "light": "dappled",
+    "spot": "left_third",
+    "turn": "front",
+    "ostyle": {
+     "wear": "wrap_side",
+     "acc": "bangles",
+     "pattern": "plain"
+    },
+    "temper": {
+     "base": "curious",
+     "second": "elegant"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "8d40672739a44949bdc7230781072bdf308f9fc5ec57ebb6cf568a73483d6af9",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "6fc220ab9307c34c39c2b8da8186072aa189b7ed90074970eab04b47e6a80eca",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "55c733d071f5a7342e2c67ce9e4fa70a5256a4e0630175a4615198b9c035c72e"
+ },
+ "execution": "sam-shixie-9cadc522-20261205",
+ "imported": "2026-12-06",
+ "qa": {
+  "reviewer": "sam-shixie-9cadc522",
+  "image_sha256": "6fc220ab9307c34c39c2b8da8186072aa189b7ed90074970eab04b47e6a80eca",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "선택한 세계컷 6번의 성인 여성 얼굴·머리색·눈색을 참고함",
+   "두 팔·두 다리의 추가·분리 없음, 보이는 손의 연결 확인",
+   "이미지 화면비가 계획과 일치함"
+  ]
+ },
+ "acceptance": "user_approved_creation_and_main_push; preserve_generated_images",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}

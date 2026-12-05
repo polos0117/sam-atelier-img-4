@@ -1,0 +1,119 @@
+{
+ "atelier": "samguk",
+ "card": "사섭",
+ "faction": "qun",
+ "role": "lord",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "obsidian",
+   "impression": "regal",
+   "expr": "gentle",
+   "skin_tone": "bronze",
+   "age": "late_20s",
+   "eye_size": "medium",
+   "eye_tilt": "up",
+   "mark": "bare",
+   "brows": "low_heavy",
+   "nose": "broad_soft",
+   "lips": "small_bow",
+   "face_shape": "diamond",
+   "eyes": "round_large"
+  },
+  "silhouette": {
+   "body": "voluptuous",
+   "hair_color": "ink_blue",
+   "hair": "drill_curls",
+   "bangs": "asymmetric"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "사섭_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "SUMMARY: hairstyle a jaw-length layered wolf cut with feathered uneven bangs concealing the parting; costume silhouette a plumed riding hat, a fitted short riding jacket and a long split riding skirt over tall boots — crisp above, long and split below; design idea A brisk border queen overseeing river tolls; the riding silhouette is practical but richly finished.; face face with a defined, gently squared jawline and a firm chin, not wide from the front; expression composed interest.\n\nA full-body character image, vertical 2:3 (1024×1536): Shi Xie of the Romance of the Three Kingdoms, reimagined as an adult woman — the long-reigning lord of Jiao province in the far south.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: late twenties — a clear adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a mature, poised woman; olive skin; face with a defined, gently squared jawline and a firm chin, not wide from the front; long monolid eyes with no visible eyelid crease, fully open with the whole iris visible, not squinting; crimson eyes; soft feathered brows; a slim nose with a high, refined bridge; thin lips with a defined cupid's bow; lean cheeks with a slight hollow beneath the cheekbones; wide-set eyes; heavy upper lids.\nBody and hair: lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust build; a jaw-length layered wolf cut with feathered uneven bangs concealing the parting; polished copper-red hair.\nLegend, carried in her design and bearing: scholarly rule, southern splendor, tropical silks.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a medieval monarch's regalia — a crown or circlet, an ornate breastplate under a fur-trimmed royal mantle, heraldic embroidery in her faction's colours, a sword of state. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a plumed riding hat, a fitted short riding jacket and a long split riding skirt over tall boots — crisp above, long and split below. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: slashed forearm sleeves with bright lining; a low-slung chain girdle.\nDesign idea: A brisk border queen overseeing river tolls; the riding silhouette is practical but richly finished.\nColours: parrot green, lotus pink, lacquer red, rose gold trim and a touch of ash grey.\nSignature item: a southern lacquered fan, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: the shattered realms of medieval high fantasy, an age of rival warlords after a fallen empire: a ruined imperial capital, mercenary camps, border keeps, outlaw marches and wild southern jungles, dark violet battle-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her fan held at chest height, turned a little to show it, eyes bright with interest.\nStance and hands: Both feet flat in a balanced upright stance, shoulders level and chin level, her face toward the viewer. Her right hand holds her fan at chest height and her left hand rests lightly at her waist.\nSetting detail: a western stone river gate with heraldic banners, a crenellated bridge and subtropical gardens\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-05",
+ "record": "records/사섭/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "사섭",
+  "out": "world",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "사섭|fantasy": {}
+  },
+  "looks": {
+   "사섭|fantasy": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "사섭|fantasy": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "gpt2",
+  "design": "gpt_free",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "8d40672739a44949bdc7230781072bdf308f9fc5ec57ebb6cf568a73483d6af9",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "d8da1a80d51da6edb3de9f30d7fdbe89565b7df96887ebfe5f03ce8d59b69579",
+  "free_prompt": "SUMMARY: hairstyle a jaw-length layered wolf cut with feathered uneven bangs concealing the parting; costume silhouette a plumed riding hat, a fitted short riding jacket and a long split riding skirt over tall boots — crisp above, long and split below; design idea A brisk border queen overseeing river tolls; the riding silhouette is practical but richly finished.; face face with a defined, gently squared jawline and a firm chin, not wide from the front; expression composed interest.\n\nA full-body character image, vertical 2:3 (1024×1536): Shi Xie of the Romance of the Three Kingdoms, reimagined as an adult woman — the long-reigning lord of Jiao province in the far south.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: late twenties — a clear adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a mature, poised woman; olive skin; face with a defined, gently squared jawline and a firm chin, not wide from the front; long monolid eyes with no visible eyelid crease, fully open with the whole iris visible, not squinting; crimson eyes; soft feathered brows; a slim nose with a high, refined bridge; thin lips with a defined cupid's bow; lean cheeks with a slight hollow beneath the cheekbones; wide-set eyes; heavy upper lids.\nBody and hair: lean and toned — a slim, firm waist with softly defined vertical abs and lightly sculpted arms and shoulders, a full bust build; a jaw-length layered wolf cut with feathered uneven bangs concealing the parting; polished copper-red hair.\nLegend, carried in her design and bearing: scholarly rule, southern splendor, tropical silks.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a medieval monarch's regalia — a crown or circlet, an ornate breastplate under a fur-trimmed royal mantle, heraldic embroidery in her faction's colours, a sword of state. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a plumed riding hat, a fitted short riding jacket and a long split riding skirt over tall boots — crisp above, long and split below. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: slashed forearm sleeves with bright lining; a low-slung chain girdle.\nDesign idea: A brisk border queen overseeing river tolls; the riding silhouette is practical but richly finished.\nColours: parrot green, lotus pink, lacquer red, rose gold trim and a touch of ash grey.\nSignature item: a southern lacquered fan, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: the shattered realms of medieval high fantasy, an age of rival warlords after a fallen empire: a ruined imperial capital, mercenary camps, border keeps, outlaw marches and wild southern jungles, dark violet battle-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her fan held at chest height, turned a little to show it, eyes bright with interest.\nStance and hands: Both feet flat in a balanced upright stance, shoulders level and chin level, her face toward the viewer. Her right hand holds her fan at chest height and her left hand rests lightly at her waist.\nSetting detail: a western stone river gate with heraldic banners, a crenellated bridge and subtropical gardens\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "execution": "sam-shixie-9cadc522-20261205",
+ "qa": {
+  "reviewer": "sam-shixie-9cadc522",
+  "image_sha256": "8d40672739a44949bdc7230781072bdf308f9fc5ec57ebb6cf568a73483d6af9",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "세로 1024×1536, 여성 1명, 머리와 양발이 프레임 안에 있음",
+   "두 팔·두 다리가 자연스럽게 이어지며 부채 한 개를 들고 있음",
+   "고른 세계의 의상·배경을 확인함"
+  ],
+  "limitations": [
+   "작은 장식과 가려진 손가락은 전부 분리 식별하기 어려움"
+  ]
+ },
+ "acceptance": "user_selection_6_6_6",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}

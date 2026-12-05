@@ -1,0 +1,119 @@
+{
+ "atelier": "samguk",
+ "card": "사섭",
+ "faction": "qun",
+ "role": "lord",
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "obsidian",
+   "impression": "regal",
+   "expr": "gentle",
+   "skin_tone": "bronze",
+   "age": "late_20s",
+   "eye_size": "medium",
+   "eye_tilt": "up",
+   "mark": "bare",
+   "brows": "low_heavy",
+   "nose": "broad_soft",
+   "lips": "small_bow",
+   "face_shape": "heart",
+   "eyes": "deep_set"
+  },
+  "silhouette": {
+   "body": "voluptuous",
+   "hair_color": "ink_blue",
+   "hair": "floor_length",
+   "bangs": "straight"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "사섭_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "SUMMARY: hairstyle twin high looped ponytails with shoulder-length trailing ends and straight fringe concealing the parting; costume silhouette petal-shaped armor plates opening outward in several layers from her shoulders and hips like a blooming flower, legs showing between the hip petals — a blossoming silhouette; design idea A botanical station sovereign with articulated petal armor and a precision cooling fan.; face face with high cheekbones narrowing sharply to a small chin; expression composed interest.\n\nA full-body character image, vertical 2:3 (1024×1536): Shi Xie of the Romance of the Three Kingdoms, reimagined as an adult woman — the long-reigning lord of Jiao province in the far south.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: late twenties — a clear adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a glamorous, sultry allure; light warm-beige skin with a golden undertone; face with high cheekbones narrowing sharply to a small chin; hooded eyes with heavy upper lids; emerald-green eyes; gracefully arched brows; a short snub nose; an M-shaped upper lip with a sharp cupid's bow over a fuller lower lip; lean cheeks with a slight hollow beneath the cheekbones; wide-set eyes; heavy upper lids.\nBody and hair: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips build; twin high looped ponytails with shoulder-length trailing ends and straight fringe concealing the parting; teal hair.\nLegend, carried in her design and bearing: scholarly rule, southern splendor, tropical silks.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as a command-type mecha — crowned head unit with an antenna crest, cape-like binder wings, heavy chest plating with an emblem core, a flagship back unit. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: petal-shaped armor plates opening outward in several layers from her shoulders and hips like a blooming flower, legs showing between the hip petals — a blossoming silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: glowing light strips down the arms; a magnetic cartridge-pod belt.\nDesign idea: A botanical station sovereign with articulated petal armor and a precision cooling fan.\nColours: parrot green, lotus pink, lacquer red, rose gold trim and a touch of ash grey. Faction frame: emerald and lotus-pink plating with lacquer-red trim and gold, tropical temple-palace silhouette, lotus and palm motifs, emerald glow lines.\nSignature item: a southern lacquered fan, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and a bare waist and midriff between the bust plate and the hip armor; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Free Zones — a lawless asteroid belt between the three powers: warlord fortresses carved into asteroids, wrecked starships drifting in the dark, a violet nebula, warning lights blinking.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her fan held at chest height, turned a little to show it, eyes bright with interest.\nStance and hands: Both feet flat in a balanced upright stance, shoulders level and chin level, her face toward the viewer. Her right hand holds her fan at chest height and her left hand rests lightly at her waist.\nSetting detail: a clean futuristic hydroponic command atrium with mechanical plant racks and luminous panels\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-05",
+ "record": "records/사섭/mecha.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "사섭",
+  "out": "world",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "사섭|mecha": {}
+  },
+  "looks": {
+   "사섭|mecha": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "사섭|mecha": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "gpt2",
+  "design": "gpt_free",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "212318c4abe947511f1d8c9c1cc89c8afccb831cecc97bd9fbe765020d203afe",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "df8f2281106dc51cfd7aa308c05da1c98c89d013b9af4e60ad7814e16a6f31e0",
+  "free_prompt": "SUMMARY: hairstyle twin high looped ponytails with shoulder-length trailing ends and straight fringe concealing the parting; costume silhouette petal-shaped armor plates opening outward in several layers from her shoulders and hips like a blooming flower, legs showing between the hip petals — a blossoming silhouette; design idea A botanical station sovereign with articulated petal armor and a precision cooling fan.; face face with high cheekbones narrowing sharply to a small chin; expression composed interest.\n\nA full-body character image, vertical 2:3 (1024×1536): Shi Xie of the Romance of the Three Kingdoms, reimagined as an adult woman — the long-reigning lord of Jiao province in the far south.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: late twenties — a clear adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a glamorous, sultry allure; light warm-beige skin with a golden undertone; face with high cheekbones narrowing sharply to a small chin; hooded eyes with heavy upper lids; emerald-green eyes; gracefully arched brows; a short snub nose; an M-shaped upper lip with a sharp cupid's bow over a fuller lower lip; lean cheeks with a slight hollow beneath the cheekbones; wide-set eyes; heavy upper lids.\nBody and hair: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips build; twin high looped ponytails with shoulder-length trailing ends and straight fringe concealing the parting; teal hair.\nLegend, carried in her design and bearing: scholarly rule, southern splendor, tropical silks.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as a command-type mecha — crowned head unit with an antenna crest, cape-like binder wings, heavy chest plating with an emblem core, a flagship back unit. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: petal-shaped armor plates opening outward in several layers from her shoulders and hips like a blooming flower, legs showing between the hip petals — a blossoming silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: glowing light strips down the arms; a magnetic cartridge-pod belt.\nDesign idea: A botanical station sovereign with articulated petal armor and a precision cooling fan.\nColours: parrot green, lotus pink, lacquer red, rose gold trim and a touch of ash grey. Faction frame: emerald and lotus-pink plating with lacquer-red trim and gold, tropical temple-palace silhouette, lotus and palm motifs, emerald glow lines.\nSignature item: a southern lacquered fan, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and a bare waist and midriff between the bust plate and the hip armor; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Free Zones — a lawless asteroid belt between the three powers: warlord fortresses carved into asteroids, wrecked starships drifting in the dark, a violet nebula, warning lights blinking.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her fan held at chest height, turned a little to show it, eyes bright with interest.\nStance and hands: Both feet flat in a balanced upright stance, shoulders level and chin level, her face toward the viewer. Her right hand holds her fan at chest height and her left hand rests lightly at her waist.\nSetting detail: a clean futuristic hydroponic command atrium with mechanical plant racks and luminous panels\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "execution": "sam-shixie-9cadc522-20261205",
+ "qa": {
+  "reviewer": "sam-shixie-9cadc522",
+  "image_sha256": "212318c4abe947511f1d8c9c1cc89c8afccb831cecc97bd9fbe765020d203afe",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "세로 1024×1536, 여성 1명, 머리와 양발이 프레임 안에 있음",
+   "두 팔·두 다리가 자연스럽게 이어지며 부채 한 개를 들고 있음",
+   "고른 세계의 의상·배경을 확인함"
+  ],
+  "limitations": [
+   "작은 장식과 가려진 손가락은 전부 분리 식별하기 어려움"
+  ]
+ },
+ "acceptance": "user_selection_6_6_6",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}
