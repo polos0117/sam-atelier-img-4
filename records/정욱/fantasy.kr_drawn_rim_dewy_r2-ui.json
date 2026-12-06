@@ -1,0 +1,118 @@
+{
+ "atelier": "samguk",
+ "card": "정욱",
+ "faction": "wei",
+ "role": "strategist",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "obsidian",
+   "impression": "icy",
+   "expr": "serious",
+   "skin_tone": "porcelain",
+   "age": "early_30s",
+   "eye_size": "medium",
+   "eye_tilt": "up",
+   "mark": "dark_lip",
+   "brows": "straight_thin",
+   "nose": "high_bridge",
+   "lips": "thin_bow",
+   "face_shape": "inverted_triangle",
+   "eyes": "hooded"
+  },
+  "silhouette": {
+   "body": "tall_curvy",
+   "hair_color": "chestnut",
+   "hair": "side_ponytail",
+   "bangs": "asymmetric"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "정욱_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Cheng Yu of the Romance of the Three Kingdoms, reimagined as an adult woman — the strategist who stood beside Cao Cao in every crisis.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: an icy, cold beauty — piercing, emotionless eyes; porcelain-pale skin; face with high cheekbones narrowing sharply to a small chin; hooded eyes with heavy upper lids, outer eye corners lifted; thin straight brows; a slim nose with a high, refined bridge; thin lips with a defined cupid's bow; near-black obsidian eyes; dark berry lipstick.\nBody and hair: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist build; a side ponytail over one shoulder with asymmetric bangs; warm chestnut-brown hair.\nLegend, carried in her design and bearing: fierce resolve and ruthless plans, tall and severe.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: an archmage-strategist's robes — layered robes with runic embroidery, a high collar, a circlet, a staff or a grimoire, star-chart motifs. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a floor-length priestly vestment with gold-trimmed stoles and a tall head ornament — a long, devout silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: deep navy blue, black lacquer, ivory white, blackened steel trim and a touch of deep crimson.\nSignature item: a war map of the Central Plains, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a stern northern empire of medieval high fantasy: black-stone citadels with blue banners, iron-shod heavy cavalry, snowy plains and pine forests, a court ruled by strict law, cold blue sigil-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her map held loosely at her side, a cool, faint smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-06",
+ "record": "records/정욱/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "정욱",
+  "out": "world",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "정욱|fantasy": {}
+  },
+  "looks": {
+   "정욱|fantasy": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "정욱|fantasy": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "execution": "sam-chengyu-278948e-20261207",
+ "imported": "2026-12-07",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "ours1",
+  "design": "ours",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "b02353255b2138ccbf766570fbf0581a36309519ed75022d695b9caa82de9b03",
+  "prompt_sha256": "f600d3aa3888495729fb7822528bc9b79b14bb4058319f2f67e0af60665530c5",
+  "prompt_form": "en-prompt",
+  "webp": {
+   "quality": 90
+  },
+  "selection_number": 1
+ },
+ "qa": {
+  "reviewed": true,
+  "reviewer": "sam-chengyu-278948e-20261207",
+  "anatomy": "ok",
+  "observations": [
+   "One adult woman, full figure within frame, expected world setting",
+   "More polished rendering than the requested visible 2D brushwork",
+   "No regeneration performed"
+  ],
+  "exposure": "match",
+  "passed": false,
+  "image_sha256": "b02353255b2138ccbf766570fbf0581a36309519ed75022d695b9caa82de9b03"
+ },
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected",
+  "message": "5 1 3"
+ },
+ "acceptance": "user selection 5 1 3, 2026-12-07"
+}

@@ -1,0 +1,121 @@
+{
+ "atelier": "samguk",
+ "card": "정욱",
+ "faction": "wei",
+ "role": "strategist",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "obsidian",
+   "impression": "icy",
+   "expr": "serious",
+   "skin_tone": "porcelain",
+   "age": "early_30s",
+   "eye_size": "medium",
+   "eye_tilt": "up",
+   "mark": "dark_lip",
+   "brows": "straight_thin",
+   "nose": "high_bridge",
+   "lips": "thin_bow",
+   "face_shape": "v_line",
+   "eyes": "peach_blossom"
+  },
+  "silhouette": {
+   "body": "tall_curvy",
+   "hair_color": "chestnut",
+   "hair": "voluminous",
+   "bangs": "baby"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "정욱_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "SUMMARY: hairstyle a waist-length curtain of tight curls with a clean centre part and no bangs; costume silhouette no armor — a long floor-length robe with wide sleeves and a broad sash, a long elegant falling silhouette; design idea Overlapping sleeve folds converge into a single severe vertical edge like converging campaign routes.; face an elegant, refined presence; expression a cool, faint smile.\n\nA full-body character image, vertical 2:3 (1024×1536): Cheng Yu of the Romance of the Three Kingdoms, reimagined as an adult woman — the strategist who stood beside Cao Cao in every crisis.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: an elegant, refined presence; fair skin; softly rounded adult face with gentle cheekbones and a defined chin; long almond-shaped eyes; azure-blue eyes; thick, straight brows; a small button nose with a rounded tip; full lips; high, prominent cheekbones; close-set eyes; a soft, plump aegyo-sal fold under the eyes.\nBody and hair: hourglass-figured — full bust and hips, distinctly narrow-waisted build; a waist-length curtain of tight curls with a clean centre part and no bangs; silver-white hair.\nLegend, carried in her design and bearing: fierce resolve and ruthless plans, tall and severe.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: a strategist's scholar robes — flowing layered silk robes with wide sleeves, a scholar's guan cap or silk ribbon, a feather fan or bound bamboo scrolls, a jade pendant. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: no armor — a long floor-length robe with wide sleeves and a broad sash, a long elegant falling silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: triple-layered silk cuffs; a linked jade-plaque belt.\nDesign idea: Overlapping sleeve folds converge into a single severe vertical edge like converging campaign routes.\nColours: deep navy blue, black lacquer, ivory white, blackened steel trim and a touch of deep crimson.\nSignature item: a war map of the Central Plains. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Cao Wei in northern China, around 200–235 AD: the walled capitals of Xuchang, Ye and Luoyang, rammed-earth ramparts and tiled watchtowers, black-and-navy banners over vast northern plains, armoured cavalry, bronze ritual vessels and lacquered halls.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her map held loosely at her side, a cool, faint smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 魏 or 程, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-06",
+ "record": "records/정욱/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "정욱",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "정욱|samguk": {}
+  },
+  "looks": {
+   "정욱|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "정욱|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "execution": "sam-chengyu-278948e-20261207",
+ "imported": "2026-12-07",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "gpt1",
+  "design": "gpt_free",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "5d54e6a693be1976f86a26953277db67242f4b41c7d037c2f5112a5385b9b632",
+  "prompt_sha256": "fb4a3f8a85989ebef0da78773e43fe45dc27dab6fc0c56f5f1f84c877fd66450",
+  "prompt_form": "en-prompt",
+  "webp": {
+   "quality": 90
+  },
+  "selection_number": 5,
+  "free_prompt": "SUMMARY: hairstyle a waist-length curtain of tight curls with a clean centre part and no bangs; costume silhouette no armor — a long floor-length robe with wide sleeves and a broad sash, a long elegant falling silhouette; design idea Overlapping sleeve folds converge into a single severe vertical edge like converging campaign routes.; face an elegant, refined presence; expression a cool, faint smile.\n\nA full-body character image, vertical 2:3 (1024×1536): Cheng Yu of the Romance of the Three Kingdoms, reimagined as an adult woman — the strategist who stood beside Cao Cao in every crisis.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early thirties — a poised, graceful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: an elegant, refined presence; fair skin; softly rounded adult face with gentle cheekbones and a defined chin; long almond-shaped eyes; azure-blue eyes; thick, straight brows; a small button nose with a rounded tip; full lips; high, prominent cheekbones; close-set eyes; a soft, plump aegyo-sal fold under the eyes.\nBody and hair: hourglass-figured — full bust and hips, distinctly narrow-waisted build; a waist-length curtain of tight curls with a clean centre part and no bangs; silver-white hair.\nLegend, carried in her design and bearing: fierce resolve and ruthless plans, tall and severe.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: a strategist's scholar robes — flowing layered silk robes with wide sleeves, a scholar's guan cap or silk ribbon, a feather fan or bound bamboo scrolls, a jade pendant. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: no armor — a long floor-length robe with wide sleeves and a broad sash, a long elegant falling silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: triple-layered silk cuffs; a linked jade-plaque belt.\nDesign idea: Overlapping sleeve folds converge into a single severe vertical edge like converging campaign routes.\nColours: deep navy blue, black lacquer, ivory white, blackened steel trim and a touch of deep crimson.\nSignature item: a war map of the Central Plains. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Cao Wei in northern China, around 200–235 AD: the walled capitals of Xuchang, Ye and Luoyang, rammed-earth ramparts and tiled watchtowers, black-and-navy banners over vast northern plains, armoured cavalry, bronze ritual vessels and lacquered halls.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her map held loosely at her side, a cool, faint smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 魏 or 程, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "summary": "SUMMARY: hairstyle a waist-length curtain of tight curls with a clean centre part and no bangs; costume silhouette no armor — a long floor-length robe with wide sleeves and a broad sash, a long elegant falling silhouette; design idea Overlapping sleeve folds converge into a single severe vertical edge like converging campaign routes.; face an elegant, refined presence; expression a cool, faint smile.",
+  "hair_family": "very_long"
+ },
+ "qa": {
+  "reviewed": true,
+  "reviewer": "sam-chengyu-278948e-20261207",
+  "anatomy": "ok",
+  "observations": [
+   "One adult woman, full figure within frame, expected world setting",
+   "More polished rendering than the requested visible 2D brushwork",
+   "No regeneration performed"
+  ],
+  "exposure": "match",
+  "passed": false,
+  "image_sha256": "5d54e6a693be1976f86a26953277db67242f4b41c7d037c2f5112a5385b9b632"
+ },
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected",
+  "message": "5 1 3"
+ },
+ "acceptance": "user selection 5 1 3, 2026-12-07"
+}

@@ -1,0 +1,175 @@
+{
+ "atelier": "samguk",
+ "card": "정욱",
+ "faction": "wei",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "정욱_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "lace_trim",
+   "acc": "brooch",
+   "pattern": "animal"
+  },
+  "era": "now",
+  "place": "street_rooftop",
+  "ofam": "gothic",
+  "item": "gt_capelet_dress",
+  "posture": "sit_edge",
+  "support": "hip_edge",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "wand_dip",
+  "legs": "",
+  "gaze": "",
+  "turn": "front",
+  "time": "neon",
+  "event": "tr_sly_note",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "deep",
+  "shade": "ink_teal",
+  "expr": "mischievous",
+  "preset": "edge_both",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "defiant"
+  },
+  "reaction": {
+   "id": "defiant.ev",
+   "sit": "ev.prank",
+   "lead": "second",
+   "gap": false,
+   "ko": "어깨 펴고 턱 내밀어 맞섬",
+   "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+   "expr": "mildly_annoyed"
+  }
+ },
+ "file": "정욱_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Cheng Yu of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — fierce resolve and ruthless plans, tall and severe — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep navy blue, black lacquer, ivory white, blackened steel trim and a touch of deep crimson). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a city rooftop with a water tank, string lights and the skyline\nEVENT — the picture is about this instant, caught mid-way: she has just slipped a folded note into someone's sleeve as they walked past and is now gazing innocently up at the ceiling, hands folded, while the note's corner peeks out of their cuff.\nTime of day: night under neon and signage light, coloured reflections.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a short dark dress with a hooded capelet and over-the-knee boots — in deep ink teal with a tasteful leopard print; the outfit colour reads clearly at first glance; styled with fine lace trim along the edges and a small enamel brooch on the lapel or neckline\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-06",
+ "record": "records/정욱/fantasy-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "정욱",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "정욱": {
+    "era": "now",
+    "place": "street_rooftop",
+    "ofam": "gothic",
+    "treeV": 2,
+    "prop": "",
+    "preset": "edge_both",
+    "use": "wand_dip",
+    "posture": "sit_edge",
+    "support": "hip_edge",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "legs": "",
+    "gaze": "",
+    "item": "gt_capelet_dress",
+    "expr": "mischievous",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "deep",
+    "shade": "ink_teal",
+    "event": "tr_sly_note",
+    "time": "neon",
+    "light": "side",
+    "spot": "right_third",
+    "depth": "deep",
+    "view": "foreground",
+    "turn": "front",
+    "ostyle": {
+     "material": "lace_trim",
+     "acc": "brooch",
+     "pattern": "animal"
+    },
+    "temper": {
+     "base": "haughty",
+     "second": "defiant"
+    },
+    "reaction": {
+     "id": "defiant.ev",
+     "sit": "ev.prank",
+     "lead": "second",
+     "gap": false,
+     "ko": "어깨 펴고 턱 내밀어 맞섬",
+     "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+     "expr": "mildly_annoyed"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "a6857a4774f4f4fae1e3ffad5dfc5b228cbf2c5cff31abeda779bb5bf9f2204e",
+  "ref_sha256": "1f10a7466856d385894b4a5c8cdfb8dcb2ebb22029ee5d458f8c84bc6fb85c4f",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "9585f0ea0d3cd19365cbbaf515594c2b83e5710ee0c6fb5a39bfc3882175105c",
+  "retries": []
+ },
+ "execution": "sam-chengyu-278948e-20261207",
+ "imported": "2026-12-07",
+ "acceptance": "user approved generation and normal main push; selected 5 1 3",
+ "qa": {
+  "reviewer": "sam-chengyu-278948e-20261207",
+  "image_sha256": "a6857a4774f4f4fae1e3ffad5dfc5b228cbf2c5cff31abeda779bb5bf9f2204e",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Same selected hair colour and recognisable facial identity retained; adult body proportions remain consistent with reference.",
+   "No obvious extra or disconnected arm or leg; visible hands connect through wrists; partly hidden fingers are not independently countable.",
+   "Rendered aspect verified against planner; original retained without exposure-based regeneration.",
+   "Rooftop, dark capelet outfit and sly upward gaze read; bubble-wand activity is absent and the passing-sleeve prank is not clearly visible."
+  ],
+  "cause": "The generated scene prioritised the event or reference aesthetic over some framing, garment or prop details."
+ },
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}
