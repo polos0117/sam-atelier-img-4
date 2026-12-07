@@ -1,0 +1,135 @@
+{
+ "atelier": "samguk",
+ "card": "장로",
+ "faction": "qun",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "장로_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "airship_deck",
+  "ofam": "office",
+  "item": "of_blazer_dress",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "face_close",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "out",
+  "use": "ticket_show",
+  "legs": "",
+  "gaze": "camera",
+  "time": "dawn",
+  "evkind": "rush",
+  "ofree": true,
+  "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; the lounge of an airship gondola — standing; the plaza at the foot of a roller coaster — slips on a pair of dark sunglasses; terraced tea fields on a misty Sichuan hillside — standing; a sunny garden lawn with a low picket fence and a bench — standing; a vast fantasy library of towering shelves — standing; a stage under a painted night sky of crystal stars — sitting on the ground; long mossy stone steps climbing to the carved gate of a mountain sect — standing with one foot up on a step; inside a canvas bell tent at a glamping site — sitting on the ground; a clear spring glowing with soft blue light in a mossy grotto — standing and leaning her upper body forward toward the camera from the hips; an editorial photo studio with a seamless backdrop and dramatic lights — standing; the Changban Bridge memorial — walking; the inside of a quiet subway car — lets go of a slice of buttered toast now held in her mouth by one bitten corner; an open pavilion floating above a sea of clouds at sunrise — standing at a waist-high railing or sill",
+  "expr": "candid",
+  "preset": "sip_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "caring"
+  }
+ },
+ "file": "장로_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhang Lu of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — mystic benevolence, Taoist robes, rice offerings — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (dusk blue, white, black, cinnabar red, copper trim and a touch of amethyst). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a Taoist talisman sword) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a Han-era inn — holds her keepsake at chest height; the lounge of an airship gondola — standing; the plaza at the foot of a roller coaster — slips on a pair of dark sunglasses; terraced tea fields on a misty Sichuan hillside — standing; a sunny garden lawn with a low picket fence and a bench — standing; a vast fantasy library of towering shelves — standing; a stage under a painted night sky of crystal stars — sitting on the ground; long mossy stone steps climbing to the carved gate of a mountain sect — standing with one foot up on a step; inside a canvas bell tent at a glamping site — sitting on the ground; a clear spring glowing with soft blue light in a mossy grotto — standing and leaning her upper body forward toward the camera from the hips; an editorial photo studio with a seamless backdrop and dramatic lights — standing; the Changban Bridge memorial — walking; the inside of a quiet subway car — lets go of a slice of buttered toast now held in her mouth by one bitten corner; an open pavilion floating above a sea of clouds at sunrise — standing at a waist-high railing or sill.\nPlace: …\nActivity: …\nPose: …\nFraming: …\nEvent (required — kind: a rush — she is late, chasing something or racing against time): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face-only), cause and reaction both in frame, or wide; contrast this set's other events.\nTemperament: gentle, with a streak of caring — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): dawn — the first pale light, cool and quiet, the sky just turning — set your scene at this time.\nOutfit: … (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-07",
+ "record": "records/장로/fantasy-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "장로",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "장로": {
+    "era": "now",
+    "place": "airship_deck",
+    "ofam": "office",
+    "treeV": 2,
+    "prop": "",
+    "preset": "sip_close",
+    "use": "ticket_show",
+    "posture": "sit_chair",
+    "support": "back_seat",
+    "frame": "face_close",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "out",
+    "legs": "",
+    "gaze": "camera",
+    "item": "of_blazer_dress",
+    "expr": "candid",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "evkind": "rush",
+    "time": "dawn",
+    "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; the lounge of an airship gondola — standing; the plaza at the foot of a roller coaster — slips on a pair of dark sunglasses; terraced tea fields on a misty Sichuan hillside — standing; a sunny garden lawn with a low picket fence and a bench — standing; a vast fantasy library of towering shelves — standing; a stage under a painted night sky of crystal stars — sitting on the ground; long mossy stone steps climbing to the carved gate of a mountain sect — standing with one foot up on a step; inside a canvas bell tent at a glamping site — sitting on the ground; a clear spring glowing with soft blue light in a mossy grotto — standing and leaning her upper body forward toward the camera from the hips; an editorial photo studio with a seamless backdrop and dramatic lights — standing; the Changban Bridge memorial — walking; the inside of a quiet subway car — lets go of a slice of buttered toast now held in her mouth by one bitten corner; an open pavilion floating above a sea of clouds at sunrise — standing at a waist-high railing or sill",
+    "temper": {
+     "base": "gentle",
+     "second": "caring"
+    }
+   }
+  }
+ },
+ "execution": "sam-zhanglu-78768e9",
+ "imported": "2026-12-07",
+ "acceptance": "user_approval_2026-12-07; user_selection_1_1_2",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "ref_sha256": "f09b2cb4b25082c65512ab112868e168ab667da722b668d802f29eed3180ff84",
+  "png_sha256": "68ab734c3338de766758f097b5dff1da01ea40387eebd41ce29fb1febfab02c2",
+  "webp": {
+   "quality": 90
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "cc1a52819ca23a56488531abb97f4ef2f06f1bbfb9d4887a522b00d4009969fd",
+  "free_design": "FREE DESIGN:\nPlace: a deserted modern ferry terminal concourse just before sunrise, cool dawn light through tall glass doors\nActivity: her small wheeled breakfast cooler has started rolling toward the open boarding ramp; she springs forward mid-stride to catch its raised handle, determined to keep its rice breakfasts from spilling as the ferry gate begins to close\nPose: leaning forward in an unmistakable running lunge, right arm stretched forward to grab the cooler handle, left arm reaching sideways as a counterbalance in clear view, legs in a long grounded stride, eyes on the escaping cooler; neither arm behind her body\nFraming: vertical environmental full-figure action view at waist-height camera, her whole running body and the runaway cooler visible with ferry doorway behind\nOutfit: a coral-red cross-wrap halter jumpsuit in soft matte crepe, asymmetric diagonal bodice panels, open back and one high split along a loose trouser leg, wide ivory canvas belt and simple white trainers; deep secure neckline and bare shoulders",
+  "free_prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhang Lu of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — mystic benevolence, Taoist robes, rice offerings — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (dusk blue, white, black, cinnabar red, copper trim and a touch of amethyst). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a Taoist talisman sword) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a Han-era inn — holds her keepsake at chest height; the lounge of an airship gondola — standing; the plaza at the foot of a roller coaster — slips on a pair of dark sunglasses; terraced tea fields on a misty Sichuan hillside — standing; a sunny garden lawn with a low picket fence and a bench — standing; a vast fantasy library of towering shelves — standing; a stage under a painted night sky of crystal stars — sitting on the ground; long mossy stone steps climbing to the carved gate of a mountain sect — standing with one foot up on a step; inside a canvas bell tent at a glamping site — sitting on the ground; a clear spring glowing with soft blue light in a mossy grotto — standing and leaning her upper body forward toward the camera from the hips; an editorial photo studio with a seamless backdrop and dramatic lights — standing; the Changban Bridge memorial — walking; the inside of a quiet subway car — lets go of a slice of buttered toast now held in her mouth by one bitten corner; an open pavilion floating above a sea of clouds at sunrise — standing at a waist-high railing or sill.\nPlace: a deserted modern ferry terminal concourse just before sunrise, cool dawn light through tall glass doors\nActivity: her small wheeled breakfast cooler has started rolling toward the open boarding ramp; she springs forward mid-stride to catch its raised handle, determined to keep its rice breakfasts from spilling as the ferry gate begins to close\nPose: leaning forward in an unmistakable running lunge, right arm stretched forward to grab the cooler handle, left arm reaching sideways as a counterbalance in clear view, legs in a long grounded stride, eyes on the escaping cooler; neither arm behind her body\nFraming: vertical environmental full-figure action view at waist-height camera, her whole running body and the runaway cooler visible with ferry doorway behind\nEvent (required — kind: a rush — she is late, chasing something or racing against time): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face-only), cause and reaction both in frame, or wide; contrast this set's other events.\nTemperament: gentle, with a streak of caring — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): dawn — the first pale light, cool and quiet, the sky just turning — set your scene at this time.\nOutfit: a coral-red cross-wrap halter jumpsuit in soft matte crepe, asymmetric diagonal bodice panels, open back and one high split along a loose trouser leg, wide ivory canvas belt and simple white trainers; deep secure neckline and bare shoulders\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "68ab734c3338de766758f097b5dff1da01ea40387eebd41ce29fb1febfab02c2",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "선택된 세계컷과 얼굴·머리색·체형을 대조.",
+   "팔다리·손의 자연스러운 연결과 해당 화면비 확인.",
+   "일상 의상으로 변경, 실물 무기 없음."
+  ]
+ }
+}

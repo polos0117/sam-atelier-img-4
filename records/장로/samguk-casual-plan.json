@@ -1,0 +1,406 @@
+{
+ "card": "장로",
+ "world": "samguk",
+ "seed": 655064512,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:fullmetal_alchemist/sheer_robe · situ:splash · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../zhanglu/usage/sam-atelier-img,../zhanglu/usage/sam-atelier-img-2,../zhanglu/usage/sam-atelier-img-3,../zhanglu/usage/sam-atelier-img-4",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "beach_volleyball",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_strap",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "strap_slip",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_out_blazer",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_red",
+   "time": "forenoon",
+   "weather": "spring",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "acc": "choker",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_cliff_pavilion",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_crochet_cover",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "gunmetal",
+   "event": "wear_cover_knot",
+   "time": "overcast",
+   "light": "back",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_lookback",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__lg_feather_robe",
+   "cosplay": {
+    "game": "fullmetal_alchemist",
+    "character": "Olivier Mira Armstrong",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_feather_robe",
+     "design": "cosplay.sheer_robe.lg_feather_robe",
+     "ko": "깃털 트림 숏 로브 + 새틴 세트",
+     "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_feather_robe"
+     }
+    }
+   },
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_mist_arrive",
+   "time": "night",
+   "hair": "messy_bun",
+   "depth": "deep",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_shrine",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "collarbone_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "chest_hand",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_sheath_dress",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dawn",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; the lounge of an airship gondola — standing; the plaza at the foot of a roller coaster — slips on a pair of dark sunglasses; terraced tea fields on a misty Sichuan hillside — standing; a sunny garden lawn with a low picket fence and a bench — standing; a vast fantasy library of towering shelves — standing; a stage under a painted night sky of crystal stars — sitting on the ground; long mossy stone steps climbing to the carved gate of a mountain sect — standing with one foot up on a step; a beach volleyball court on soft sand — standing with her back gently arched and her weight shifted onto one hip; a small open pavilion with upturned eaves perched on a sheer mountain cliff above a sea of clouds — standing; a stage under a painted night sky of crystal stars — kneeling on the ground; the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill; a water park wave pool — standing balanced on her board; a traditional archery ground beside a temple wall — standing",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_jumpsuit",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "mid_wash",
+   "event": "fireworks_first",
+   "depth": "flat",
+   "ostyle": {
+    "layer": "shoulders_draped",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "waterpark_wave",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_ride_far",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "board_knees",
+   "gaze": "horizon",
+   "item": "sw_mesh_layer",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "black_camel",
+   "situ": "splash",
+   "time": "neon",
+   "spot": "right_third",
+   "turn": "right",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "relaxed_wide",
+    "acc": "square_glasses"
+   },
+   "moment": "sand_legs",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "nation",
+   "place": "nation_laundry",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "rs_short_kaftan",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "work_moment",
+   "time": "morning",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; the lounge of an airship gondola — standing; the plaza at the foot of a roller coaster — slips on a pair of dark sunglasses; terraced tea fields on a misty Sichuan hillside — standing; a sunny garden lawn with a low picket fence and a bench — standing; a vast fantasy library of towering shelves — standing; a stage under a painted night sky of crystal stars — sitting on the ground; long mossy stone steps climbing to the carved gate of a mountain sect — standing with one foot up on a step; a beach volleyball court on soft sand — standing with her back gently arched and her weight shifted onto one hip; a small open pavilion with upturned eaves perched on a sheer mountain cliff above a sea of clouds — standing; a stage under a painted night sky of crystal stars — kneeling on the ground; the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill; a water park wave pool — standing balanced on her board; a traditional archery ground beside a temple wall — standing",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_archery",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "od_rain_shell",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "amethyst",
+   "time": "golden",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

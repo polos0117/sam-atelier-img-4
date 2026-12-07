@@ -1,0 +1,167 @@
+{
+ "atelier": "samguk",
+ "card": "장로",
+ "faction": "qun",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "장로_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "sleeves_up",
+   "fit": "relaxed_wide",
+   "acc": "square_glasses"
+  },
+  "era": "now",
+  "place": "waterpark_wave",
+  "ofam": "streetwear",
+  "item": "sw_mesh_layer",
+  "posture": "board_stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "balance_both",
+  "left": "balance_both",
+  "use": "",
+  "legs": "board_knees",
+  "gaze": "horizon",
+  "turn": "right",
+  "time": "neon",
+  "moment": "sand_legs",
+  "spot": "right_third",
+  "color": "twotone",
+  "shade": "black_camel",
+  "situ": "splash",
+  "expr": "serious",
+  "preset": "board_ride_far",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "gentle.stranger.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+   "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+   "expr": "soft_smile"
+  }
+ },
+ "file": "장로_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhang Lu of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — mystic benevolence, Taoist robes, rice offerings — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (dusk blue, white, black, cinnabar red, copper trim and a touch of amethyst). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a Taoist talisman sword) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a water park wave pool, a long rolling wave breaking toward a gently sloped tiled shore, palm planters and loungers along the edge\nTime of day: night under neon and signage light, coloured reflections.\nSmall moment: a dusting of pale sand clings to her knees and calves.\nOutfit: an opaque fitted top layered under a loose mesh long-sleeve, with low-slung cargo trousers — in two clearly contrasting colours, black and warm camel, each on its own piece or panel; both colours read clearly at first glance; styled with sleeves pushed up to the elbows, a relaxed, slouchy wide-leg cut and black square-framed glasses; right now — a wave or a burst of spray from the slide has just broken over her — water streams down her skin and drips from her hair and chin, droplets glittering, the fabric slick and clinging to her body line; the fabric stays opaque\nPOSTURE: standing balanced on her board, feet set apart across it, knees softly bent, her silhouette steady.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly below, looking up at her; she is placed in the right third of the frame, open space of the place to her left.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both arms are held out wide for balance.\nLEGS: knees softly bent, feet planted apart across the board.\nREACTION: she has turned her shoulders aside to make room for others, her head tilted in welcome. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-07",
+ "record": "records/장로/samguk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "장로",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "장로": {
+    "era": "now",
+    "place": "waterpark_wave",
+    "ofam": "streetwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "board_ride_far",
+    "use": "",
+    "posture": "board_stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "balance_both",
+    "left": "balance_both",
+    "legs": "board_knees",
+    "gaze": "horizon",
+    "item": "sw_mesh_layer",
+    "expr": "serious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "twotone",
+    "shade": "black_camel",
+    "situ": "splash",
+    "time": "neon",
+    "spot": "right_third",
+    "turn": "right",
+    "ostyle": {
+     "wear": "sleeves_up",
+     "fit": "relaxed_wide",
+     "acc": "square_glasses"
+    },
+    "moment": "sand_legs",
+    "temper": {
+     "base": "gentle",
+     "second": "caring"
+    },
+    "reaction": {
+     "id": "gentle.stranger.2",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+     "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+     "expr": "soft_smile"
+    }
+   }
+  }
+ },
+ "execution": "sam-zhanglu-78768e9",
+ "imported": "2026-12-07",
+ "acceptance": "user_approval_2026-12-07; user_selection_1_1_2",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "ref_sha256": "7d01d03cc610427f76eeb78d5af269dc6e89d77a5e8559c6d30061a29da5687c",
+  "png_sha256": "8fd3c015e011602af20e434cb272e16b9dbf0ff4ab62ff4e7c3931c4bc4a7272",
+  "webp": {
+   "quality": 90
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "2f64bd8e25d5b47238bda722bdca738c4f99f625de29e687ce97c6894d2d629b"
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "8fd3c015e011602af20e434cb272e16b9dbf0ff4ab62ff4e7c3931c4bc4a7272",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "선택된 세계컷과 얼굴·머리색·체형을 대조.",
+   "팔다리·손의 자연스러운 연결과 해당 화면비 확인.",
+   "일상 의상으로 변경, 실물 무기 없음."
+  ]
+ }
+}

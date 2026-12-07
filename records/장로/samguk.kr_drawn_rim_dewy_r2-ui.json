@@ -1,0 +1,122 @@
+{
+ "atelier": "samguk",
+ "card": "장로",
+ "faction": "qun",
+ "role": "lord",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "sapphire",
+   "impression": "mysterious",
+   "expr": "calm",
+   "skin_tone": "fair",
+   "age": "nineteen",
+   "eye_size": "large",
+   "eye_tilt": "down",
+   "mark": "scar",
+   "brows": "soft_round",
+   "nose": "straight_narrow",
+   "lips": "full_wide",
+   "face_shape": "oval",
+   "eyes": "round_large"
+  },
+  "silhouette": {
+   "body": "tall_curvy",
+   "hair_color": "ink_green",
+   "hair": "floor_length",
+   "bangs": "choppy"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "장로_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Zhang Lu of the Romance of the Three Kingdoms, reimagined as an adult woman — the Taoist ruler who governed Hanzhong for thirty years with the Five Pecks of Rice.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: an enigmatic, mysterious aura — an unreadable, veiled gaze; fair skin; smooth oval face with a gently tapered chin; large eyes — round, open eyes, outer eye corners turned down; soft rounded brows; a straight, narrow nose with a high slim bridge; full lips; sapphire-blue eyes; a thin faint scar through one eyebrow.\nBody and hair: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist build; floor-length loose hair trailing behind her with choppy uneven bangs; ink-black hair with a deep green sheen.\nLegend, carried in her design and bearing: mystic benevolence, Taoist robes, rice offerings.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Han-dynasty ruler's regalia — layered silk robes in her faction's colours with broad embroidered sleeves, a jade-and-gold guan headpiece or a mian crown with beaded strings, jade pendants at the sash, a ceremonial jian sword at the belt. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: layered trailing court regalia with a tall crown, long hanging sashes and jade pendants — a ceremonial, stately silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: dusk blue, white, black, cinnabar red, copper trim and a touch of amethyst.\nSignature item: a Taoist talisman sword. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: the chaos of the late Eastern Han, around 184–200 AD: burning Luoyang, the Hulao Pass, Yellow Turban fields, warlord camps of rival banners, frontier steppe and the southern jungles of the Nanman.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon lowered point-down at her side, a soft smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 雄 or 張, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-07",
+ "record": "records/장로/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "장로",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "장로|samguk": {}
+  },
+  "looks": {
+   "장로|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "장로|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "execution": "sam-zhanglu-78768e9",
+ "imported": "2026-12-07",
+ "qa": {
+  "reviewer": "gpt",
+  "size": [
+   1024,
+   1536
+  ],
+  "one_figure": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "전신과 양발, 단일 인물 확인.",
+   "생성 원본 보존; 노출을 이유로 재생성하지 않음."
+  ],
+  "review": {
+   "by": "user",
+   "result": "pending"
+  }
+ },
+ "acceptance": "user_selection_1_1_2; user_approval_2026-12-07",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "7d01d03cc610427f76eeb78d5af269dc6e89d77a5e8559c6d30061a29da5687c",
+  "webp": {
+   "quality": 90
+  },
+  "variant": "ours1",
+  "design": "ours",
+  "selection": 1,
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "632c8cccc362b8af032abcd63cd9e01f9667bb612e05b74fdfb6cb90415c3107"
+ }
+}
