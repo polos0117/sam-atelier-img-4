@@ -1,0 +1,177 @@
+{
+ "atelier": "samguk",
+ "card": "마대",
+ "faction": "shu",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "마대_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "crinkle_silk",
+   "layer": "shawl",
+   "acc": "hair_scarf",
+   "pattern": "plain"
+  },
+  "era": "nation",
+  "place": "nation_jianghu_inn",
+  "ofam": "resort",
+  "item": "sundress_backless",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "day_indoor",
+  "event": "armful_slide.cup",
+  "light": "back",
+  "spot": "right_third",
+  "depth": "layered",
+  "color": "tonal",
+  "shade": "tonal_pink",
+  "expr": "determined",
+  "preset": "walk_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "calm.any.2",
+   "sit": "ev.mishap",
+   "lead": "base",
+   "gap": false,
+   "ko": "숨 고르고 어깨 내려앉음",
+   "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+   "expr": "calm"
+  },
+  "poseBy": "event"
+ },
+ "file": "마대_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Ma Dai of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — a quiet, steady Xiliang warrior in brocade-trimmed armor, the blade that struck down the rebel Wei Yan — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (jade green, earthen brown, white jade, brass trim and a touch of lapis blue, with small accents of desert sand and rust orange (the Liang frontier)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a curved Xiliang saber) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside her own world — the world of the attached image — as if she simply lives there: Shu Han in the Sichuan basin, around 208–263 AD: the city of Chengdu, cliffside plank roads over gorges, mist-wrapped mountains and bamboo forests, peach orchards, green-and-gold banners. Its architecture, props, light and weather show the world; no second character, no readable text other than the single character 蜀 or 馬. Her clothes stay the everyday outfit SCENE describes, not regalia or armor. This corner of her world is the jianghu of wuxia legend — the wandering martial world of misty peaks, bamboo seas, roadside inns and moonlit rooftops, where masters cross treetops and water with lightness skill and inner qi stirs the air around them; the mood is wuxia romance and quiet mastery, not a battlefield.\n\nSCENE (chosen):\nPlace: the upper floor of a busy roadside inn of the jianghu martial world — worn wooden tables, earthenware wine jars, paper lanterns, a conical bamboo hat left on a neighbouring table, an open railing over the dusty street\nEVENT — the picture is about this instant, caught mid-way: she is carrying far too much — her cup and an armful of other things are sliding loose and she is catching them all at once, balanced on one foot.\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a backless halter sundress with a short flared hem and espadrilles — in layered pinks — blush, rose and deep berry, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with lightly crinkled silk, a soft shawl draped around the shoulders and a printed scarf tied as a headband\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she draws one slow breath, her shoulders settling and her back straight, perfectly composed, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-07",
+ "refDesign": "gpt_free",
+ "record": "records/마대/samguk-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "마대",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "마대": {
+    "era": "nation",
+    "place": "nation_jianghu_inn",
+    "ofam": "resort",
+    "treeV": 2,
+    "prop": "",
+    "preset": "walk_high",
+    "use": "",
+    "posture": "walk",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "sundress_backless",
+    "expr": "determined",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "tonal",
+    "shade": "tonal_pink",
+    "event": "armful_slide.cup",
+    "time": "day_indoor",
+    "light": "back",
+    "spot": "right_third",
+    "depth": "layered",
+    "turn": "",
+    "ostyle": {
+     "material": "crinkle_silk",
+     "layer": "shawl",
+     "acc": "hair_scarf",
+     "pattern": "plain"
+    },
+    "poseBy": "event",
+    "temper": {
+     "base": "calm",
+     "second": "nimble"
+    },
+    "reaction": {
+     "id": "calm.any.2",
+     "sit": "ev.mishap",
+     "lead": "base",
+     "gap": false,
+     "ko": "숨 고르고 어깨 내려앉음",
+     "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+     "expr": "calm"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "22783ff9a0a64d2a90e9dcfc4673a78f77798ff37864c1a415a4711201fd881f",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "45edd0a39dfbad1746f36b2bec73eaa4aeb320b4116378476848b412cc155937",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "b1519262df45b8144758e185c2afb817e5104d919d40bfee316ac7d6b6322f38",
+  "retries": []
+ },
+ "execution": "sam-madai-147b",
+ "imported": "2026-12-07",
+ "acceptance": "user authorized completion and publication; selected worlds 6/5/5",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "sam-madai-147b",
+  "image_sha256": "45edd0a39dfbad1746f36b2bec73eaa4aeb320b4116378476848b412cc155937",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Pink dress and inn setting match; slipping cups drive an active balancing step, as requested by the event.",
+   "Visible limb connections reviewed; no obvious extra or detached arms or legs. Small or occluded finger details may not be fully resolved.",
+   "No regeneration performed."
+  ],
+  "cause": ""
+ }
+}
