@@ -1,0 +1,148 @@
+{
+ "atelier": "samguk",
+ "card": "마량",
+ "faction": "shu",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "마량_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "heritage",
+  "place": "heritage_tower",
+  "ofam": "active",
+  "item": "marker_suit",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "cheek",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "golden",
+  "evkind": "work_moment",
+  "ofree": true,
+  "ofreeFamily": "swimwear",
+  "ofreeSitu": "free",
+  "ofreeRecent": "a scholar's study stacked with bound bamboo slips — standing close to a high shelf or line; an old Chengdu teahouse with bamboo chairs — standing; a stage under a painted night sky of crystal stars — standing; A modern commuter ferry boarding gate at blue hour — She has lost track of time while reading and sprints to catch the last ferry; A quiet indoor swimming lane after adult lessons — Her curiosity has made her balance the waterproof book on a kickboard; a roller rink under coloured lights — fills a bright plastic water gun under a tap; a restored wooden plank road bolted to a sheer cliff in Sichuan — lying on her front; a vast fantasy library of towering shelves — standing close to a high shelf or line; a hotel suite with a city view and an open suitcase — snaps a compact mirror shut with one hand; a walkway through a forest dome inside a colony ship — sitting on the ground; a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand; a fashion runway under white spotlights — holds her keepsake up beside her face; a backstage dressing room with a bulb-lit mirror — standing at a work surface; a lantern-lit old-town street at night — standing",
+  "expr": "wink",
+  "preset": "cheek_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "charming"
+  }
+ },
+ "file": "마량_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Ma Liang of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — pale snow-white eyebrows that match her hair, gentle wisdom, diplomacy among the southern tribes — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (sage green, earthen brown, white jade, bronze trim and a touch of ice blue). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a scholar's study stacked with bound bamboo slips — standing close to a high shelf or line; an old Chengdu teahouse with bamboo chairs — standing; a stage under a painted night sky of crystal stars — standing; A modern commuter ferry boarding gate at blue hour — She has lost track of time while reading and sprints to catch the last ferry; A quiet indoor swimming lane after adult lessons — Her curiosity has made her balance the waterproof book on a kickboard; a roller rink under coloured lights — fills a bright plastic water gun under a tap; a restored wooden plank road bolted to a sheer cliff in Sichuan — lying on her front; a vast fantasy library of towering shelves — standing close to a high shelf or line; a hotel suite with a city view and an open suitcase — snaps a compact mirror shut with one hand; a walkway through a forest dome inside a colony ship — sitting on the ground; a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand; a fashion runway under white spotlights — holds her keepsake up beside her face; a backstage dressing room with a bulb-lit mirror — standing at a work surface; a lantern-lit old-town street at night — standing.\nPlace: a modern water-park wave-pool deck at golden hour, a low sun behind distant slides and five plain floating lane cushions beside the water\nActivity: As a volunteer mediator for a playful pool relay she has lined up five floating cushions, but the last one abruptly tugs its tether tight and pulls the detachable overskirt clasp loose at her hip. She bends her knees to brace, laughs gently and opens her free palm as if coaxing the wayward cushion to agree. The tugging tether and loosened side panel reveal the secure opaque swimsuit beneath without anything falling off.\nPose: standing in a short braced stance, right hand holding the taut cushion tether low in front of her waist, left palm extended toward the floating cushion at chest height; arms separated and elbows in front\nFraming: vertical full-body three-quarter view with her face, both hands, tether, five cushions and loosened overskirt panel visible\nOutfit family (required): swimwear — any swimwear outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nEvent (required — kind: a moment that has just happened in the middle of her work or role): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face-only), cause and reaction both in frame, or wide; contrast this set's other events.\nTemperament: gentle, with a streak of cute and coaxing — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): golden hour — warm low sun, long shadows — set your scene at this time.\nOutfit: a tangerine and cobalt colour-block one-piece swimsuit with a curved keyhole neckline and two small side cut-outs, opaque high-cut lower section, plus a detachable chalk-white short split overskirt held by one side clasp; plain rubber pool sandals\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: petite and compact yet curvaceous — full bust and rounded hips on a small frame — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-06",
+ "record": "records/마량/mecha-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "마량",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "마량": {
+    "era": "heritage",
+    "place": "heritage_tower",
+    "ofam": "active",
+    "treeV": 2,
+    "prop": "",
+    "preset": "cheek_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "cheek",
+    "left": "out",
+    "legs": "",
+    "gaze": "camera",
+    "item": "marker_suit",
+    "expr": "wink",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "evkind": "work_moment",
+    "time": "golden",
+    "ofreeFamily": "swimwear",
+    "ofreeSitu": "free",
+    "ofreeRecent": "a scholar's study stacked with bound bamboo slips — standing close to a high shelf or line; an old Chengdu teahouse with bamboo chairs — standing; a stage under a painted night sky of crystal stars — standing; A modern commuter ferry boarding gate at blue hour — She has lost track of time while reading and sprints to catch the last ferry; A quiet indoor swimming lane after adult lessons — Her curiosity has made her balance the waterproof book on a kickboard; a roller rink under coloured lights — fills a bright plastic water gun under a tap; a restored wooden plank road bolted to a sheer cliff in Sichuan — lying on her front; a vast fantasy library of towering shelves — standing close to a high shelf or line; a hotel suite with a city view and an open suitcase — snaps a compact mirror shut with one hand; a walkway through a forest dome inside a colony ship — sitting on the ground; a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand; a fashion runway under white spotlights — holds her keepsake up beside her face; a backstage dressing room with a bulb-lit mirror — standing at a work surface; a lantern-lit old-town street at night — standing",
+    "temper": {
+     "base": "gentle",
+     "second": "charming"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "95a8c4956010e76d7372dea9eef0c4faa2fcd731cbbcf7d012a8469921465250",
+  "ref_sha256": "e805e3dd9cfc849e83c81f1f2485f8efac1c9c484aeb4ef1b53e2db61a7441f8",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "d40883557350fc16a286c1cb943dd146c7034223c8e3e7f2a6f0d4d66739d9ea",
+  "retries": [],
+  "free_design": {
+   "Place": "a modern water-park wave-pool deck at golden hour, a low sun behind distant slides and five plain floating lane cushions beside the water",
+   "Activity": "As a volunteer mediator for a playful pool relay she has lined up five floating cushions, but the last one abruptly tugs its tether tight and pulls the detachable overskirt clasp loose at her hip. She bends her knees to brace, laughs gently and opens her free palm as if coaxing the wayward cushion to agree. The tugging tether and loosened side panel reveal the secure opaque swimsuit beneath without anything falling off.",
+   "Pose": "standing in a short braced stance, right hand holding the taut cushion tether low in front of her waist, left palm extended toward the floating cushion at chest height; arms separated and elbows in front",
+   "Framing": "vertical full-body three-quarter view with her face, both hands, tether, five cushions and loosened overskirt panel visible",
+   "Outfit": "a tangerine and cobalt colour-block one-piece swimsuit with a curved keyhole neckline and two small side cut-outs, opaque high-cut lower section, plus a detachable chalk-white short split overskirt held by one side clasp; plain rubber pool sandals"
+  },
+  "free_prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Ma Liang of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — pale snow-white eyebrows that match her hair, gentle wisdom, diplomacy among the southern tribes — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (sage green, earthen brown, white jade, bronze trim and a touch of ice blue). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a scholar's study stacked with bound bamboo slips — standing close to a high shelf or line; an old Chengdu teahouse with bamboo chairs — standing; a stage under a painted night sky of crystal stars — standing; A modern commuter ferry boarding gate at blue hour — She has lost track of time while reading and sprints to catch the last ferry; A quiet indoor swimming lane after adult lessons — Her curiosity has made her balance the waterproof book on a kickboard; a roller rink under coloured lights — fills a bright plastic water gun under a tap; a restored wooden plank road bolted to a sheer cliff in Sichuan — lying on her front; a vast fantasy library of towering shelves — standing close to a high shelf or line; a hotel suite with a city view and an open suitcase — snaps a compact mirror shut with one hand; a walkway through a forest dome inside a colony ship — sitting on the ground; a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand; a fashion runway under white spotlights — holds her keepsake up beside her face; a backstage dressing room with a bulb-lit mirror — standing at a work surface; a lantern-lit old-town street at night — standing.\nPlace: a modern water-park wave-pool deck at golden hour, a low sun behind distant slides and five plain floating lane cushions beside the water\nActivity: As a volunteer mediator for a playful pool relay she has lined up five floating cushions, but the last one abruptly tugs its tether tight and pulls the detachable overskirt clasp loose at her hip. She bends her knees to brace, laughs gently and opens her free palm as if coaxing the wayward cushion to agree. The tugging tether and loosened side panel reveal the secure opaque swimsuit beneath without anything falling off.\nPose: standing in a short braced stance, right hand holding the taut cushion tether low in front of her waist, left palm extended toward the floating cushion at chest height; arms separated and elbows in front\nFraming: vertical full-body three-quarter view with her face, both hands, tether, five cushions and loosened overskirt panel visible\nOutfit family (required): swimwear — any swimwear outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nEvent (required — kind: a moment that has just happened in the middle of her work or role): above all, this is not an ordinary everyday moment. Build the scene around one event of this kind that is happening to her, or because of her, right now — born from her own legend, traits or personality (what would only happen to her?). Show it mid-way: what has just happened, what her whole body is doing about it, and how the place and the people around her react.\nEvent distance: close (chest-up, waist-up, face-only), cause and reaction both in frame, or wide; contrast this set's other events.\nTemperament: gentle, with a streak of cute and coaxing — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): golden hour — warm low sun, long shadows — set your scene at this time.\nOutfit: a tangerine and cobalt colour-block one-piece swimsuit with a curved keyhole neckline and two small side cut-outs, opaque high-cut lower section, plus a detachable chalk-white short split overskirt held by one side clasp; plain rubber pool sandals\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: petite and compact yet curvaceous — full bust and rounded hips on a small frame — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "execution": "sam-maliang-e9e606",
+ "imported": "2026-12-07",
+ "acceptance": "User approved generation, commit and ordinary main update; selected 1 2 2",
+ "qa": {
+  "reviewer": "sam-maliang-e9e606",
+  "image_sha256": "95a8c4956010e76d7372dea9eef0c4faa2fcd731cbbcf7d012a8469921465250",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Approved world reference used; recognisable face, white hair and blue eyes retained, with scene-specific styling.",
+   "No obvious extra or disconnected human arm or leg; hands connect through wrists and elbows; partly hidden fingers cannot all be counted.",
+   "Actual aspect ratio verified against the generated prompt, including the square fantasy signature cut; no exposure-based regeneration.",
+   "Main setting, outfit and central gesture are recognisable; small rendering and decorative variations retained."
+  ]
+ },
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}
