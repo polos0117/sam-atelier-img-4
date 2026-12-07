@@ -1,0 +1,426 @@
+{
+ "card": "조비",
+ "world": "mecha",
+ "seed": 656116690,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:attack_on_titan/cutout_dress · situ:wind · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/e20d646938dd/zhoutai/index-usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "beach_volleyball",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lounger_drink",
+   "use": "bottle_hold",
+   "kind": "hold",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "legs_extended",
+   "gaze": "camera",
+   "item": "rp_teacher_cape_layer",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_green",
+   "time": "golden",
+   "light": "back",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_hangar",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hang_line",
+   "use": "",
+   "kind": "both",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "knit_dress_longboots",
+   "expr": "smug",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "amethyst",
+   "denier": "d60",
+   "event": "tr_heir_portrait",
+   "time": "day_indoor",
+   "hair": "hairband",
+   "light": "low_warm",
+   "spot": "right_third",
+   "turn": "",
+   "ostyle": {
+    "layer": "cropped_jacket",
+    "pattern": "floral"
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wave_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__cutout_mini",
+   "cosplay": {
+    "game": "attack_on_titan",
+    "character": "Pieck Finger",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__cutout_mini",
+     "design": "evening.cutout_mini",
+     "ko": "컷아웃 미니",
+     "en": "a cut-out mini dress",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cutout_mini"
+     }
+    }
+   },
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "broke_apart.tambourine",
+   "time": "night",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_lanternriver",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "ou_shoulder",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_glitter_bodysuit",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "polka",
+   "situ": "wind",
+   "time": "night",
+   "weather": "night_snow",
+   "hair": "one_side",
+   "light": "side",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "fit": "bodycon",
+    "layer": "shoulders_draped",
+    "acc": "choker"
+   },
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_boat",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_high_prop",
+   "use": "book_hold",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "of_trench_suit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "time": "dawn",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; an open pavilion floating above a sea of clouds at sunrise; an outdoor theatre of tiered seats facing a stage; a contemporary hillside funicular cabin suddenly stopped above an unfamiliar junction — The route-display has gone dark just as the cabin stops between branches; a quiet hotel sunroom with an enormous unfolded road map on the floor and warm golden-hour sunlight — She refuses to give up her seat to a travel bag that keeps tipping: she braces the bag upright with her left hand while snatching a drifting map with her right; an editorial photo studio with a seamless backdrop and dramatic lights; the upper balcony of a wooden pavilion with upturned eaves; an outdoor pool with lounge chairs and clear blue water; a beach volleyball court on soft sand — holds a water bottle at chest height; a hangar maintenance bay of her world — lifts a small storage box onto the shelf above her; a stage under a painted night sky of crystal stars — standing; a night river covered with floating paper lanterns — rests a red oil-paper umbrella open on her shoulder; a sunny garden lawn with a low picket fence and a bench — holds her keepsake in both hands in front of her; an old brush-and-ink shop in a heritage quarter — standing",
+   "often": [
+    "pastry",
+    "race"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "tram_inside",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pocket_look",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "pocket",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "sw_overall_shorts",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "lamplight",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; an open pavilion floating above a sea of clouds at sunrise; an outdoor theatre of tiered seats facing a stage; a contemporary hillside funicular cabin suddenly stopped above an unfamiliar junction — The route-display has gone dark just as the cabin stops between branches; a quiet hotel sunroom with an enormous unfolded road map on the floor and warm golden-hour sunlight — She refuses to give up her seat to a travel bag that keeps tipping: she braces the bag upright with her left hand while snatching a drifting map with her right; an editorial photo studio with a seamless backdrop and dramatic lights; the upper balcony of a wooden pavilion with upturned eaves; an outdoor pool with lounge chairs and clear blue water; a beach volleyball court on soft sand — holds a water bottle at chest height; a hangar maintenance bay of her world — lifts a small storage box onto the shelf above her; a stage under a painted night sky of crystal stars — standing; a night river covered with floating paper lanterns — rests a red oil-paper umbrella open on her shoulder; a sunny garden lawn with a low picket fence and a bench — holds her keepsake in both hands in front of her; an old brush-and-ink shop in a heritage quarter — standing",
+   "often": [
+    "pastry",
+    "race"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "pet_rabbit",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "side_chair_read",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "at_prop",
+   "item": "od_bib_overall",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "tangerine",
+   "denier": "d40",
+   "time": "overcast",
+   "light": "dappled",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "acc": "sport_sunglasses"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_inkshop",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "of_sheath_dress",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "charcoal",
+   "time": "dusk",
+   "light": "two_tone",
+   "turn": "right",
+   "ostyle": {
+    "pattern": "check"
+   },
+   "moment": "pencil_ear",
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "곧은 몸 · 우아한 턱",
+    "en": "she holds herself beautifully straight with her chin poised at a graceful angle, her shoulders smooth and low",
+    "expr": "calm"
+   }
+  }
+ ]
+}

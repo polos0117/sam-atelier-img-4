@@ -1,0 +1,131 @@
+{
+  "atelier": "samguk",
+  "card": "조비",
+  "faction": "wei",
+  "role": "lord",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "notes": {},
+  "look": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+  },
+  "design": {
+    "face": {
+      "eye_color": "forest_green",
+      "impression": "haughty",
+      "expr": "cold_smile",
+      "skin_tone": "fair",
+      "age": "early_20s",
+      "eye_size": "medium",
+      "eye_tilt": "level",
+      "mark": "red_lip",
+      "brows": "soft_round",
+      "nose": "high_bridge",
+      "lips": "plush_pout",
+      "face_shape": "v_line",
+      "eyes": "phoenix"
+    },
+    "silhouette": {
+      "body": "hourglass",
+      "hair_color": "copper",
+      "hair": "long_wavy",
+      "bangs": "swept_back"
+    }
+  },
+  "shot": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+  },
+  "file": "조비_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "prompt": "SUMMARY: hairstyle a high half-up topknot with two long straight tails reaching the lower back, centre-parted front locks; costume silhouette a floor-length cloak with a tall standing collar, open over a fitted gown, glowing runes worked along its hems — a tall, enveloping sorceress's silhouette; design idea The standing cloak collar unfolds like paired pages while its hems form the tapered tips of a quill.; face a sharp, striking, intense look; expression cool, distant look\n\nA full-body character image, vertical 2:3 (1024×1536): Cao Pi of the Romance of the Three Kingdoms, reimagined as an adult woman — the first emperor of Wei, who outdid her siblings even with the brush.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a sharp, striking, intense look; olive skin; diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin; narrow eyes whose outer corners lift upward; coral-orange eyes; sharply angled brows with a high peak; an aquiline nose with a visibly curved bridge; small bow-shaped lips with a defined cupid's bow; lean cheeks with a slight hollow beneath the cheekbones; wide-set eyes; long, thick lashes.\nBody and hair: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist build; a high half-up topknot with two long straight tails reaching the lower back, centre-parted front locks; soft lavender hair.\nLegend, carried in her design and bearing: cool literary talent and imperial ambition, the first Wei emperor's regalia, a poet's brush.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a medieval monarch's regalia — a crown or circlet, an ornate breastplate under a fur-trimmed royal mantle, heraldic embroidery in her faction's colours, a sword of state. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a floor-length cloak with a tall standing collar, open over a fitted gown, glowing runes worked along its hems — a tall, enveloping sorceress's silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: a low-slung chain girdle; fine gold chains over the collarbone.\nDesign idea: The standing cloak collar unfolds like paired pages while its hems form the tapered tips of a quill.\nColours: deep navy blue, black lacquer, ivory white, bronze trim and a touch of jade green.\nSignature item: an imperial brush of jade, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a stern northern empire of medieval high fantasy: black-stone citadels with blue banners, iron-shod heavy cavalry, snowy plains and pine forests, a court ruled by strict law, cold blue sigil-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her brush hanging loosely at her side, a cool, distant look.\nStance and hands: her head is level, her face toward the viewer; her free hand rests naturally beside her waist.\nSetting detail: the distant architecture remains softly atmospheric behind her.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.\n",
+  "date": "2026-12-07",
+  "record": "records/조비/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "조비",
+    "out": "world",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {
+      "조비|fantasy": {}
+    },
+    "looks": {
+      "조비|fantasy": {
+        "params": {},
+        "faceDesignOn": true,
+        "silhouetteOn": true,
+        "exposure": "bold"
+      }
+    },
+    "shots": {
+      "조비|fantasy": {
+        "scene": "",
+        "time": "",
+        "pose": "",
+        "expr": "",
+        "frame": ""
+      }
+    },
+    "walked": {},
+    "casualN": 1,
+    "scenes": {}
+  },
+  "candidate": 5,
+  "execution": "sam-caopi-af762-20261207",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "endpoint": "images/generations",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "7a97c4005fee2d106ec7fef994958c80825cda26b4fe4f86c7d18d4e041327b9",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "variant": "gpt1",
+    "design": "gpt_free",
+    "prompt_form": "en-prompt",
+    "prompt_sha256": "74598bf68507e6c3c11b9dbba0b76c2e1a330804d8c5159566b9a6a82239969b",
+    "retries": [],
+    "free_prompt": "SUMMARY: hairstyle a high half-up topknot with two long straight tails reaching the lower back, centre-parted front locks; costume silhouette a floor-length cloak with a tall standing collar, open over a fitted gown, glowing runes worked along its hems — a tall, enveloping sorceress's silhouette; design idea The standing cloak collar unfolds like paired pages while its hems form the tapered tips of a quill.; face a sharp, striking, intense look; expression cool, distant look\n\nA full-body character image, vertical 2:3 (1024×1536): Cao Pi of the Romance of the Three Kingdoms, reimagined as an adult woman — the first emperor of Wei, who outdid her siblings even with the brush.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a sharp, striking, intense look; olive skin; diamond-shaped face with high, sculpted cheekbones and a narrow pointed chin; narrow eyes whose outer corners lift upward; coral-orange eyes; sharply angled brows with a high peak; an aquiline nose with a visibly curved bridge; small bow-shaped lips with a defined cupid's bow; lean cheeks with a slight hollow beneath the cheekbones; wide-set eyes; long, thick lashes.\nBody and hair: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist build; a high half-up topknot with two long straight tails reaching the lower back, centre-parted front locks; soft lavender hair.\nLegend, carried in her design and bearing: cool literary talent and imperial ambition, the first Wei emperor's regalia, a poet's brush.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a medieval monarch's regalia — a crown or circlet, an ornate breastplate under a fur-trimmed royal mantle, heraldic embroidery in her faction's colours, a sword of state. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a floor-length cloak with a tall standing collar, open over a fitted gown, glowing runes worked along its hems — a tall, enveloping sorceress's silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: a low-slung chain girdle; fine gold chains over the collarbone.\nDesign idea: The standing cloak collar unfolds like paired pages while its hems form the tapered tips of a quill.\nColours: deep navy blue, black lacquer, ivory white, bronze trim and a touch of jade green.\nSignature item: an imperial brush of jade, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a stern northern empire of medieval high fantasy: black-stone citadels with blue banners, iron-shod heavy cavalry, snowy plains and pine forests, a court ruled by strict law, cold blue sigil-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her brush hanging loosely at her side, a cool, distant look.\nStance and hands: her head is level, her face toward the viewer; her free hand rests naturally beside her waist.\nSetting detail: the distant architecture remains softly atmospheric behind her.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.\n",
+    "summary": "SUMMARY: hairstyle a high half-up topknot with two long straight tails reaching the lower back, centre-parted front locks; costume silhouette a floor-length cloak with a tall standing collar, open over a fitted gown, glowing runes worked along its hems — a tall, enveloping sorceress's silhouette; design idea The standing cloak collar unfolds like paired pages while its hems form the tapered tips of a quill.; face a sharp, striking, intense look; expression cool, distant look",
+    "plan": "A"
+  },
+  "qa": {
+    "reviewer": "gpt-session",
+    "image_sha256": "7a97c4005fee2d106ec7fef994958c80825cda26b4fe4f86c7d18d4e041327b9",
+    "passed": false,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "One adult woman; full figure and feet within the frame.",
+      "Two arms and two legs; no obvious additional or detached limb in the reviewed image.",
+      "Imperial brush visible; navy, ivory and bronze palette retained.",
+      "Costume and pose details vary from the literal prompt; face turned slightly rather than directly front in several candidates."
+    ],
+    "cause": "Front-facing head and literal costume silhouette details are not fully realized."
+  },
+  "selection": {
+    "number": 5,
+    "user": "4 5 4",
+    "world_order": [
+      "samguk",
+      "fantasy",
+      "mecha"
+    ]
+  },
+  "acceptance": "User selection 4 5 4; authorized character completion and normal main push."
+}

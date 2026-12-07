@@ -1,0 +1,412 @@
+{
+ "card": "조비",
+ "world": "fantasy",
+ "seed": 656116689,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:frieren/backless · situ:strap · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/e20d646938dd/zhoutai/index-usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_wuzhang",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_nurse_cape_layer",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "fan_drawing",
+   "time": "dusk",
+   "hair": "half_up",
+   "light": "dappled",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_potion_lab",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_library",
+   "use": "",
+   "kind": "both",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_crochet_cover",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "cobalt_lemon",
+   "event": "tr_ink_blot",
+   "time": "lamplight",
+   "hair": "tied",
+   "light": "low_warm",
+   "turn": "",
+   "ostyle": {
+    "wear": "belted",
+    "acc": "hair_scarf"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_both",
+   "use": "camera_shoot",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_backless__satin_bodycon",
+   "cosplay": {
+    "game": "frieren",
+    "character": "Flamme",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__satin_bodycon",
+     "design": "cosplay.backless.satin_bodycon",
+     "ko": "등 파인 새틴 홀터 미니",
+     "en": "a fitted satin halter mini dress open at the back down to the waist",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "day_indoor",
+   "light": "top",
+   "spot": "right_third",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "aloof.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "소란에 등 반쯤 · 고개 돌림",
+    "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vside_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "v_side",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ed_origami_top",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "chocolate",
+   "time": "night",
+   "hair": "braid",
+   "turn": "front",
+   "ostyle": {
+    "material": "sheer_layer",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "roller_boardwalk",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "phone_call",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "br_boho",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "time": "neon",
+   "hair": "pinned_up",
+   "light": "side",
+   "ostyle": {
+    "material": "brocade"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "aloof.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머 무심한 옆눈",
+    "en": "she gives the lens a cool sideways look over her shoulder, her face turned three-quarters away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "paraglider_sky",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_side",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "lines_both",
+   "left": "lines_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_peplum",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "golden",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; an open pavilion floating above a sea of clouds at sunrise; an outdoor theatre of tiered seats facing a stage; a contemporary hillside funicular cabin suddenly stopped above an unfamiliar junction — The route-display has gone dark just as the cabin stops between branches; a quiet hotel sunroom with an enormous unfolded road map on the floor and warm golden-hour sunlight — She refuses to give up her seat to a travel bag that keeps tipping: she braces the bag upright with her left hand while snatching a drifting map with her right; an editorial photo studio with a seamless backdrop and dramatic lights; the upper balcony of a wooden pavilion with upturned eaves; an outdoor pool with lounge chairs and clear blue water; the Zhuge Liang shrine on the Wuzhang Plains plateau — rests a red oil-paper umbrella open on her shoulder; an alchemist's potion workshop — reads a glowing spellbook with drifting rune light held open in both hands; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a moonlit lotus pond with stepping stones and glowing fireflies — standing; a sunny seaside boardwalk lined with palms — holds a smartphone to her ear; the plaza at the foot of a roller coaster — carries her keepsake low at her side",
+   "often": [
+    "pastry",
+    "race"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "of_trench_suit",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "ultraviolet",
+   "time": "forenoon",
+   "weather": "snow",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "tweed",
+    "wear": "collar_open",
+    "acc": "belt",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "aloof.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 돌리고 폰은 골반 옆",
+    "en": "her head is turned away from the crowd, her left hand holding her phone low at her hip, her shoulders loose",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "roller_boardwalk",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_sheath_dress",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "romance",
+   "time": "overcast",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; an open pavilion floating above a sea of clouds at sunrise; an outdoor theatre of tiered seats facing a stage; a contemporary hillside funicular cabin suddenly stopped above an unfamiliar junction — The route-display has gone dark just as the cabin stops between branches; a quiet hotel sunroom with an enormous unfolded road map on the floor and warm golden-hour sunlight — She refuses to give up her seat to a travel bag that keeps tipping: she braces the bag upright with her left hand while snatching a drifting map with her right; an editorial photo studio with a seamless backdrop and dramatic lights; the upper balcony of a wooden pavilion with upturned eaves; an outdoor pool with lounge chairs and clear blue water; the Zhuge Liang shrine on the Wuzhang Plains plateau — rests a red oil-paper umbrella open on her shoulder; an alchemist's potion workshop — reads a glowing spellbook with drifting rune light held open in both hands; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a moonlit lotus pond with stepping stones and glowing fireflies — standing; a sunny seaside boardwalk lined with palms — holds a smartphone to her ear; the plaza at the foot of a roller coaster — carries her keepsake low at her side",
+   "often": [
+    "pastry",
+    "race"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   }
+  }
+ ]
+}

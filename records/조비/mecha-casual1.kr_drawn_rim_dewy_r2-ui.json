@@ -1,0 +1,166 @@
+{
+  "atelier": "samguk",
+  "card": "조비",
+  "faction": "wei",
+  "slot": "casual1",
+  "treeV": 2,
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "조비_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "beach_volleyball",
+    "ofam": "roleplay",
+    "item": "rp_teacher_cape_layer",
+    "posture": "recline",
+    "support": "back_lounger",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "high",
+    "right": "behind_head",
+    "left": "prop",
+    "use": "bottle_hold",
+    "kind": "hold",
+    "legs": "legs_extended",
+    "gaze": "camera",
+    "turn": "left",
+    "time": "golden",
+    "light": "back",
+    "color": "tonal",
+    "shade": "tonal_green",
+    "expr": "pensive",
+    "preset": "lounger_drink",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "temper": {
+      "base": "aloof",
+      "second": "elegant"
+    },
+    "reaction": {
+      "id": "aloof.camera.4",
+      "sit": "camera",
+      "lead": "base",
+      "gap": false,
+      "ko": "렌즈를 겨우 한 번",
+      "en": "she barely glances at the lens, her chin level and her face carefully bored",
+      "expr": "bored"
+    }
+  },
+  "file": "조비_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Cao Pi of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — cool literary talent and imperial ambition, the first Wei emperor's regalia, a poet's brush — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (midnight indigo, black lacquer, ivory white, rose gold trim and a touch of saffron yellow). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a beach volleyball court on soft sand, a net strung between two posts and the sea glittering beyond\nTime of day: golden hour — warm low sun, long shadows; the warm low sun rim-lighting her hair.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a teacher-inspired costume cut as a short fitted dress under a dramatic cape — reading glasses, a pleated detail and a book prop — in layered greens — sage, olive and deep pine, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance\nPOSTURE: reclining on her back.\nSUPPORT: the lounger supports her back and head.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body turned three-quarters, her chest angled toward the left of the frame; head turned with her body, the tip of her nose pointing toward the left of the frame; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right arm bends behind her head, the hand cradling the back of her head, her elbow raised beside her head — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with her own left hand she holds a water bottle at chest height; it is all she holds.\nLEGS: legs stretched out long side by side, ankles loosely together.\nREACTION: she barely glances at the lens, her chin level and her face carefully bored. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: slim and top-heavy — a very full, heavy bust and broad chest over slim hips and slender legs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-07",
+  "record": "records/조비/mecha-casual1.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "조비",
+    "out": "casual",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 1,
+    "scenes": {
+      "조비": {
+        "era": "now",
+        "place": "beach_volleyball",
+        "ofam": "roleplay",
+        "treeV": 2,
+        "prop": "",
+        "preset": "lounger_drink",
+        "use": "bottle_hold",
+        "kind": "hold",
+        "posture": "recline",
+        "support": "back_lounger",
+        "frame": "environmental",
+        "body": "front_3q",
+        "head": "with_body",
+        "camera": "high",
+        "right": "behind_head",
+        "left": "prop",
+        "legs": "legs_extended",
+        "gaze": "camera",
+        "item": "rp_teacher_cape_layer",
+        "expr": "pensive",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "3:2",
+        "unlocked": [],
+        "color": "tonal",
+        "shade": "tonal_green",
+        "time": "golden",
+        "light": "back",
+        "turn": "left",
+        "ostyle": {
+          "pattern": "plain"
+        },
+        "temper": {
+          "base": "aloof",
+          "second": "elegant"
+        },
+        "reaction": {
+          "id": "aloof.camera.4",
+          "sit": "camera",
+          "lead": "base",
+          "gap": false,
+          "ko": "렌즈를 겨우 한 번",
+          "en": "she barely glances at the lens, her chin level and her face carefully bored",
+          "expr": "bored"
+        }
+      }
+    }
+  },
+  "execution": "sam-caopi-af762-20261207",
+  "imported": "2026-12-08",
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "endpoint": "images/edits",
+    "size": [
+      1536,
+      1024
+    ],
+    "ref_sha256": "1ceed81e1f3b4cb80b098e9687728b811b86902ca26bba93784209f0eec1ba39",
+    "png_sha256": "d1332698d830dc05629c2f7fe470a90c65c3df35f8e2da050fe30efc2c9c0d54",
+    "prompt_form": "en-prompt",
+    "prompt_sha256": "0c986a3bcd96262f89384d07f0e226c045c6a2235b0faadb42a33ff4da3b5a0a",
+    "webp": {
+      "quality": 90,
+      "method": 6,
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "retries": []
+  },
+  "qa": {
+    "reviewer": "gpt-session",
+    "image_sha256": "d1332698d830dc05629c2f7fe470a90c65c3df35f8e2da050fe30efc2c9c0d54",
+    "anatomy": "ok",
+    "exposure": "match",
+    "passed": true,
+    "observations": [
+      "Dark bubble ponytail and selected face retained; green teacher-inspired outfit with cape and glasses reads clearly.",
+      "She reclines on the lounge with water bottle in one hand and the other arm behind her head; legs remain naturally connected and beach volleyball stays in the background."
+    ]
+  },
+  "acceptance": "User approved character completion and normal main push; selected worlds 4 5 4. Preserve generated images; do not regenerate for exposure.",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  }
+}

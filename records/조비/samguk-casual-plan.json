@@ -1,0 +1,430 @@
+{
+ "card": "조비",
+ "world": "samguk",
+ "seed": 656116688,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:dragon_ball/backless · situ:wet · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/e20d646938dd/zhoutai/index-usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_archery",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "collar_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_bunny_cape_layer",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "wear_ears_slip",
+   "time": "night",
+   "hair": "down",
+   "light": "side",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_sect_gate",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "bowl_drink",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "dt_knit_bodycon",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "white_red",
+   "light": "side",
+   "turn": "right",
+   "ostyle": {
+    "layer": "cardigan",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "긴 목 · 내린 어깨",
+    "en": "her neck is long and her shoulders lowered gracefully, every line of her posture poised",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_backless__sundress_backless",
+   "cosplay": {
+    "game": "dragon_ball",
+    "character": "Launch",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__sundress_backless",
+     "design": "resort.sundress_backless",
+     "ko": "등 파인 선드레스",
+     "en": "a backless halter sundress with a short flared hem and espadrilles",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "resort",
+      "item": "sundress_backless"
+     }
+    }
+   },
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_poem_table",
+   "time": "neon",
+   "depth": "flat",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "aloof.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆눈질 한 번 · 입 그대로",
+    "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "nation",
+   "place": "nation_stairs",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "camera_cap",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_canvas_apron",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; an open pavilion floating above a sea of clouds at sunrise; an outdoor theatre of tiered seats facing a stage; a contemporary hillside funicular cabin suddenly stopped above an unfamiliar junction — The route-display has gone dark just as the cabin stops between branches; a quiet hotel sunroom with an enormous unfolded road map on the floor and warm golden-hour sunlight — She refuses to give up her seat to a travel bag that keeps tipping: she braces the bag upright with her left hand while snatching a drifting map with her right; an editorial photo studio with a seamless backdrop and dramatic lights; the upper balcony of a wooden pavilion with upturned eaves; an outdoor pool with lounge chairs and clear blue water; a traditional archery ground beside a temple wall — standing; long mossy stone steps climbing to the carved gate of a mountain sect — raises a coarse earthenware wine bowl to her lips; a university festival lane of booths under bunting and paper lanterns — ties the ribbon of a shiny round balloon on a long ribbon around her wrist; a mirrored labyrinth of endless reflections and soft coloured light — holds her keepsake up beside her face; an indoor sports hall — straightens the strings of a tennis racket with her fingertips; a floating sky garden of hanging vines and flowering terraces above the clouds — sets a small hand lantern down on the ground beside her",
+   "often": [
+    "pastry",
+    "race"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sc_mod",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "lavender",
+   "time": "day_indoor",
+   "light": "top",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "washed_denim",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "moment": "confetti",
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "aloof.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머 무심한 옆눈",
+    "en": "she gives the lens a cool sideways look over her shoulder, her face turned three-quarters away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_museum",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "glass_carry",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "sw_track_jacket",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "work_moment",
+   "time": "fluorescent",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; an open pavilion floating above a sea of clouds at sunrise; an outdoor theatre of tiered seats facing a stage; a contemporary hillside funicular cabin suddenly stopped above an unfamiliar junction — The route-display has gone dark just as the cabin stops between branches; a quiet hotel sunroom with an enormous unfolded road map on the floor and warm golden-hour sunlight — She refuses to give up her seat to a travel bag that keeps tipping: she braces the bag upright with her left hand while snatching a drifting map with her right; an editorial photo studio with a seamless backdrop and dramatic lights; the upper balcony of a wooden pavilion with upturned eaves; an outdoor pool with lounge chairs and clear blue water; a traditional archery ground beside a temple wall — standing; long mossy stone steps climbing to the carved gate of a mountain sect — raises a coarse earthenware wine bowl to her lips; a university festival lane of booths under bunting and paper lanterns — ties the ribbon of a shiny round balloon on a long ribbon around her wrist; a mirrored labyrinth of endless reflections and soft coloured light — holds her keepsake up beside her face; an indoor sports hall — straightens the strings of a tennis racket with her fingertips; a floating sky garden of hanging vines and flowering terraces above the clouds — sets a small hand lantern down on the ground beside her",
+   "often": [
+    "pastry",
+    "race"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "indoor_court",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "racket_strings",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_hood_knit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "plaid",
+   "denier": "d60",
+   "situ": "wet",
+   "time": "lamplight",
+   "hair": "half_up",
+   "light": "low_warm",
+   "spot": "left_third",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "front",
+   "ostyle": {
+    "wear": "belted",
+    "fit": "oversized",
+    "layer": "cardigan",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_prop",
+   "use": "lantern_set",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "at_prop",
+   "item": "rt_seventies",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "mid_wash",
+   "denier": "d80",
+   "time": "golden",
+   "weather": "summer",
+   "depth": "deep",
+   "turn": "front",
+   "ostyle": {
+    "wear": "layer_peek",
+    "fit": "tailored",
+    "pattern": "floral"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}
