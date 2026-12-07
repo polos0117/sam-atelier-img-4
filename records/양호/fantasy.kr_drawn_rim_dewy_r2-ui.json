@@ -1,0 +1,119 @@
+{
+ "atelier": "samguk",
+ "card": "양호",
+ "faction": "wei",
+ "role": "strategist",
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "ember",
+   "impression": "elegant",
+   "expr": "gentle",
+   "skin_tone": "fair",
+   "age": "nineteen",
+   "eye_size": "large",
+   "eye_tilt": "level",
+   "mark": "bare",
+   "brows": "low_heavy",
+   "nose": "broad_soft",
+   "lips": "small_bow",
+   "face_shape": "oval",
+   "eyes": "almond_wide"
+  },
+  "silhouette": {
+   "body": "tall_curvy",
+   "hair_color": "violet",
+   "hair": "long_layered",
+   "bangs": "side_swept"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "양호_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Yang Hu of the Romance of the Three Kingdoms, reimagined as an adult woman — the virtuous border commander who became friends with the enemy general.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a soft, gentle warmth; light warm-beige skin with a golden undertone; softly rounded adult face with gentle cheekbones and a defined chin; large, round doe eyes with a soft lower lid; steel-blue eyes; soft feathered brows; an aquiline nose with a visibly curved bridge; thin, long lips; soft, full cheeks; wide-set eyes; heavy upper lids.\nBody and hair: lean and long-legged, with a natural neck length build; a braided high chignon with center-parted wispy bangs; rose-gold hair.\nLegend, carried in her design and bearing: benevolence and dignity, light armor under a scholar's robe.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: an archmage-strategist's robes — layered robes with runic embroidery, a high collar, a circlet, a staff or a grimoire, star-chart motifs. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a tall golden sunburst halo rising behind her head and a long straight gown with a gold collar — a radiant, halo-backed silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: detached bell sleeves; fine gold chains over the collarbone.\nDesign idea: The gold collar divides into paired sheltering arches, meeting at a single central clasp.\nColours: dusk cobalt, black lacquer, ivory white, pale gold trim and a touch of jade green, with small accents of deep plum purple and silver (the Sima Jin).\nSignature item: a jade pendant on a green cord, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a stern northern empire of medieval high fantasy: black-stone citadels with blue banners, iron-shod heavy cavalry, snowy plains and pine forests, a court ruled by strict law, cold blue sigil-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her pendant held against her heart at chest height, a soft smile.\nStance and hands: her head level and face toward the viewer, both feet planted naturally.\nSetting detail: a quiet border command terrace.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-07",
+ "record": "records/양호/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "양호",
+  "out": "world",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "양호|fantasy": {}
+  },
+  "looks": {
+   "양호|fantasy": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "양호|fantasy": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "qa": {
+  "reviewer": "GPT",
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "One adult figure, full body within frame; no obvious extra limb visible in sheet review.",
+   "Costume/prop details and front-facing head differ in places from the prompt; original retained.",
+   "User explicitly selected candidate 6"
+  ],
+  "passed": false,
+  "cause": "Generated costume and accessory interpretation; no regeneration."
+ },
+ "refDesign": "gpt_free",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "9354f9e1a71140aec4ccdab716e015a978ae76803a573f4775d19982528578bf",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "722a95fb81012db380bc5ec608e844e169d512b532fdf837cbaf6728069162be",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": [],
+  "variant": "gpt2",
+  "selected_number": 6,
+  "free_prompt": "A full-body character image, vertical 2:3 (1024×1536): Yang Hu of the Romance of the Three Kingdoms, reimagined as an adult woman — the virtuous border commander who became friends with the enemy general.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a soft, gentle warmth; light warm-beige skin with a golden undertone; softly rounded adult face with gentle cheekbones and a defined chin; large, round doe eyes with a soft lower lid; steel-blue eyes; soft feathered brows; an aquiline nose with a visibly curved bridge; thin, long lips; soft, full cheeks; wide-set eyes; heavy upper lids.\nBody and hair: lean and long-legged, with a natural neck length build; a braided high chignon with center-parted wispy bangs; rose-gold hair.\nLegend, carried in her design and bearing: benevolence and dignity, light armor under a scholar's robe.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: an archmage-strategist's robes — layered robes with runic embroidery, a high collar, a circlet, a staff or a grimoire, star-chart motifs. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a tall golden sunburst halo rising behind her head and a long straight gown with a gold collar — a radiant, halo-backed silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: detached bell sleeves; fine gold chains over the collarbone.\nDesign idea: The gold collar divides into paired sheltering arches, meeting at a single central clasp.\nColours: dusk cobalt, black lacquer, ivory white, pale gold trim and a touch of jade green, with small accents of deep plum purple and silver (the Sima Jin).\nSignature item: a jade pendant on a green cord, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a stern northern empire of medieval high fantasy: black-stone citadels with blue banners, iron-shod heavy cavalry, snowy plains and pine forests, a court ruled by strict law, cold blue sigil-magic.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her pendant held against her heart at chest height, a soft smile.\nStance and hands: her head level and face toward the viewer, both feet planted naturally.\nSetting detail: a quiet border command terrace.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "execution": "sam-yanghu-323cc710",
+ "imported": "2026-12-08",
+ "acceptance": "User selected 2 6 2 and authorized completion, commits and normal main push.",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}
