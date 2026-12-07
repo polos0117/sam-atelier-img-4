@@ -1,0 +1,427 @@
+{
+ "card": "주태",
+ "world": "samguk",
+ "seed": 653259993,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:delicious_in_dungeon/sporty · situ:strap · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../zhoutai/index-usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_high_prop",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_nurse_cape_layer",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "g_zhoutai_marks",
+   "time": "forenoon",
+   "weather": "autumn",
+   "hair": "pinned_up",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "머리 · 어깨부터 들이밂",
+    "en": "she has thrust her head and shoulders forward toward it, her chest leading, not hanging back for a moment",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_rain_bridge",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_work",
+   "use": "",
+   "kind": "both",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_knit_bodycon",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "tangerine",
+   "denier": "d40",
+   "event": "hide_behind.oil_umbrella",
+   "hair": "messy_bun",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 젖혀 웃어넘김",
+    "en": "she has squared her shoulders and thrown her head back, laughing it off with her chest pushed out",
+    "expr": "laughing_open"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "camera_strap",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "gc_sporty__sprint_kit",
+   "cosplay": {
+    "game": "delicious_in_dungeon",
+    "character": "Marcille Donato",
+    "cut": "sporty",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sporty__sprint_kit",
+     "design": "active.sprint_kit",
+     "ko": "육상 차림",
+     "en": "a sprint crop top and briefs",
+     "features": [
+      "act_active",
+      "act_run",
+      "allure",
+      "cleavage",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "sprint_kit"
+     }
+    }
+   },
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "turn": "right",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "nation",
+   "place": "nation_stairs",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_prop",
+   "use": "lantern_set",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "at_prop",
+   "item": "ac_dance_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dawn",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; an open pavilion floating above a sea of clouds at sunrise; an outdoor theatre of tiered seats facing a stage; a contemporary hillside funicular cabin suddenly stopped above an unfamiliar junction — The route-display has gone dark just as the cabin stops between branches; a quiet hotel sunroom with an enormous unfolded road map on the floor and warm golden-hour sunlight — She refuses to give up her seat to a travel bag that keeps tipping: she braces the bag upright with her left hand while snatching a drifting map with her right; an editorial photo studio with a seamless backdrop and dramatic lights; the upper balcony of a wooden pavilion with upturned eaves; an outdoor pool with lounge chairs and clear blue water; the plaza at the foot of a roller coaster — hugs a striped tub of popcorn against her side; a high arched stone bridge over a canal of an old water town in fine rain — plays a long bamboo xiao flute with a red tassel; an editorial photo studio with a seamless backdrop and dramatic lights — loops the strap of a camera over her head; the Wuhou Shrine in Chengdu — hides her smile behind a white feather fan; the serving window of a bright food truck at an evening street market — taps a tambourine against her hip; a desert oasis at golden hour — standing",
+   "often": [
+    "pastry",
+    "race"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "street_grocery",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "cup_hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "of_vest_suit",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "encounter",
+   "time": "fluorescent",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; an open pavilion floating above a sea of clouds at sunrise; an outdoor theatre of tiered seats facing a stage; a contemporary hillside funicular cabin suddenly stopped above an unfamiliar junction — The route-display has gone dark just as the cabin stops between branches; a quiet hotel sunroom with an enormous unfolded road map on the floor and warm golden-hour sunlight — She refuses to give up her seat to a travel bag that keeps tipping: she braces the bag upright with her left hand while snatching a drifting map with her right; an editorial photo studio with a seamless backdrop and dramatic lights; the upper balcony of a wooden pavilion with upturned eaves; an outdoor pool with lounge chairs and clear blue water; the plaza at the foot of a roller coaster — hugs a striped tub of popcorn against her side; a high arched stone bridge over a canal of an old water town in fine rain — plays a long bamboo xiao flute with a red tassel; an editorial photo studio with a seamless backdrop and dramatic lights — loops the strap of a camera over her head; the Wuhou Shrine in Chengdu — hides her smile behind a white feather fan; the serving window of a bright food truck at an evening street market — taps a tambourine against her hip; a desert oasis at golden hour — standing",
+   "often": [
+    "pastry",
+    "race"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_shrine",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "ff_hide",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "od_camp_set",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "plaid",
+   "time": "dusk",
+   "hair": "half_up",
+   "light": "back",
+   "turn": "left",
+   "ostyle": {
+    "material": "corduroy",
+    "wear": "cuffed",
+    "layer": "vest",
+    "acc": "baseball_cap",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "food_truck",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_lookback",
+   "use": "tamb_tap",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "worm",
+   "right": "prop",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "sw_track_jacket",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "cobalt_lemon",
+   "time": "overcast",
+   "light": "dappled",
+   "spot": "left_third",
+   "depth": "flat",
+   "ostyle": {
+    "material": "ribbed",
+    "wear": "half_tuck",
+    "acc": "bucket_hat",
+    "pattern": "plain"
+   },
+   "moment": "balloon_string",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "걱정스러운 눈썹 · 고개 기울임",
+    "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "veye_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "v_eye",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_jumpsuit",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "mushroom",
+   "hair": "twin_tails",
+   "turn": "front",
+   "ostyle": {
+    "material": "satin",
+    "layer": "cropped_jacket",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 정면 · 턱 듦 · 활짝",
+    "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+    "expr": "confident"
+   }
+  }
+ ]
+}

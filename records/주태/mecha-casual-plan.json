@@ -1,0 +1,407 @@
+{
+ "card": "주태",
+ "world": "mecha",
+ "seed": 653259995,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:gintama/backless · situ:wind · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../zhoutai/index-usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "collar_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_teacher_cape_layer",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "event": "qt_strand_tuck",
+   "time": "lamplight",
+   "hair": "tucked",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_mech_palm",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "tool_lay",
+   "kind": "both",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "hoodie_leggings",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "black_white",
+   "denier": "d60",
+   "time": "day_indoor",
+   "spot": "right_third",
+   "turn": "front",
+   "ostyle": {
+    "material": "leather",
+    "fit": "oversized",
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "pc_bang",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "side_chair_cross",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_backless__sundress_backless",
+   "cosplay": {
+    "game": "gintama",
+    "character": "Tae Shimura",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__sundress_backless",
+     "design": "resort.sundress_backless",
+     "ko": "등 파인 선드레스",
+     "en": "a backless halter sundress with a short flared hem and espadrilles",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "resort",
+      "item": "sundress_backless"
+     }
+    }
+   },
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "r_general_bags",
+   "time": "lamplight",
+   "hair": "one_side",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "pop_bite",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "wk_peacoat",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "festival",
+   "time": "golden",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; an open pavilion floating above a sea of clouds at sunrise; an outdoor theatre of tiered seats facing a stage; a contemporary hillside funicular cabin suddenly stopped above an unfamiliar junction — The route-display has gone dark just as the cabin stops between branches; a quiet hotel sunroom with an enormous unfolded road map on the floor and warm golden-hour sunlight — She refuses to give up her seat to a travel bag that keeps tipping: she braces the bag upright with her left hand while snatching a drifting map with her right; an editorial photo studio with a seamless backdrop and dramatic lights; the upper balcony of a wooden pavilion with upturned eaves; an outdoor pool with lounge chairs and clear blue water; a futuristic spa of white curves and soft light — standing; the open palm of a towering giant mecha kneeling in its hangar — lays out a small screwdriver in a neat row on a cloth; a PC-bang gaming booth — touches one ear cup of a pair of over-ear headphones hung around her neck; a beach volleyball court on soft sand — standing; the deck of a tall wooden sailing ship at sea — holds a small hand lantern low at her side; a calligraphy classroom with low wooden desks — holds a cup in both hands just below her lips",
+   "often": [
+    "pastry",
+    "race"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "beach_volleyball",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "od_down_jacket",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "mid_wash",
+   "denier": "d80",
+   "time": "neon",
+   "light": "side",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "lantern_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "gt_slit_maxi",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "ivory_teal",
+   "situ": "wind",
+   "time": "dusk",
+   "hair": "half_up",
+   "ostyle": {
+    "material": "embroidery",
+    "pattern": "plain"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "of_sheath_dress",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "night",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze; an open pavilion floating above a sea of clouds at sunrise; an outdoor theatre of tiered seats facing a stage; a contemporary hillside funicular cabin suddenly stopped above an unfamiliar junction — The route-display has gone dark just as the cabin stops between branches; a quiet hotel sunroom with an enormous unfolded road map on the floor and warm golden-hour sunlight — She refuses to give up her seat to a travel bag that keeps tipping: she braces the bag upright with her left hand while snatching a drifting map with her right; an editorial photo studio with a seamless backdrop and dramatic lights; the upper balcony of a wooden pavilion with upturned eaves; an outdoor pool with lounge chairs and clear blue water; a futuristic spa of white curves and soft light — standing; the open palm of a towering giant mecha kneeling in its hangar — lays out a small screwdriver in a neat row on a cloth; a PC-bang gaming booth — touches one ear cup of a pair of over-ear headphones hung around her neck; a beach volleyball court on soft sand — standing; the deck of a tall wooden sailing ship at sea — holds a small hand lantern low at her side; a calligraphy classroom with low wooden desks — holds a cup in both hands just below her lips",
+   "often": [
+    "pastry",
+    "race"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_calligraphy",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "cup_blow",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_corset_hoodie",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mint",
+   "time": "fluorescent",
+   "turn": "front",
+   "ostyle": {
+    "material": "matte_tech",
+    "wear": "layer_peek",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 살짝 젖히고 거만한 웃음",
+    "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+    "expr": "smug"
+   }
+  }
+ ]
+}
