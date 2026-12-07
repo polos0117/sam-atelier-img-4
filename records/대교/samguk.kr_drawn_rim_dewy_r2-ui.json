@@ -1,0 +1,117 @@
+{
+ "atelier": "samguk",
+ "card": "대교",
+ "faction": "wu",
+ "role": "official",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "teal",
+   "impression": "seductive",
+   "expr": "soft_smile",
+   "skin_tone": "porcelain",
+   "age": "baby_faced",
+   "eye_size": "large",
+   "eye_tilt": "level",
+   "mark": "blush",
+   "brows": "low_heavy",
+   "nose": "broad_soft",
+   "lips": "small_bow",
+   "face_shape": "inverted_triangle",
+   "eyes": "cat"
+  },
+  "silhouette": {
+   "body": "hourglass",
+   "hair_color": "royal_blue",
+   "hair": "updo_bun",
+   "bangs": "side_locks"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "대교_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Da Qiao of the Romance of the Three Kingdoms, reimagined as an adult woman — the elder Qiao, Sun Ce's beloved, the spring of Jiangdong.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: a baby-faced adult woman in her twenties — a fresh, youthful face that looks younger than her years, softly rounded cheeks and bright eyes.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a seductive, smouldering allure — a slow, inviting gaze; porcelain-pale skin; face with high cheekbones narrowing sharply to a small chin; large eyes — cat eyes with a clear upward flick at the outer corners, level outer eye corners; full, heavy brows set low over the eyes; a nose with a soft, rounded tip and natural width; small bow-shaped lips with a defined cupid's bow; teal eyes; rosy flushed cheeks.\nBody and hair: hourglass-figured — full bust and hips, distinctly narrow-waisted build; an updo bun with no bangs, long face-framing side locks; royal-blue hair.\nLegend, carried in her design and bearing: peerless beauty, gentle grace, peach-blossom silks.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: a Han court official's dress — layered robes with a broad belt and a hanging seal cord, a black jinxian guan cap, an ink brush and bound bamboo slips. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a chest guard, a quiver, a fitted short robe and leg wraps — a light, upright archer's silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: deep madder red, river teal, black lacquer, dark iron trim and a touch of peach-blossom pink.\nSignature item: a round silk fan painted with blossoms. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Eastern Wu along the Yangtze, around 200–280 AD: the river capital Jianye, great war junks with crimson sails, river fortresses, southern rain and lotus marshes, the fire ships of the Red Cliffs.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her fan held against her heart at chest height, a soft smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 吳 or 喬, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-07",
+ "record": "records/대교/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "대교",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "대교|samguk": {}
+  },
+  "looks": {
+   "대교|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "대교|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "execution": "sam-daqiao-5e0eedd19c94",
+ "imported": "2026-12-08",
+ "acceptance": "User selected 2 3 2; commit and normal main push authorized.",
+ "qa": {
+  "reviewed": true,
+  "reviewer": "gpt-session",
+  "passed": true,
+  "exposure": "match",
+  "observations": [
+   "1024×1536, one adult woman, full figure, no frame or watermark seen.",
+   "World, fan, palette and main silhouette visually checked on contact sheet.",
+   "Fine finger anatomy not fully resolved at contact-sheet scale; originals preserved."
+  ],
+  "anatomy": "No obvious extra human limbs at review scale; mechanical sub-arms are equipment.",
+  "regenerated": false
+ },
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "cf6ea530d7b672e55b9a6bbc96a22d03045366a685ce8eeafded79e619012a08",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "4fed6e438dbdee86ae84e1844154a194a3a944201c47f70f35b8acd88537e391",
+  "variant": "ours1",
+  "selected_number": 2,
+  "webp": {
+   "quality": 90,
+   "method": 6
+  }
+ }
+}

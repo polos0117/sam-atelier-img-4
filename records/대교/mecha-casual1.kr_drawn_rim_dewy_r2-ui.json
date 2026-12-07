@@ -1,0 +1,163 @@
+{
+ "atelier": "samguk",
+ "card": "대교",
+ "faction": "wu",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "대교_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "water_dive_pool",
+  "ofam": "swimwear",
+  "item": "sw_couture_crystal",
+  "posture": "float_back",
+  "support": "water",
+  "frame": "full_body",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "swim_arms",
+  "left": "swim_arms",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "fluorescent",
+  "hair": "down",
+  "light": "side",
+  "depth": "flat",
+  "color": "jewel",
+  "shade": "topaz",
+  "expr": "gentle",
+  "preset": "float_back_full",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "gentle",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "gentle.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+   "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+   "expr": "gentle"
+  }
+ },
+ "file": "대교_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Da Qiao of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — peerless beauty, gentle grace, peach-blossom silks — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep madder red, river teal, black lacquer, dark iron trim and a touch of peach-blossom pink). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a deep indoor diving pool with a large glass observation window set into its side wall, clear blue water and rippling light\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nHair: her hair let down loose over her shoulders — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a bikini whose cups and straps are embroidered with clusters of small crystals — in deep topaz gold; the outfit colour reads clearly at first glance\nPOSTURE: floating on her back in calm water, arms spread loosely, her face to the sky, her body level just at the surface.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: her arms are placed exactly as the posture describes, moving with the water.\nREACTION: she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: hourglass-figured — full bust and hips, distinctly narrow-waisted — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-07",
+ "record": "records/대교/mecha-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "대교",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "대교": {
+    "era": "now",
+    "place": "water_dive_pool",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "float_back_full",
+    "use": "",
+    "posture": "float_back",
+    "support": "water",
+    "frame": "full_body",
+    "body": "front",
+    "head": "with_body",
+    "camera": "high",
+    "right": "swim_arms",
+    "left": "swim_arms",
+    "legs": "",
+    "gaze": "camera",
+    "item": "sw_couture_crystal",
+    "expr": "gentle",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "jewel",
+    "shade": "topaz",
+    "time": "fluorescent",
+    "hair": "down",
+    "light": "side",
+    "depth": "flat",
+    "turn": "front",
+    "temper": {
+     "base": "gentle",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "gentle.camera.3",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+     "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+     "expr": "gentle"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "f4424787168e606ebde8c29d454a40ff4ad35a86e3cfaffd566296e311ae7c05",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "7ec273fc49e78538a6df29184f2f3c54b2e2a2ac09a432d6612b450537c5d015",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "20d235081ed3ca17e4b9617339dba0edf0607376a152630d9772ccedb93b4c75",
+  "variant": "ours1",
+  "retries": [],
+  "regenerated": false
+ },
+ "execution": "sam-daqiao-5e0eedd19c94",
+ "imported": "2026-12-08",
+ "acceptance": "User approved generation, commits and normal push to main; selected worlds 2 3 2.",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "gpt-session",
+  "image_sha256": "7ec273fc49e78538a6df29184f2f3c54b2e2a2ac09a432d6612b450537c5d015",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Actual image ratio matches planned output.",
+   "Approved reference face, hair colour and adult proportions compared visually; no obvious extra or disconnected human limbs on review sheet.",
+   "Fine finger detail is partly occluded or small in contact review; original retained.",
+   "Scene, costume family and principal action visually checked against prompt."
+  ],
+  "cause": ""
+ }
+}
