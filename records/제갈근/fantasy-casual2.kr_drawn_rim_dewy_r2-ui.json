@@ -1,0 +1,176 @@
+{
+  "atelier": "samguk",
+  "card": "제갈근",
+  "faction": "wu",
+  "slot": "casual2",
+  "treeV": 2,
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "제갈근_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "crinkle_silk",
+      "wear": "belted",
+      "layer": "cardigan",
+      "acc": "anklet",
+      "pattern": "plain"
+    },
+    "era": "nation",
+    "place": "nation_kitchen",
+    "ofam": "homewear",
+    "item": "backless_lounge",
+    "posture": "reach_up",
+    "support": "none",
+    "frame": "full_body",
+    "body": "rear_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "use": "",
+    "legs": "",
+    "gaze": "",
+    "time": "day_indoor",
+    "event": "tr_filial_letter",
+    "hair": "tucked",
+    "light": "low_warm",
+    "spot": "left_third",
+    "color": "metallic",
+    "shade": "liquid_silver",
+    "expr": "soft_smile",
+    "preset": "shelf_rear",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "gentle",
+      "second": "earnest"
+    },
+    "reaction": {
+      "id": "earnest.ev.wonder",
+      "sit": "ev.wonder",
+      "lead": "second",
+      "gap": false,
+      "ko": "곧게 멈춰 고개 숙여 살핌",
+      "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+      "expr": "pensive"
+    },
+    "poseBy": "event"
+  },
+  "file": "제갈근_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhuge Jin of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — gentle loyalty to Wu, a long face, sincere warmth — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (cinnabar red, river teal, black lacquer, silver trim and a touch of lapis blue). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes the form of her medieval western-fantasy kingdom — a carved pendant, a pewter goblet, a leather-bound charm, a brass lantern; no Chinese antique objects such as jade carvings, porcelain cups or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside her own world — the world of the attached image — as if she simply lives there: a river-and-sea kingdom of medieval high fantasy: a vast river delta, crimson-sailed galleons and war galleys, harbor fortresses of red stone, fire magic dancing over dark water. Its architecture, props, light and weather show the world; no second character, no readable text other than abstract heraldic or insignia shapes — never letters or Chinese characters. Her clothes stay the everyday outfit SCENE describes, not regalia or armor.\n\nSCENE (chosen):\nPlace: a castle kitchen with a great hearth, copper pots and a long wooden table\nEVENT — the picture is about this instant, caught mid-way: she has just unfolded a letter from home and a little shower of pressed flowers tucked inside is spilling over her lap — she is smiling softly and trying to catch them, the letter pressed to her chest.\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a lounge dress with a deeply open back — in liquid silver metallic; the outfit colour reads clearly at first glance; styled with lightly crinkled silk, cinched at the waist with a tie belt, a light fine-knit cardigan layered over it and a fine chain anklet\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has stopped with her back straight and her head bent attentively toward it, her shoulders square, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-07",
+  "refDesign": "gpt_free",
+  "record": "records/제갈근/fantasy-casual2.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "제갈근",
+    "out": "casual",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 2,
+    "scenes": {
+      "제갈근": {
+        "era": "nation",
+        "place": "nation_kitchen",
+        "ofam": "homewear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "shelf_rear",
+        "use": "",
+        "posture": "reach_up",
+        "support": "none",
+        "frame": "full_body",
+        "body": "rear_3q",
+        "head": "turn_side",
+        "camera": "eye",
+        "right": "",
+        "left": "",
+        "legs": "",
+        "gaze": "",
+        "item": "backless_lounge",
+        "expr": "soft_smile",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "metallic",
+        "shade": "liquid_silver",
+        "event": "tr_filial_letter",
+        "time": "day_indoor",
+        "hair": "tucked",
+        "light": "low_warm",
+        "spot": "left_third",
+        "ostyle": {
+          "material": "crinkle_silk",
+          "wear": "belted",
+          "layer": "cardigan",
+          "acc": "anklet",
+          "pattern": "plain"
+        },
+        "poseBy": "event",
+        "temper": {
+          "base": "gentle",
+          "second": "earnest"
+        },
+        "reaction": {
+          "id": "earnest.ev.wonder",
+          "sit": "ev.wonder",
+          "lead": "second",
+          "gap": false,
+          "ko": "곧게 멈춰 고개 숙여 살핌",
+          "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+          "expr": "pensive"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "ref_sha256": "2a6001ccccd1c8b5dd02b1459178be2e64bf37a22faeebb73516a3552076c8b9",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "b1c8d15cd67341324cbb74e33538abde77274edc0028b27238e6fe821e04b8c7",
+    "webp": {
+      "quality": 90
+    },
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "16a3e2ea4585ab7a21e226ad02d1979465bea67c584f1e156272c7a45d133165",
+    "free_prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhuge Jin of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — gentle loyalty to Wu, a long face, sincere warmth — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (cinnabar red, river teal, black lacquer, silver trim and a touch of lapis blue). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes the form of her medieval western-fantasy kingdom — a carved pendant, a pewter goblet, a leather-bound charm, a brass lantern; no Chinese antique objects such as jade carvings, porcelain cups or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside her own world — the world of the attached image — as if she simply lives there: a river-and-sea kingdom of medieval high fantasy: a vast river delta, crimson-sailed galleons and war galleys, harbor fortresses of red stone, fire magic dancing over dark water. Its architecture, props, light and weather show the world; no second character, no readable text other than abstract heraldic or insignia shapes — never letters or Chinese characters. Her clothes stay the everyday outfit SCENE describes, not regalia or armor.\n\nSCENE (chosen):\nPlace: a castle kitchen with a great hearth, copper pots and a long wooden table\nEVENT — the picture is about this instant, caught mid-way: she has just unfolded a letter from home and a little shower of pressed flowers tucked inside is spilling over her lap — she is smiling softly and trying to catch them, the letter pressed to her chest.\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a lounge dress with a deeply open back — in liquid silver metallic; the outfit colour reads clearly at first glance; styled with lightly crinkled silk, cinched at the waist with a tie belt, a light fine-knit cardigan layered over it and a fine chain anklet\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has stopped with her back straight and her head bent attentively toward it, her shoulders square, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+    "retries": []
+  },
+  "execution": "sam-zhugejin-c9516e",
+  "imported": "2026-12-07",
+  "acceptance": "user approved complete character and normal main update; preserve generated image",
+  "qa": {
+    "reviewer": "sam-zhugejin-c9516e",
+    "image_sha256": "b1c8d15cd67341324cbb74e33538abde77274edc0028b27238e6fe821e04b8c7",
+    "passed": true,
+    "anatomy": "no duplicated human limbs observed",
+    "exposure": "match",
+    "observations": [
+      "dried flowers and letter visible",
+      "pose became front-facing rather than rear three-quarter"
+    ],
+    "cause": "rendering drift recorded where observed; original preserved"
+  },
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  }
+}

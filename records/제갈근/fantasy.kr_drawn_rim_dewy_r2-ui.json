@@ -1,0 +1,120 @@
+{
+  "atelier": "samguk",
+  "card": "제갈근",
+  "faction": "wu",
+  "role": "official",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "notes": {},
+  "look": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+  },
+  "design": {
+    "face": {
+      "eye_color": "forest_green",
+      "impression": "shy",
+      "expr": "gentle",
+      "skin_tone": "golden_tan",
+      "age": "mid_20s",
+      "eye_size": "small",
+      "eye_tilt": "down",
+      "mark": "freckles",
+      "brows": "angled_sharp",
+      "nose": "aquiline",
+      "lips": "thin_long",
+      "face_shape": "oval",
+      "eyes": "deep_set"
+    },
+    "silhouette": {
+      "body": "curvy",
+      "hair_color": "dark_auburn",
+      "hair": "horn_locks",
+      "bangs": "baby"
+    }
+  },
+  "shot": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+  },
+  "file": "제갈근_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+  "prompt": "A full-body character image, vertical 2:3 (1024×1536): Zhuge Jin of the Romance of the Three Kingdoms, reimagined as an adult woman — Zhuge Liang's elder sibling, who served a different kingdom.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a shy, bashful sweetness — a lowered gaze and a faint blush; light warm-beige skin with a golden undertone; smooth oval face with a gently tapered chin; smaller eyes — deep-set eyes under a defined brow bone, outer eye corners turned down; sharply angled brows with a high peak; an aquiline nose with a visibly curved bridge; thin, long lips; forest-green eyes; a dusting of freckles across nose and cheeks.\nBody and hair: curvy build; two stiff locks rising from her head like horns with short baby bangs; dark auburn hair with red highlights.\nLegend, carried in her design and bearing: gentle loyalty to Wu, a long face, sincere warmth.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a royal chancellor's or court scholar's dress — a long embroidered coat with a stole, a seal ring, ledgers and a quill. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a floor-length priestly vestment with gold-trimmed stoles and a tall head ornament — a long, devout silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: cinnabar red, river teal, black lacquer, silver trim and a touch of lapis blue.\nSignature item: a scroll of letters, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a river-and-sea kingdom of medieval high fantasy: a vast river delta, crimson-sailed galleons and war galleys, harbor fortresses of red stone, fire magic dancing over dark water.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her scroll held against her heart at chest height, a soft smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-07",
+  "record": "records/제갈근/fantasy.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "제갈근",
+    "out": "world",
+    "world": "fantasy",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {
+      "제갈근|fantasy": {}
+    },
+    "looks": {
+      "제갈근|fantasy": {
+        "params": {},
+        "faceDesignOn": true,
+        "silhouetteOn": true,
+        "exposure": "bold"
+      }
+    },
+    "shots": {
+      "제갈근|fantasy": {
+        "scene": "",
+        "time": "",
+        "pose": "",
+        "expr": "",
+        "frame": ""
+      }
+    },
+    "walked": {},
+    "casualN": 1,
+    "scenes": {}
+  },
+  "execution": "sam-zhugejin-c9516e",
+  "imported": "2026-12-07",
+  "acceptance": "user selected 4 6 4; commit and main update authorized",
+  "review": {
+    "reviewed": true,
+    "by": "user",
+    "result": "selected"
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/generations",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "2a6001ccccd1c8b5dd02b1459178be2e64bf37a22faeebb73516a3552076c8b9",
+    "webp": {
+      "quality": 90
+    },
+    "variant": "gpt2",
+    "design": "gpt_free",
+    "prompt_form": "en-prompt",
+    "prompt_sha256": "8e0ce62620ca7c69512eee56c1155902cd187a399a1d92485a458fe90700d130",
+    "free_prompt": "SUMMARY: hairstyle two waist-length braids with a precise center part; costume silhouette a long coat below the knees with epaulettes, a belt, gloves and tall boots — a crisp, commanding officer's silhouette; design idea The coat tails overlap like two opened envelopes, with a central bridge-shaped waist fastening recalling a trusted intermediary.; face an elegant, refined presence, porcelain-pale skin, sharp V-line face with a slim, pointed chin, fox eyes — long, slanting upward at the outer corners, fully open with the iris clearly visible, not squinting, pale violet eyes, short, straight brows, a short snub nose, a cat-like mouth with upturned corners, lean cheeks with a slight hollow beneath the cheekbones, close-set eyes, heavy upper lids; expression a gentle closed-lip smile\n\nA full-body character image, vertical 2:3 (1024×1536): Zhuge Jin of the Romance of the Three Kingdoms, reimagined as an adult woman — Zhuge Liang's elder sibling, who served a different kingdom.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: an elegant, refined presence; porcelain-pale skin; sharp V-line face with a slim, pointed chin; fox eyes — long, slanting upward at the outer corners, fully open with the iris clearly visible, not squinting; pale violet eyes; short, straight brows; a short snub nose; a cat-like mouth with upturned corners; lean cheeks with a slight hollow beneath the cheekbones; close-set eyes; heavy upper lids.\nBody and hair: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips build; two waist-length braids with a precise center part; pale mint-green hair.\nLegend, carried in her design and bearing: gentle loyalty to Wu, a long face, sincere warmth.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MEDIEVAL FANTASY\nCostume: a royal chancellor's or court scholar's dress — a long embroidered coat with a stole, a seal ring, ledgers and a quill. Western medieval high-fantasy dress — plate, mail and heraldic tabards, gowns and mantles, circlets and crowns; steel, leather, wool, velvet and gold, with a subtle magical glow along the patterns. Her Three Kingdoms origin shows through her signature item, her colours and her bearing.\nSilhouette: a long coat below the knees with epaulettes, a belt, gloves and tall boots — a crisp, commanding officer's silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nCostume details: a gold-filigree sweetheart neckline; a trailing velvet back bow.\nDesign idea: The coat tails overlap like two opened envelopes, with a central bridge-shaped waist fastening recalling a trusted intermediary.\nColours: cinnabar red, river teal, black lacquer, silver trim and a touch of lapis blue.\nSignature item: a scroll of letters, reimagined as a Western high-fantasy version of the same kind of object with the same silhouette — polished steel and silvered mithril throughout, the shaft or hilt also forged metal with engraved runes (never plain wood), a faint magical glow running along the edge and the runes, a gem-set guard or socket, a leather-wrapped grip and heraldic or elven ornament, with any animal motif re-sculpted in Western heraldic style. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her regalia opens to show skin — bare upper arms below the pauldrons, which stay seated on top of her shoulders (bare shoulders only where no shoulder guard sits), a deep open neckline under the gorget with natural cleavage, the tabard or gown cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; armor pieces stay on and symmetrical. Intimate areas covered; no corset; keep the costume material and palette.\n\n4. SCENE\nWorld: a river-and-sea kingdom of medieval high fantasy: a vast river delta, crimson-sailed galleons and war galleys, harbor fortresses of red stone, fire magic dancing over dark water.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her scroll held against her heart at chest height, a soft smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — banners and shields carry heraldic devices (a beast or a crest); her weapon, armour or gear may bear a few decorative engraved runes, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A Western medieval setting and dress only — stone castles, Romanesque or Gothic architecture — with no Chinese architecture, robes or hanzi.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.\n",
+    "retries": [],
+    "plan": "B",
+    "summary": "SUMMARY: hairstyle two waist-length braids with a precise center part; costume silhouette a long coat below the knees with epaulettes, a belt, gloves and tall boots — a crisp, commanding officer's silhouette; design idea The coat tails overlap like two opened envelopes, with a central bridge-shaped waist fastening recalling a trusted intermediary.; face an elegant, refined presence, porcelain-pale skin, sharp V-line face with a slim, pointed chin, fox eyes — long, slanting upward at the outer corners, fully open with the iris clearly visible, not squinting, pale violet eyes, short, straight brows, a short snub nose, a cat-like mouth with upturned corners, lean cheeks with a slight hollow beneath the cheekbones, close-set eyes, heavy upper lids; expression a gentle closed-lip smile",
+    "hair_family": "braids"
+  },
+  "qa": {
+    "reviewer": "sam-zhugejin-c9516e",
+    "image_sha256": "2a6001ccccd1c8b5dd02b1459178be2e64bf37a22faeebb73516a3552076c8b9",
+    "passed": true,
+    "anatomy": "one woman, two human arms and legs",
+    "observations": [
+      "full figure visible",
+      "world costume distinct",
+      "minor head inclination in rendered pose"
+    ],
+    "exposure": "match"
+  }
+}
