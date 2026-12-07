@@ -1,0 +1,141 @@
+{
+ "atelier": "samguk",
+ "card": "등애",
+ "faction": "wei",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "등애_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_stairs",
+  "ofam": "active",
+  "item": "ac_dance_set",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "hair_tuck",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "time": "noon",
+  "ofree": true,
+  "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a futuristic spa of white curves and soft light — lying on her front; a park inside a rotating space colony — seated on a chair; a themed concept café of pastel booths — standing; the Changban Bridge memorial — slings a pair of strappy high-heeled shoes back over her shoulder by their straps; the grand staircase of an old castle — carries her keepsake low at her side; a water park wave pool — standing",
+  "expr": "proud",
+  "preset": "hair_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "shy"
+  }
+ },
+ "file": "등애_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Deng Ai of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — a stutter and a brilliant mind for terrain, felt cloak, rope and climbing gear on her armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (slate blue-grey, black lacquer, ivory white, polished gold trim and a touch of amber). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes the form of her mecha world — a sleek metal charm, a tech tag, a glass-and-steel cup; no Chinese antique objects such as jade carvings, porcelain cups or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a futuristic spa of white curves and soft light — lying on her front; a park inside a rotating space colony — seated on a chair; a themed concept café of pastel booths — standing; the Changban Bridge memorial — slings a pair of strappy high-heeled shoes back over her shoulder by their straps; the grand staircase of an old castle — carries her keepsake low at her side; a water park wave pool — standing.\nPlace: a sunlit observation picnic deck inside a futuristic botanical conservatory at midday\nActivity: As she opens a picnic bag beside the window, a small zero-gravity display bubble releases an orange paper bird that drifts toward her; she catches the folded bird with both hands and studies its mountain-like folds in quiet delight.\nPose: seated upright on a curved bench; both forearms extend forward separately and both hands gently cup the paper bird at chest height; head level and gaze down at the folds\nFraming: vertical waist-up view showing her face, both hands, the paper bird and the bright conservatory window\nTemperament: bold, with a streak of shy — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): midday — bright even light — set your scene at this time.\nOutfit: a lemon-yellow crossover knit halter crop top with opaque bust lining, a peach high-waisted split skirt and a thin silver cord bracelet; soft textile clothing with no armor (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-07",
+ "record": "records/등애/mecha-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "등애",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "등애": {
+    "era": "nation",
+    "place": "nation_stairs",
+    "ofam": "active",
+    "treeV": 2,
+    "prop": "",
+    "preset": "hair_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "hair_tuck",
+    "left": "out",
+    "legs": "",
+    "gaze": "down",
+    "item": "ac_dance_set",
+    "expr": "proud",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "time": "noon",
+    "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a futuristic spa of white curves and soft light — lying on her front; a park inside a rotating space colony — seated on a chair; a themed concept café of pastel booths — standing; the Changban Bridge memorial — slings a pair of strappy high-heeled shoes back over her shoulder by their straps; the grand staircase of an old castle — carries her keepsake low at her side; a water park wave pool — standing",
+    "temper": {
+     "base": "bold",
+     "second": "shy"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "ref_sha256": "6badc2c08aa5dfa2042e94df36e8e8b57c54bb1e43d47026aa09446f42c628a7",
+  "png_sha256": "23dbec684d9fdde295b5bbda61470a2cc07e36d9b91319c5c0de8fc2637d5bee",
+  "prompt_sha256": "9b3c83cdc997a3e88dbdaaa6b1ad3eac57e43b2b2e7c7e1f13587384bcf9e325",
+  "prompt_form": "gpt-structured",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": [],
+  "free_design": {
+   "Place": "a sunlit observation picnic deck inside a futuristic botanical conservatory at midday",
+   "Activity": "As she opens a picnic bag beside the window, a small zero-gravity display bubble releases an orange paper bird that drifts toward her; she catches the folded bird with both hands and studies its mountain-like folds in quiet delight.",
+   "Pose": "seated upright on a curved bench; both forearms extend forward separately and both hands gently cup the paper bird at chest height; head level and gaze down at the folds",
+   "Framing": "vertical waist-up view showing her face, both hands, the paper bird and the bright conservatory window",
+   "Outfit": "a lemon-yellow crossover knit halter crop top with opaque bust lining, a peach high-waisted split skirt and a thin silver cord bracelet; soft textile clothing with no armor"
+  },
+  "free_prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Deng Ai of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — a stutter and a brilliant mind for terrain, felt cloak, rope and climbing gear on her armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (slate blue-grey, black lacquer, ivory white, polished gold trim and a touch of amber). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes the form of her mecha world — a sleek metal charm, a tech tag, a glass-and-steel cup; no Chinese antique objects such as jade carvings, porcelain cups or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a futuristic spa of white curves and soft light — lying on her front; a park inside a rotating space colony — seated on a chair; a themed concept café of pastel booths — standing; the Changban Bridge memorial — slings a pair of strappy high-heeled shoes back over her shoulder by their straps; the grand staircase of an old castle — carries her keepsake low at her side; a water park wave pool — standing.\nPlace: a sunlit observation picnic deck inside a futuristic botanical conservatory at midday\nActivity: As she opens a picnic bag beside the window, a small zero-gravity display bubble releases an orange paper bird that drifts toward her; she catches the folded bird with both hands and studies its mountain-like folds in quiet delight.\nPose: seated upright on a curved bench; both forearms extend forward separately and both hands gently cup the paper bird at chest height; head level and gaze down at the folds\nFraming: vertical waist-up view showing her face, both hands, the paper bird and the bright conservatory window\nTemperament: bold, with a streak of shy — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): midday — bright even light — set your scene at this time.\nOutfit: a lemon-yellow crossover knit halter crop top with opaque bust lining, a peach high-waisted split skirt and a thin silver cord bracelet; soft textile clothing with no armor (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack)\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "execution": "dengai-20261207-7613944a",
+ "imported": "2026-12-07",
+ "acceptance": "user_approval_main_push_and_selection_2_5_1",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "23dbec684d9fdde295b5bbda61470a2cc07e36d9b91319c5c0de8fc2637d5bee",
+  "review_status": "reviewed",
+  "observations": [
+   "식물원에서 두 손으로 종이새를 든 모습과 노랑·피치 의상 확인.",
+   "첨부 세계컷의 머리색·얼굴 유지. 추가 팔다리 없이 관찰됨. 원본 보존, 재생성 없음."
+  ],
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match"
+ }
+}

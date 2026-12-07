@@ -1,0 +1,207 @@
+{
+ "atelier": "samguk",
+ "card": "등애",
+ "faction": "wei",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "등애_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "theme_cafe",
+  "ofam": "game_cosplay",
+  "item": "gc_winter__wk_puffer_mini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "worm",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "day_indoor",
+  "event": "tr_bold_volunteer",
+  "cosplay": {
+   "game": "ghost_in_the_shell",
+   "character": "Motoko Kusanagi",
+   "cut": "winter",
+   "round": 2,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_winter__wk_puffer_mini",
+    "design": "cosplay.winter.wk_puffer_mini",
+    "ko": "숏 패딩 + 크롭 니트 + 울 미니",
+    "en": "an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots",
+    "features": [
+     "act_winter_knit",
+     "allure",
+     "pocket"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "winter_knit",
+     "item": "wk_puffer_mini"
+    }
+   }
+  },
+  "expr": "playful",
+  "preset": "worm_hair",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "shy"
+  },
+  "reaction": {
+   "id": "shy.ev.festive",
+   "sit": "ev.festive",
+   "lead": "second",
+   "gap": false,
+   "ko": "가장자리에서 고개만 까딱",
+   "en": "she hangs back at the very edge of it, her shoulders drawn in and her head bobbing small and quick to the rhythm",
+   "expr": "soft_smile"
+  },
+  "poseBy": "event"
+ },
+ "file": "등애_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Deng Ai of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a themed concept café of pastel booths, a frilled counter with cake stands and a small photo corner of paper flowers\nEVENT — the picture is about this instant, caught mid-way: the performer has just asked for a volunteer and the whole crowd has gone quiet — she alone has shot her hand straight up and is already striding forward.\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nOutfit: a daring adult cosplay of Motoko Kusanagi from Ghost in the Shell, reinterpreted as an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nCOSPLAY SIGNATURE: whatever the cut, keep Motoko Kusanagi's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she hangs back at the very edge of it, her shoulders drawn in and her head bobbing small and quick to the rhythm, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus; the people around her belong to the same event and react to it — the crowd turns to look at her — same ground, light and style, sized for their distance, never posing beside her or facing the camera. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-07",
+ "record": "records/등애/mecha-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "등애",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "등애": {
+    "era": "now",
+    "place": "theme_cafe",
+    "ofam": "game_cosplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "worm_hair",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "worm",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "gc_winter__wk_puffer_mini",
+    "cosplay": {
+     "game": "ghost_in_the_shell",
+     "character": "Motoko Kusanagi",
+     "cut": "winter",
+     "round": 2,
+     "source": "anime",
+     "outfit": {
+      "key": "gc_winter__wk_puffer_mini",
+      "design": "cosplay.winter.wk_puffer_mini",
+      "ko": "숏 패딩 + 크롭 니트 + 울 미니",
+      "en": "an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots",
+      "features": [
+       "act_winter_knit",
+       "allure",
+       "pocket"
+      ],
+      "kind": "variation",
+      "ref": {
+       "family": "winter_knit",
+       "item": "wk_puffer_mini"
+      }
+     }
+    },
+    "expr": "playful",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "event": "tr_bold_volunteer",
+    "time": "day_indoor",
+    "turn": "",
+    "poseBy": "event",
+    "temper": {
+     "base": "bold",
+     "second": "shy"
+    },
+    "reaction": {
+     "id": "shy.ev.festive",
+     "sit": "ev.festive",
+     "lead": "second",
+     "gap": false,
+     "ko": "가장자리에서 고개만 까딱",
+     "en": "she hangs back at the very edge of it, her shoulders drawn in and her head bobbing small and quick to the rhythm",
+     "expr": "soft_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "ref_sha256": "6badc2c08aa5dfa2042e94df36e8e8b57c54bb1e43d47026aa09446f42c628a7",
+  "png_sha256": "3eb355e666a210242fe1909bef40869e2d48264a5f7802c773470c7d14111251",
+  "prompt_sha256": "d6893db87f8efa9aa472a686b1c262984dae00f44a8fcddc9b3b4020e518678d",
+  "prompt_form": "gpt-structured",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": [],
+  "cosplay": {
+   "game": "ghost_in_the_shell",
+   "character": "Motoko Kusanagi",
+   "cut": "winter",
+   "source": "anime"
+  }
+ },
+ "execution": "dengai-20261207-7613944a",
+ "imported": "2026-12-07",
+ "acceptance": "user_approval_main_push_and_selection_2_5_1",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "3eb355e666a210242fe1909bef40869e2d48264a5f7802c773470c7d14111251",
+  "review_status": "reviewed",
+  "observations": [
+   "겨울 모토코 코스프레에서 한 팔을 번쩍 든 사건 동작 확인.",
+   "기질의 소극적 반응보다 큰 동작이 앞섬; 머리 위 기호가 추가됨.",
+   "첨부 세계컷의 머리색·얼굴 유지. 추가 팔다리 없이 관찰됨. 원본 보존, 재생성 없음."
+  ],
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "cause": "구도·의상·배경 또는 문자 제약과 생성 결과 차이; 결과 보존."
+ }
+}
