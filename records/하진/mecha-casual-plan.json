@@ -1,0 +1,409 @@
+{
+ "card": "하진",
+ "world": "mecha",
+ "seed": 646829228,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:gintama/cutout_dress · situ:strap · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../hejin/usage-metadata/records",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_jewel_crystal",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "ivory",
+   "event": "r_lord_shelter",
+   "spot": "right_third",
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "boyfriend_shirt"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_orbit_cupola",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_drift",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "float_drift",
+   "gaze": "camera",
+   "item": "column_gown",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "grey_pink",
+   "hair": "pinned_up",
+   "light": "top",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "material": "crushed_velvet",
+    "wear": "belted",
+    "layer": "shawl",
+    "acc": "wide_hat",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "haughty.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "popcorn_eat",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "gc_cutout_dress__club_cutout",
+   "cosplay": {
+    "game": "gintama",
+    "character": "Toshiro Hijikata",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__club_cutout",
+     "design": "cosplay.cutout_dress.club_cutout",
+     "ko": "기하학 컷아웃 미니",
+     "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "dongtan",
+      "item": "club_cutout"
+     }
+    }
+   },
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "lamplight",
+   "hair": "tied",
+   "spot": "left_third",
+   "depth": "flat",
+   "turn": "left",
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "pet_dove_square",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_hair",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "ww_coverall",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_brown",
+   "time": "morning",
+   "light": "back",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "fit": "cropped",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "camper_van",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "cocoa_sip",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_trench_suit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "night",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a desert oasis at golden hour — standing with her back gently arched and her weight shifted onto one hip; a domed observation cupola of an orbital station of her world — floating weightless in mid-air with nothing beneath her; an esports arena — pops a piece from a striped tub of popcorn into her mouth; a sunny stone square with a fountain — standing; an open pavilion floating above a sea of clouds at sunrise — holds a stone between two fingertips near her lips; a restored wooden plank road bolted to a sheer cliff in Sichuan — lying on her front",
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_cloudpavilion",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "go_ponder",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rs_short_kaftan",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "cherry",
+   "light": "dappled",
+   "turn": "right",
+   "ostyle": {
+    "material": "sheer_layer",
+    "wear": "wrap_side",
+    "acc": "hair_clip"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_plank",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_sheath_dress",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "red_cream",
+   "event": "qt_sunbeam_eyes",
+   "time": "noon",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "material": "tweed",
+    "acc": "pearls",
+    "pattern": "houndstooth"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "airship_deck",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "glass_swirl",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "at_prop",
+   "item": "od_convertible",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "time": "golden",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a desert oasis at golden hour — standing with her back gently arched and her weight shifted onto one hip; a domed observation cupola of an orbital station of her world — floating weightless in mid-air with nothing beneath her; an esports arena — pops a piece from a striped tub of popcorn into her mouth; a sunny stone square with a fountain — standing; an open pavilion floating above a sea of clouds at sunrise — holds a stone between two fingertips near her lips; a restored wooden plank road bolted to a sheer cliff in Sichuan — lying on her front",
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   }
+  }
+ ]
+}

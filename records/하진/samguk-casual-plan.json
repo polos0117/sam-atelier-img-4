@@ -1,0 +1,403 @@
+{
+ "card": "하진",
+ "world": "samguk",
+ "seed": 646829226,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:violet_evergarden/festival · situ:wind · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../hejin/usage-metadata/records",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "kayak_river",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_far",
+   "use": "",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_jewel_chain",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "chocolate",
+   "event": "gust_snatch",
+   "time": "night",
+   "spot": "low_small",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_sect_gate",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_lookback",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw_knit_shorts",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_purple",
+   "denier": "d60",
+   "light": "side",
+   "ostyle": {
+    "acc": "anklet",
+    "pattern": "stripe"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "haughty.face.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 비끼고 코 높이 · 입 꾹",
+    "en": "she turns her face slightly aside with her nose in the air, her lips pressed in a thin unimpressed line",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_knee",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "chin_knee",
+   "left": "floor_brace",
+   "legs": "knee_up",
+   "gaze": "camera",
+   "item": "gc_festival__yukata_slit",
+   "cosplay": {
+    "game": "violet_evergarden",
+    "character": "Violet Evergarden",
+    "cut": "festival",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_festival__yukata_slit",
+     "design": "cosplay.festival.yukata_slit",
+     "ko": "트임 유카타",
+     "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "wind",
+   "time": "night",
+   "weather": "night_snow",
+   "spot": "left_third",
+   "view": "foreground",
+   "turn": "left",
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "haughty.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_capelet_dress",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "plaid",
+   "event": "tr_showoff_juggle",
+   "time": "lamplight",
+   "light": "low_warm",
+   "turn": "",
+   "ostyle": {
+    "material": "velvet",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "haughty.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 턱 높이",
+    "en": "she tosses her head back, chin high and shoulders back, as if the result were obvious",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "pet_rabbit",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wave_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "wave",
+   "left": "chest_hand",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_shearling",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "charcoal",
+   "time": "neon",
+   "light": "side",
+   "turn": "front",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_tea_terrace",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_down_jacket",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "ink_teal",
+   "denier": "d40",
+   "time": "forenoon",
+   "light": "back",
+   "turn": "front",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_work",
+   "use": "sung_puton",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "of_blazer_dress",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "morning",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a calm green river between wooded banks — seated low in the small boat; long mossy stone steps climbing to the carved gate of a mountain sect — standing with one foot up on a step; a stage under a painted night sky of crystal stars — sitting on the ground; a vast fantasy library of towering shelves — standing; a sunny garden lawn with a low picket fence and a bench — standing; terraced tea fields on a misty Sichuan hillside — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "airship_cabin",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "gyaru_peace",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_corset_hoodie",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "stillness",
+   "time": "noon",
+   "ofreeRecent": "the top of a restored ancient city wall; a lakeside of flat rocks and still water; a circus tent ring under a striped canopy; a steaming outdoor hot spring among rocks and bamboo; a hanfu photo studio with costume racks; an inn kitchen with clay stoves; the upper balcony of a wooden pavilion with upturned eaves; a Han-era inn; a calm green river between wooded banks — seated low in the small boat; long mossy stone steps climbing to the carved gate of a mountain sect — standing with one foot up on a step; a stage under a painted night sky of crystal stars — sitting on the ground; a vast fantasy library of towering shelves — standing; a sunny garden lawn with a low picket fence and a bench — standing; terraced tea fields on a misty Sichuan hillside — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "clumsy"
+   }
+  }
+ ]
+}
