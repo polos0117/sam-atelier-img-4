@@ -1,0 +1,419 @@
+{
+ "card": "조조",
+ "world": "fantasy",
+ "seed": 689870346,
+ "tree": 2,
+ "style": "api25_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:solo_leveling/bunny · situ:wet · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_redcliff",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_mock",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "lilac_stripe",
+   "event": "float_pop",
+   "time": "overcast",
+   "weather": "autumn",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "boyfriend_shirt",
+    "acc": "sun_visor",
+    "pattern": "floral"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "bold.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 높이",
+    "en": "she throws her shoulders back and lifts her chin high, her chest out and her whole upper body open",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_magic_library",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_lev_read",
+   "use": "spellbook_read",
+   "kind": "both",
+   "posture": "levitate_cross",
+   "support": "levitate",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "hw_hoodie_dress",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "neon_lime",
+   "time": "morning",
+   "light": "two_tone",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "knit",
+    "acc": "pearls",
+    "pattern": "plain"
+   },
+   "moment": "drifting_books",
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨로 감싸고 경계",
+    "en": "her shoulders are drawn in close around her own things and her chin pulled back, guarded",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bunny__backless_bunny",
+   "cosplay": {
+    "game": "solo_leveling",
+    "character": "Sung Jin-woo",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__backless_bunny",
+     "design": "cosplay.bunny.backless_bunny",
+     "ko": "오픈백 바니",
+     "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "legwear",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_sly_note",
+   "time": "neon",
+   "light": "side",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "snowboard_slope",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_utility_vest",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "weather",
+   "time": "forenoon",
+   "ofreeRecent": "the Zhuge Liang shrine on the Wuzhang Plains plateau — seated on a chair; an alchemist's potion workshop — seated on a chair; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a moonlit lotus pond with stepping stones and glowing fireflies — standing; a sunny seaside boardwalk lined with palms — holds a smartphone to her ear; a contemporary pedestrian observation deck beside a great railway viaduct at golden hour — She has chosen the most commanding lookout for a quiet snack; the plaza at the foot of a roller coaster — carries her keepsake low at her side; the sheltered edge of a quiet coastal seawater bathing terrace on an overcast day — An adult companion just outside the frame offers back the little waterproof notebook she left on the bench; the riverside park at the Red Cliffs on the Yangtze — standing; a towering magic library where books drift slowly through the air between tall shelves — reads a glowing spellbook with drifting rune light held open in both hands; a university festival lane of booths under bunting and paper lanterns — standing; a grassy hilltop launch ramp above a wide valley — standing; a moonlit lotus pond with stepping stones and glowing fireflies — shifts a bridge under one string of a guzheng zither to tune it; a mirrored labyrinth of endless reflections and soft coloured light — standing with her back gently arched and her weight shifted onto one hip",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "glider_launch",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_pinafore",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "sand",
+   "denier": "d80",
+   "time": "dusk",
+   "hair": "one_side",
+   "light": "back",
+   "turn": "front",
+   "ostyle": {
+    "material": "tweed",
+    "acc": "square_glasses",
+    "pattern": "houndstooth"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "bold.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 정면 · 턱 듦 · 활짝",
+    "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_tea_terrace",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_hiking_dress",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "noon",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the Zhuge Liang shrine on the Wuzhang Plains plateau — seated on a chair; an alchemist's potion workshop — seated on a chair; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a moonlit lotus pond with stepping stones and glowing fireflies — standing; a sunny seaside boardwalk lined with palms — holds a smartphone to her ear; a contemporary pedestrian observation deck beside a great railway viaduct at golden hour — She has chosen the most commanding lookout for a quiet snack; the plaza at the foot of a roller coaster — carries her keepsake low at her side; the sheltered edge of a quiet coastal seawater bathing terrace on an overcast day — An adult companion just outside the frame offers back the little waterproof notebook she left on the bench; the riverside park at the Red Cliffs on the Yangtze — standing; a towering magic library where books drift slowly through the air between tall shelves — reads a glowing spellbook with drifting rune light held open in both hands; a university festival lane of booths under bunting and paper lanterns — standing; a grassy hilltop launch ramp above a wide valley — standing; a moonlit lotus pond with stepping stones and glowing fireflies — shifts a bridge under one string of a guzheng zither to tune it; a mirrored labyrinth of endless reflections and soft coloured light — standing with her back gently arched and her weight shifted onto one hip",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "zheng_tune",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "ad_treasure",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "time": "night",
+   "light": "side",
+   "turn": "front",
+   "ostyle": {
+    "material": "linen",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback_full",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "hip",
+   "left": "down",
+   "legs": "pinup_knee",
+   "gaze": "camera",
+   "item": "gt_batwing",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "denim_white",
+   "situ": "wet",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "spot": "left_third",
+   "depth": "deep",
+   "view": "foreground",
+   "ostyle": {
+    "material": "embroidery",
+    "fit": "tailored",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "bold.face.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 자신만만한 웃음",
+    "en": "she has tossed her head with a wide, cocky grin, her eyebrows raised in a challenge",
+    "expr": "proud"
+   }
+  }
+ ]
+}

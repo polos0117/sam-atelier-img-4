@@ -1,0 +1,111 @@
+{
+ "atelier": "samguk",
+ "card": "조조",
+ "faction": "wei",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "api25_r2",
+ "styleVersion": "v1",
+ "ref": "조조_samguk_api25_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "half_tuck",
+   "fit": "tailored"
+  },
+  "era": "nation",
+  "place": "nation_jianghu_inn",
+  "ofam": "dongtan",
+  "item": "dt_corset_jeans",
+  "posture": "stand",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "dawn",
+  "event": "gift_wrap.paper_lantern",
+  "view": "foreground",
+  "color": "block",
+  "shade": "block_mint",
+  "expr": "focused",
+  "preset": "wx_sword_finger",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "wary.ev",
+   "sit": "ev.festive",
+   "lead": "second",
+   "gap": false,
+   "ko": "고개 · 어깨 뺌",
+   "en": "she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside",
+   "expr": "serious"
+  },
+  "poseBy": "event"
+ },
+ "file": "조조_samguk_api25_r2_f_casual2.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Cao Cao of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — brilliant ruthless ambition, a poet singing over wine before battle, the Bronze Sparrow Terrace, a magnetic and dangerous charm, suspicion and genius, black-and-navy war banners — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (slate blue-grey, black lacquer, ivory white, blackened steel trim and a touch of deep crimson). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (the Sky-Leaning Sword, an ornate long jian) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Premium Korean MMORPG promotional character render: a semi-realistic, painterly 3D finish with porcelain skin and a soft subsurface glow, a small refined face with delicate realistic-anime features, long legs and a narrow waist on a full, curvaceous figure with soft volume at bust, hips and thighs. Glossy specular highlights on skin, fabric and jewellery. Refined fabric and accessory rendering with fine jewellery detail. Ethereal rim lighting, drifting light particles and atmospheric depth with a softly blurred background. Luxurious, high-detail, character-select-screen quality.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside her own world — the world of the attached image — as if she simply lives there: Cao Wei in northern China, around 200–235 AD: the walled capitals of Xuchang, Ye and Luoyang, rammed-earth ramparts and tiled watchtowers, black-and-navy banners over vast northern plains, armoured cavalry, bronze ritual vessels and lacquered halls. Its architecture, props, light and weather show the world; no second character, no readable text other than the single character 魏 or 曹. Her clothes stay the everyday outfit SCENE describes, not regalia or armor. This corner of her world is the jianghu of wuxia legend — the wandering martial world of misty peaks, bamboo seas, roadside inns and moonlit rooftops, where masters cross treetops and water with lightness skill and inner qi stirs the air around them; the mood is wuxia romance and quiet mastery, not a battlefield.\n\nSCENE (chosen):\nPlace: the upper floor of a busy roadside inn of the jianghu martial world — worn wooden tables, earthenware wine jars, paper lanterns, a conical bamboo hat left on a neighbouring table, an open railing over the dusty street\nEVENT — the picture is about this instant, caught mid-way: she is wrapping a small red paper lantern as a seasonal present — a ribbon held between her teeth, one finger pinning the knot.\nTime of day: dawn — the first pale light, cool and quiet, the sky just turning; the first pale light at the window, the room still dim.\nOutfit: a lace-up corset top with skinny high-waisted jeans — colour-blocked in mint, lilac and butter yellow, bold separate panels of each; every colour reads clearly at first glance; styled with the top half-tucked at the front and a close, neatly tailored fit\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; camera slightly below, looking up at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: hourglass-figured — full bust and hips, distinctly narrow-waisted — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1024
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2750,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1886
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 3189
+  },
+  "seconds": 26.611,
+  "png_sha256": "7d99053b20419c063d05938c968fbd46d604c46f2f5339bbb91519fbc428575a",
+  "prompt_sha256": "d88c74ec55f7bf0b364338ea9e6dfe2461770c7dc0c28fead5f563b91bc7cdcb",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok",
+    "exposure": "bold"
+   }
+  ],
+  "date": "2026-12-08",
+  "ref_sha256": "d7435cd0341d94fcec8cab86fee48bebe06fb89568a629472303b6825f7eac05",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "b33510c5fa4bb1d3bb1e4eff8ea674726060c092329fdeb062a5ffd489b98242"
+  },
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-08"
+}

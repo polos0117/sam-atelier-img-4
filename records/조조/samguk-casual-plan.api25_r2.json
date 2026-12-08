@@ -1,0 +1,415 @@
+{
+ "card": "조조",
+ "world": "samguk",
+ "seed": 689870345,
+ "tree": 2,
+ "style": "api25_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:one_punch_man/latex · situ:undone · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_tea_terrace",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "dress_top_on",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_zip_high",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "powder_pink",
+   "event": "tr_wine_moon",
+   "time": "dusk",
+   "light": "dappled",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "material": "glossy_swim",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_jianghu_inn",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wx_sword_finger",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_corset_jeans",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mint",
+   "event": "gift_wrap.paper_lantern",
+   "time": "dawn",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "wear": "half_tuck",
+    "fit": "tailored"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 · 어깨 뺌",
+    "en": "she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "salute_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "salute",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_latex__zip_catsuit",
+   "cosplay": {
+    "game": "one_punch_man",
+    "character": "Genos",
+    "cut": "latex",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_latex__zip_catsuit",
+     "design": "cosplay.latex.zip_catsuit",
+     "ko": "지퍼 라텍스 캣수트",
+     "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "undone",
+   "time": "overcast",
+   "weather": "snow",
+   "hair": "one_side",
+   "depth": "flat",
+   "turn": "front",
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "bold.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 정면 · 턱 듦 · 활짝",
+    "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "paraglider_sky",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_side",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "lines_both",
+   "left": "lines_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_pinafore",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "neon",
+   "ofreeRecent": "the Zhuge Liang shrine on the Wuzhang Plains plateau — seated on a chair; an alchemist's potion workshop — seated on a chair; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a moonlit lotus pond with stepping stones and glowing fireflies — standing; a sunny seaside boardwalk lined with palms — holds a smartphone to her ear; a contemporary pedestrian observation deck beside a great railway viaduct at golden hour — She has chosen the most commanding lookout for a quiet snack; the plaza at the foot of a roller coaster — carries her keepsake low at her side; the sheltered edge of a quiet coastal seawater bathing terrace on an overcast day — An adult companion just outside the frame offers back the little waterproof notebook she left on the bench; terraced tea fields on a misty Sichuan hillside — perched on a ledge or edge; the upper floor of a busy roadside inn of the jianghu martial world — standing; an amusement-park parade street lined with spectators — standing; an underwater palace hall behind great glass arches — standing; a neighbourhood playground in the late afternoon — sitting on the ground; a floating sky garden of hanging vines and flowering terraces above the clouds — kneeling on the ground",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "pt_cutout_mini",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "time": "morning",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "satin",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "playground",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "rt_seventies",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "wine",
+   "time": "noon",
+   "weather": "autumn",
+   "hair": "pinned_up",
+   "light": "back",
+   "depth": "deep",
+   "ostyle": {
+    "wear": "cuffed",
+    "fit": "tailored",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "bold.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "구경꾼에게 손 높이 손짓",
+    "en": "she turns to the onlookers with her right hand raised high to wave them closer, her shoulders back",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_guandi",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "lipstick_apply",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_quilted_coat",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "discovery",
+   "time": "forenoon",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the Zhuge Liang shrine on the Wuzhang Plains plateau — seated on a chair; an alchemist's potion workshop — seated on a chair; an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo; a moonlit lotus pond with stepping stones and glowing fireflies — standing; a sunny seaside boardwalk lined with palms — holds a smartphone to her ear; a contemporary pedestrian observation deck beside a great railway viaduct at golden hour — She has chosen the most commanding lookout for a quiet snack; the plaza at the foot of a roller coaster — carries her keepsake low at her side; the sheltered edge of a quiet coastal seawater bathing terrace on an overcast day — An adult companion just outside the frame offers back the little waterproof notebook she left on the bench; terraced tea fields on a misty Sichuan hillside — perched on a ledge or edge; the upper floor of a busy roadside inn of the jianghu martial world — standing; an amusement-park parade street lined with spectators — standing; an underwater palace hall behind great glass arches — standing; a neighbourhood playground in the late afternoon — sitting on the ground; a floating sky garden of hanging vines and flowering terraces above the clouds — kneeling on the ground",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_tiered_maxi",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "black_white",
+   "event": "late_dash",
+   "time": "golden",
+   "hair": "tied",
+   "light": "side",
+   "spot": "right_third",
+   "ostyle": {
+    "acc": "hat_on_back",
+    "pattern": "gradient"
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "bold",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  }
+ ]
+}

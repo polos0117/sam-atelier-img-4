@@ -1,0 +1,141 @@
+{
+ "atelier": "samguk",
+ "card": "조조",
+ "faction": "wei",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "api25_r2",
+ "styleVersion": "v1",
+ "ref": "조조_samguk_api25_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_parade",
+  "ofam": "game_cosplay",
+  "item": "gc_latex__zip_catsuit",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "salute",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "weather": "snow",
+  "time": "overcast",
+  "hair": "one_side",
+  "depth": "flat",
+  "situ": "undone",
+  "cosplay": {
+   "game": "one_punch_man",
+   "character": "Genos",
+   "cut": "latex",
+   "round": 1,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_latex__zip_catsuit",
+    "design": "cosplay.latex.zip_catsuit",
+    "ko": "지퍼 라텍스 캣수트",
+    "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+    "features": [
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "expr": "confident",
+  "preset": "salute_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "wary"
+  },
+  "reaction": {
+   "id": "bold.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "렌즈 정면 · 턱 듦 · 활짝",
+   "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+   "expr": "confident"
+  }
+ },
+ "file": "조조_samguk_api25_r2_f_casual3.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Cao Cao of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Premium Korean MMORPG promotional character render: a semi-realistic, painterly 3D finish with porcelain skin and a soft subsurface glow, a small refined face with delicate realistic-anime features, long legs and a narrow waist on a full, curvaceous figure with soft volume at bust, hips and thighs. Glossy specular highlights on skin, fabric and jewellery. Refined fabric and accessory rendering with fine jewellery detail. Ethereal rim lighting, drifting light particles and atmospheric depth with a softly blurred background. Luxurious, high-detail, character-select-screen quality.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: an amusement-park parade street lined with spectators, a bright float and drifting confetti passing in the background\nWeather / season: a snowy day — snow falls or lies outside, with frost on any window.\nTime of day: an overcast day — soft, shadowless grey-white light; soft even light, colours calm, no hard shadows.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nOutfit: a daring adult cosplay of Genos from One-Punch Man, reinterpreted as a glossy latex catsuit with a front zipper opened to the sternum; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — she wears her top half undone — the zip or the top buttons open much lower than usual, so the neckline falls open over her collarbones and the inner curve of her chest, the loose edges slipping apart\nCOSPLAY SIGNATURE: whatever the cut, keep Genos's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is raised in a crisp playful salute, fingertips together at the edge of her brow, palm angled down — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nREACTION: she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: hourglass-figured — full bust and hips, distinctly narrow-waisted — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2502,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1638
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2845
+  },
+  "seconds": 17.076,
+  "png_sha256": "2e33edaaf313298b16834f4463f72f8e68111e125d8791386fc9df8c56427121",
+  "prompt_sha256": "94a6bfb5d3f55bde5cc11eea5e2e4e5ba7dede83ac2fb097ae411eec07b28fca",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok",
+    "exposure": "bold"
+   }
+  ],
+  "date": "2026-12-08",
+  "ref_sha256": "d7435cd0341d94fcec8cab86fee48bebe06fb89568a629472303b6825f7eac05",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "b33510c5fa4bb1d3bb1e4eff8ea674726060c092329fdeb062a5ffd489b98242"
+  },
+  "cosplay": {
+   "game": "one_punch_man",
+   "character": "Genos",
+   "cut": "latex",
+   "source": "anime",
+   "outfit": {
+    "key": "gc_latex__zip_catsuit",
+    "design": "cosplay.latex.zip_catsuit",
+    "ko": "지퍼 라텍스 캣수트",
+    "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+    "features": [
+     "allure",
+     "cleavage"
+    ],
+    "kind": "dedicated"
+   }
+  },
+  "webp": {
+   "quality": 90
+  }
+ },
+ "imported": "2026-12-08"
+}
