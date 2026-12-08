@@ -1,0 +1,121 @@
+{
+ "atelier": "samguk",
+ "card": "관평",
+ "faction": "shu",
+ "role": "general",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "emerald",
+   "impression": "wistful",
+   "expr": "calm",
+   "skin_tone": "fair",
+   "age": "mid_20s",
+   "eye_size": "large",
+   "eye_tilt": "level",
+   "mark": "scar",
+   "brows": "feathered",
+   "nose": "petite_straight",
+   "lips": "plush_pout",
+   "face_shape": "v_line",
+   "eyes": "cat"
+  },
+  "silhouette": {
+   "body": "pear_curvy",
+   "hair_color": "honey_brown",
+   "hair": "long_layered",
+   "bangs": "wispy"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "관평_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Guan Ping of the Romance of the Three Kingdoms, reimagined as an adult woman — Guan Yu's devoted adopted child, always at her side.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a wistful, longing tenderness — soft, misty eyes; fair skin; sharp V-line face with a slim, pointed chin; large eyes — cat eyes with a clear upward flick at the outer corners, level outer eye corners; soft feathered brows; petite straight nose; soft, full lips; emerald-green eyes; a thin faint scar through one eyebrow.\nBody and hair: pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust build; long layered hair with wispy see-through bangs; honey-brown hair.\nLegend, carried in her design and bearing: steady and dutiful, a green war robe like her parent's, falling together with Guan Yu at Maicheng.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Three Kingdoms war general's armor — lamellar scale armor laced over a silk battle robe, beast-head shoulder guards, a plumed helmet or a war headband, a long war cape, her weapon at hand. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a great war cape spreading from the shoulders to the ankles as the main shape, lamellar armor beneath. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: moss green, earthen brown, white jade, antique gold trim and a touch of vermilion.\nSignature item: a broad saber with a green tassel. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Shu Han in the Sichuan basin, around 208–263 AD: the city of Chengdu, cliffside plank roads over gorges, mist-wrapped mountains and bamboo forests, peach orchards, green-and-gold banners.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon held upright in front of her in both hands, a serious, attentive look.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 蜀 or 關, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-08",
+ "record": "records/관평/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "관평",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "관평|samguk": {}
+  },
+  "looks": {
+   "관평|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "관평|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "ours1",
+  "design": "ours",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "f46ba9cb5606c524f722faea9c9b6de89cd1ccdb32a7841f1af3bfd230cc8780",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "9012b8fd38595e14fc003a9543a7f6ce7967529c8117bb6760cd502882b0fc47",
+  "free_prompt": null
+ },
+ "qa": {
+  "reviewer": "sam-guanping-ef6a667",
+  "image_sha256": "f46ba9cb5606c524f722faea9c9b6de89cd1ccdb32a7841f1af3bfd230cc8780",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "성인 여성 1인 전신, 양발과 머리 장식이 화면 안에 있음.",
+   "눈에 띄는 추가 팔·다리 없음. 두 손으로 무기를 잡는 구도.",
+   "원본 1024×1536 및 세계별 배경 확인.",
+   "깊은 목선, 팔 개방, 옆트임 표현 확인.",
+   "시안의 인물이 지시문의 약 4/5 높이보다 화면을 더 많이 채움."
+  ],
+  "cause": "시안의 인물이 지시문의 약 4/5 높이보다 화면을 더 많이 채움.",
+  "regenerated": false
+ },
+ "execution": "sam-guanping-ef6a667",
+ "imported": "2026-12-09",
+ "acceptance": "user selection 1 2 2; ordinary main push authorized",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}

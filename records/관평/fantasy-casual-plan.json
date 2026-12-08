@@ -1,0 +1,411 @@
+{
+ "card": "관평",
+ "world": "fantasy",
+ "seed": 12090823,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:berserk/street · situ:strap · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../guanping/usage/sam-atelier-img/records,../guanping/usage/sam-atelier-img-2/records,../guanping/usage/sam-atelier-img-3/records,../guanping/usage/sam-atelier-img-4/records",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "paraglider_sky",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_vsign",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "line_one",
+   "left": "v_sign",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_couture_crystal",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "gingham",
+   "time": "noon",
+   "light": "dappled",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "front",
+   "ostyle": {
+    "fit": "high_waist"
+   },
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "earnest.camera.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "가슴 한가운데 반듯한 브이",
+    "en": "her left hand holds a V sign upright exactly at the centre of her chest, two fingers clearly up and straight; her back is straight and her chin level, as if doing it properly",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_moon_glade",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ac_dance_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "denim_white",
+   "event": "qt_breath_cloud",
+   "time": "night",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "earnest.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "곧게 멈춰 고개 숙여 살핌",
+    "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_street__halter_shorts",
+   "cosplay": {
+    "game": "berserk",
+    "character": "Farnese",
+    "cut": "street",
+    "round": 2,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_street__halter_shorts",
+     "design": "everyday.halter_shorts",
+     "ko": "홀터 탑 + 짧은 반바지",
+     "en": "a halter top and short shorts",
+     "features": [
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "halter_shorts"
+     }
+    }
+   },
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "dance_pull",
+   "time": "day_indoor",
+   "light": "top",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_shrine",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_eye",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "cheek",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "camera",
+   "item": "sw_corset_hoodie",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "charcoal",
+   "situ": "strap",
+   "time": "golden",
+   "light": "back",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "check"
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "earnest.camera.4+caring.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를 · 손수건 내밂",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady; her left hand holds out a spare handkerchief, offering it",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_night",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "ears_show",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_knit_set",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "choc_pink",
+   "denier": "d80",
+   "time": "neon",
+   "hair": "down",
+   "turn": "left",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "airship_cabin",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_hair",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_utility_vest",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "craft_fail",
+   "time": "forenoon",
+   "ofreeRecent": "an ancestral shrine hall with a bronze incense burner — standing; a quiet contemporary hydrotherapy pool lined with pale stone — she takes the strongest current lane as a personal challenge; a small indoor ferry waiting hall at night — a sudden squall has flung the heavy outer door inward; a calligraphy classroom with low wooden desks — standing; a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the still surface of a wide lotus lake in morning mist — walking; high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing and leaning her upper body forward toward the camera from the hips; the Wuhou Shrine in Chengdu — crouching down low; an amusement park at night — holds a fluffy animal-ear headband up beside her cheek; a night observatory under an open dome — standing with her back gently arched and her weight shifted onto one hip",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "balloon_basket",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_rain_poncho",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "an ancestral shrine hall with a bronze incense burner — standing; a quiet contemporary hydrotherapy pool lined with pale stone — she takes the strongest current lane as a personal challenge; a small indoor ferry waiting hall at night — a sudden squall has flung the heavy outer door inward; a calligraphy classroom with low wooden desks — standing; a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the still surface of a wide lotus lake in morning mist — walking; high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — standing and leaning her upper body forward toward the camera from the hips; the Wuhou Shrine in Chengdu — crouching down low; an amusement park at night — holds a fluffy animal-ear headband up beside her cheek; a night observatory under an open dome — standing with her back gently arched and her weight shifted onto one hip",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_observatory",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_glove_veil",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "ivory_teal",
+   "event": "g_guanping_carry",
+   "time": "lamplight",
+   "weather": "night_snow",
+   "hair": "hairband",
+   "light": "low_warm",
+   "spot": "right_third",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "brooch"
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

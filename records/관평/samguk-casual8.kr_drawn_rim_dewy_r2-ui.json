@@ -1,0 +1,139 @@
+{
+ "atelier": "samguk",
+ "card": "관평",
+ "faction": "shu",
+ "slot": "casual8",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "관평_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "pet_rabbit",
+  "ofam": "winter_knit",
+  "item": "wk_long_padding",
+  "posture": "lean_in",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "neon",
+  "ofree": true,
+  "ofreeRecent": "an ancestral shrine hall with a bronze incense burner — standing; a quiet contemporary hydrotherapy pool lined with pale stone — she takes the strongest current lane as a personal challenge; a small indoor ferry waiting hall at night — a sudden squall has flung the heavy outer door inward; a calligraphy classroom with low wooden desks — standing; a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the still surface of a wide lotus lake in morning mist — walking; a leafy park path with benches — standing; a flat dark rock in a pool at the foot of a tall waterfall — holds an old thread-bound martial-arts manual with a faded cover against her chest; a stage under a painted night sky of crystal stars — sitting on the ground; the stone stairway up to an old city gate tower — standing and leaning her upper body forward toward the camera from the hips; a dark jellyfish room — standing with one foot up on a step; a night river covered with floating paper lanterns — standing",
+  "expr": "wink",
+  "preset": "lean_in_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "caring"
+  }
+ },
+ "file": "관평_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Guan Ping of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — steady and dutiful, a green war robe like her parent's, falling together with Guan Yu at Maicheng — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (moss green, earthen brown, soft white, antique gold trim and a touch of vermilion). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a broad saber with a green tassel) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: an ancestral shrine hall with a bronze incense burner — standing; a quiet contemporary hydrotherapy pool lined with pale stone — she takes the strongest current lane as a personal challenge; a small indoor ferry waiting hall at night — a sudden squall has flung the heavy outer door inward; a calligraphy classroom with low wooden desks — standing; a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the still surface of a wide lotus lake in morning mist — walking; a leafy park path with benches — standing; a flat dark rock in a pool at the foot of a tall waterfall — holds an old thread-bound martial-arts manual with a faded cover against her chest; a stage under a painted night sky of crystal stars — sitting on the ground; the stone stairway up to an old city gate tower — standing and leaning her upper body forward toward the camera from the hips; a dark jellyfish room — standing with one foot up on a step; a night river covered with floating paper lanterns — standing.\nPlace: a quiet contemporary tram shelter at night, neon reflected across the glass and a curved bench with two waiting seats\nActivity: she leans toward the arriving tram and holds the shelter gate open with one hand while warming a second pair of gloves in her other hand, saving a place for a companion who is just out of frame\nPose: weight moving onto her forward foot, torso turned toward the opening; her right arm reaches forward to push the glass gate at shoulder height; her left elbow stays in front of her waist and her left hand holds the spare gloves together, gaze following the tram\nFraming: a vertical three-quarter scene from a low diagonal viewpoint, bench and open gate visible, her head turned away from the camera toward the tram\nTemperament: earnest, with a streak of caring — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): night under neon and signage light, coloured reflections — set your scene at this time.\nOutfit: a silver-blue scarf top folded diagonally through a single brushed-metal ring at the sternum, leaving shoulders and waist bare, paired with copper fan-pleated culotte shorts and tall soft boots; deep neckline and short hem, all intimate areas opaque and covered\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-08",
+ "record": "records/관평/samguk-casual8.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "관평",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 8,
+  "scenes": {
+   "관평": {
+    "era": "now",
+    "place": "pet_rabbit",
+    "ofam": "winter_knit",
+    "treeV": 2,
+    "prop": "",
+    "preset": "lean_in_close",
+    "use": "",
+    "posture": "lean_in",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "legs": "",
+    "gaze": "camera",
+    "item": "wk_long_padding",
+    "expr": "wink",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "time": "neon",
+    "ofreeRecent": "an ancestral shrine hall with a bronze incense burner — standing; a quiet contemporary hydrotherapy pool lined with pale stone — she takes the strongest current lane as a personal challenge; a small indoor ferry waiting hall at night — a sudden squall has flung the heavy outer door inward; a calligraphy classroom with low wooden desks — standing; a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the still surface of a wide lotus lake in morning mist — walking; a leafy park path with benches — standing; a flat dark rock in a pool at the foot of a tall waterfall — holds an old thread-bound martial-arts manual with a faded cover against her chest; a stage under a painted night sky of crystal stars — sitting on the ground; the stone stairway up to an old city gate tower — standing and leaning her upper body forward toward the camera from the hips; a dark jellyfish room — standing with one foot up on a step; a night river covered with floating paper lanterns — standing",
+    "temper": {
+     "base": "earnest",
+     "second": "caring"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "f259e977c7f2b8ce39f3f9e780117311df929a999f28ce0048543c778436445f",
+  "ref_sha256": "6376f1eff4a875ea5b30ab15b08b9530e4a40d57d40fe6139963b6bd48b97988",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "10dba7a60d74550d6406b146af937640f44d4cba220a9c3e887e99f08e230017",
+  "free_prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Guan Ping of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — steady and dutiful, a green war robe like her parent's, falling together with Guan Yu at Maicheng — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (moss green, earthen brown, soft white, antique gold trim and a touch of vermilion). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a broad saber with a green tassel) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: an ancestral shrine hall with a bronze incense burner — standing; a quiet contemporary hydrotherapy pool lined with pale stone — she takes the strongest current lane as a personal challenge; a small indoor ferry waiting hall at night — a sudden squall has flung the heavy outer door inward; a calligraphy classroom with low wooden desks — standing; a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the still surface of a wide lotus lake in morning mist — walking; a leafy park path with benches — standing; a flat dark rock in a pool at the foot of a tall waterfall — holds an old thread-bound martial-arts manual with a faded cover against her chest; a stage under a painted night sky of crystal stars — sitting on the ground; the stone stairway up to an old city gate tower — standing and leaning her upper body forward toward the camera from the hips; a dark jellyfish room — standing with one foot up on a step; a night river covered with floating paper lanterns — standing.\nPlace: a quiet contemporary tram shelter at night, neon reflected across the glass and a curved bench with two waiting seats\nActivity: she leans toward the arriving tram and holds the shelter gate open with one hand while warming a second pair of gloves in her other hand, saving a place for a companion who is just out of frame\nPose: weight moving onto her forward foot, torso turned toward the opening; her right arm reaches forward to push the glass gate at shoulder height; her left elbow stays in front of her waist and her left hand holds the spare gloves together, gaze following the tram\nFraming: a vertical three-quarter scene from a low diagonal viewpoint, bench and open gate visible, her head turned away from the camera toward the tram\nTemperament: earnest, with a streak of caring — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nTime of day (fixed): night under neon and signage light, coloured reflections — set your scene at this time.\nOutfit: a silver-blue scarf top folded diagonally through a single brushed-metal ring at the sternum, leaving shoulders and waist bare, paired with copper fan-pleated culotte shorts and tall soft boots; deep neckline and short hem, all intimate areas opaque and covered\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: pear-shaped and curvaceous — slimmer shoulders over a narrow waist, full rounded hips and thick thighs, a full bust — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "retries": [],
+  "free_design": "FREE DESIGN:\nPlace: a quiet contemporary tram shelter at night, neon reflected across the glass and a curved bench with two waiting seats\nActivity: she leans toward the arriving tram and holds the shelter gate open with one hand while warming a second pair of gloves in her other hand, saving a place for a companion who is just out of frame\nPose: weight moving onto her forward foot, torso turned toward the opening; her right arm reaches forward to push the glass gate at shoulder height; her left elbow stays in front of her waist and her left hand holds the spare gloves together, gaze following the tram\nFraming: a vertical three-quarter scene from a low diagonal viewpoint, bench and open gate visible, her head turned away from the camera toward the tram\nOutfit: a silver-blue scarf top folded diagonally through a single brushed-metal ring at the sternum, leaving shoulders and waist bare, paired with copper fan-pleated culotte shorts and tall soft boots; deep neckline and short hem, all intimate areas opaque and covered"
+ },
+ "execution": "sam-guanping-ef6a667",
+ "imported": "2026-12-09",
+ "acceptance": "user authorization ordinary push to main; world selection 1 2 2",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "sam-guanping-ef6a667",
+  "image_sha256": "f259e977c7f2b8ce39f3f9e780117311df929a999f28ce0048543c778436445f",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "선택한 세계컷과 얼굴·갈색 머리·녹색 눈을 대조함.",
+   "눈에 띄는 추가 팔·다리·떠 있는 손 없음. 보이는 손·팔의 연결을 확인함.",
+   "계획 화면비와 일치하며 같은 비율의 큰 정사각 원본은 표준 크기로 축소함.",
+   "지정한 의상 노출을 임의로 줄이거나 노출검열을 이유로 재생성하지 않음.",
+   "장갑이 접힌 천 묶음처럼 보이며, 짧은 치마형 하의가 지시한 팬츠형 재단과 다름."
+  ],
+  "cause": "장갑이 접힌 천 묶음처럼 보이며, 짧은 치마형 하의가 지시한 팬츠형 재단과 다름.",
+  "regenerated": false
+ }
+}
