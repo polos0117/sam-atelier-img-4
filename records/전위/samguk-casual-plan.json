@@ -1,0 +1,413 @@
+{
+ "card": "전위",
+ "world": "samguk",
+ "seed": 741753552,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:chainsaw_man/cutout_dress · situ:strap · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/5f1f2db18873/dianwei/usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "bath_changing",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "qipao_silk_set",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "chambray",
+   "event": "tr_loyal_coat",
+   "time": "lamplight",
+   "hair": "messy_bun",
+   "light": "top",
+   "spot": "left_third",
+   "depth": "deep",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_lotus_lake",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_high",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "low_back_evening",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "black_camel",
+   "hair": "side_tail",
+   "light": "side",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "material": "brocade",
+    "fit": "bodycon",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "bold.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 살짝 젖히고 거만한 웃음",
+    "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_both",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__cutout_mini",
+   "cosplay": {
+    "game": "chainsaw_man",
+    "character": "Quanxi",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__cutout_mini",
+     "design": "evening.cutout_mini",
+     "ko": "컷아웃 미니",
+     "en": "a cut-out mini dress",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cutout_mini"
+     }
+    }
+   },
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "stopped_working.camera",
+   "time": "day_indoor",
+   "view": "foreground",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_inkshop",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_peplum",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_green",
+   "denier": "d80",
+   "event": "block_tower",
+   "time": "dawn",
+   "light": "dappled",
+   "ostyle": {
+    "material": "tweed",
+    "fit": "high_waist",
+    "pattern": "check"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "bold.face.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 똑바로",
+    "en": "her chin is up and her eyes are steady and direct, her shoulders squared, not a trace of hesitation",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "mic_stand",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ed_origami_top",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "rose_gold",
+   "situ": "strap",
+   "time": "night",
+   "weather": "night_snow",
+   "turn": "front",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "heritage_calligraphy",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_shearling",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "denier": "d40",
+   "time": "fluorescent",
+   "hair": "down",
+   "turn": "left",
+   "ostyle": {
+    "wear": "layer_peek",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "bold.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 정면 · 턱 듦 · 활짝",
+    "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_museum",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "down",
+   "item": "gt_victorian_blouse",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "weather",
+   "time": "lamplight",
+   "ofreeRecent": "a small live house with a low stage — holds a smartphone up at arm's length to take a selfie; a mossy path under ancient oaks with shafts of light — standing; a tiny mountain cable-car cabin passing over a misty valley — she protects a paper bag of pastries from rolling off the seat while enjoying the view; a quiet modern seaside tidal pool at sunrise — she has just climbed a pool ladder and pauses to feel the sea breeze; a calligraphy classroom with low wooden desks — shakes a gourd-shaped wine flask on a red cord by her ear to hear how much wine is left; the grand staircase of an old castle — standing; a forest trail junction with a wooden marker — lying on her left side; a cobbled plaza before a Gothic cathedral with a fountain — carries her keepsake low at her side; a bath-house changing room of wooden lockers — standing; the still surface of a wide lotus lake in morning mist — walking; an editorial photo studio with a seamless backdrop and dramatic lights — checks the photo on the back screen of a camera at chest height; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone; a calligraphy classroom with low wooden desks — standing",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "nation",
+   "place": "nation_balcony",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_low",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "cross_legs",
+   "gaze": "camera",
+   "item": "palazzo_bandeau",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "forenoon",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a small live house with a low stage — holds a smartphone up at arm's length to take a selfie; a mossy path under ancient oaks with shafts of light — standing; a tiny mountain cable-car cabin passing over a misty valley — she protects a paper bag of pastries from rolling off the seat while enjoying the view; a quiet modern seaside tidal pool at sunrise — she has just climbed a pool ladder and pauses to feel the sea breeze; a calligraphy classroom with low wooden desks — shakes a gourd-shaped wine flask on a red cord by her ear to hear how much wine is left; the grand staircase of an old castle — standing; a forest trail junction with a wooden marker — lying on her left side; a cobbled plaza before a Gothic cathedral with a fountain — carries her keepsake low at her side; a bath-house changing room of wooden lockers — standing; the still surface of a wide lotus lake in morning mist — walking; an editorial photo studio with a seamless backdrop and dramatic lights — checks the photo on the back screen of a camera at chest height; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone; a calligraphy classroom with low wooden desks — standing",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   }
+  }
+ ]
+}

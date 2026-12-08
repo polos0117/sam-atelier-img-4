@@ -1,0 +1,164 @@
+{
+ "atelier": "samguk",
+ "card": "전위",
+ "faction": "wei",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "전위_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "sunglasses_on_head",
+   "pattern": "gradient"
+  },
+  "era": "now",
+  "place": "water_dive_pool",
+  "ofam": "swimwear",
+  "item": "hanbok_coverup",
+  "posture": "underwater_float",
+  "support": "underwater",
+  "frame": "environmental",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "time": "fluorescent",
+  "event": "wear_cover_knot",
+  "hair": "side_tail",
+  "light": "top",
+  "spot": "left_third",
+  "view": "glass_water",
+  "color": "pastel",
+  "shade": "baby_blue",
+  "expr": "soft_smile",
+  "preset": "uw_glass_side",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "tenacious"
+  },
+  "reaction": {
+   "id": "tenacious.face.1",
+   "sit": "ev.wonder",
+   "lead": "second",
+   "gap": false,
+   "ko": "이 악물고 눈 고정",
+   "en": "her jaw is clenched and her eyes locked on, her brows set in stubborn lines",
+   "expr": "determined"
+  },
+  "poseBy": "event"
+ },
+ "file": "전위_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Dian Wei of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — colossal strength, twin heavy iron halberds, a guardian who never falls, battle-scarred armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (Prussian blue, black lacquer, ivory white, polished gold trim and a touch of ash grey). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a pair of heavy iron halberds) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a deep indoor diving pool with a large glass observation window set into its side wall, clear blue water and rippling light\nEVENT — the picture is about this instant, caught mid-way: she is retying the knot of her wrap at her hip, glancing down, the loose ends held between her fingers.\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nHair: her hair gathered into a loose low ponytail over one shoulder — same colour and length as the attached image.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: swimwear under a hanbok-line cover-up with a high waist and wide skirt — in soft pastel baby blue with a soft ombré fade into a deeper tone; the outfit colour reads clearly at first glance; styled with sunglasses pushed up on top of her head\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her jaw is clenched and her eyes locked on, her brows set in stubborn lines, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; seen from outside the water: the camera looks in through a thick clear observation window set into the pool wall — its rounded frame edge shows at one side of the image, faint reflections lie on the glass, and she floats in the water beyond it, light rippling around her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-08",
+ "refDesign": "gpt_free",
+ "record": "records/전위/fantasy-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "전위",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "전위": {
+    "era": "now",
+    "place": "water_dive_pool",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "uw_glass_side",
+    "use": "",
+    "posture": "underwater_float",
+    "support": "underwater",
+    "frame": "environmental",
+    "body": "side",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "hanbok_coverup",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "pastel",
+    "shade": "baby_blue",
+    "event": "wear_cover_knot",
+    "time": "fluorescent",
+    "hair": "side_tail",
+    "light": "top",
+    "spot": "left_third",
+    "view": "glass_water",
+    "ostyle": {
+     "acc": "sunglasses_on_head",
+     "pattern": "gradient"
+    },
+    "poseBy": "event",
+    "temper": {
+     "base": "bold",
+     "second": "tenacious"
+    },
+    "reaction": {
+     "id": "tenacious.face.1",
+     "sit": "ev.wonder",
+     "lead": "second",
+     "gap": false,
+     "ko": "이 악물고 눈 고정",
+     "en": "her jaw is clenched and her eyes locked on, her brows set in stubborn lines",
+     "expr": "determined"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen.imagegen",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "ref_sha256": "7e8e431cfd47d7af1dde73864d86495d1adcee3b177204572367da4c30d53770",
+  "png_sha256": "ea70c725593aa56e5637b1bf3ed4b1ff5f72c5dd31ba3a2be18f774f71211dbf",
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "d814b054b5cc9eddf1e06396382790ceab38e21ee02477b285bd86fdb90fd88e",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": []
+ },
+ "execution": "sam-dianwei-5f1f2db",
+ "imported": "2026-12-09",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "ea70c725593aa56e5637b1bf3ed4b1ff5f72c5dd31ba3a2be18f774f71211dbf",
+  "passed": true,
+  "anatomy": "양팔 연결과 보이는 손·얼굴 확인. 크롭 밖 신체는 숨김 허용.",
+  "exposure": "match",
+  "observations": [
+   "선택한 세계컷의 얼굴·머리색 유지, 장면·의상·화면비 확인. 원본 보존."
+  ]
+ }
+}

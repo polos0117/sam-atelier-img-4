@@ -1,0 +1,412 @@
+{
+ "card": "전위",
+ "world": "mecha",
+ "seed": 741753554,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:evangelion/cutout_dress · situ:tie_loose · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/5f1f2db18873/dianwei/usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_lookback",
+   "use": "tamb_tap",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "prop",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "longline_bra",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "black_white",
+   "time": "lamplight",
+   "light": "side",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 악물고 눈 고정",
+    "en": "her jaw is clenched and her eyes locked on, her brows set in stubborn lines",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_mech_catwalk",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "dt_ribbed_maxi",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_red",
+   "denier": "d60",
+   "time": "day_indoor",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "fit": "bodycon",
+    "layer": "cropped_jacket",
+    "acc": "belt",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_carousel",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_cheek_high",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__pt_cutout_mini",
+   "cosplay": {
+    "game": "evangelion",
+    "character": "Ritsuko Akagi",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__pt_cutout_mini",
+     "design": "party.pt_cutout_mini",
+     "ko": "사이드 컷아웃 미니",
+     "en": "a fitted mini dress with small side cutouts and pointed heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_cutout_mini"
+     }
+    }
+   },
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_urn_lift",
+   "time": "dawn",
+   "weather": "snow",
+   "hair": "hairband",
+   "spot": "left_third",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "bold.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "한가운데서 어깨 크게",
+    "en": "she is right in the middle of it with her head thrown back and her shoulders swinging wide",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_tea_terrace",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wave_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "opera_coat",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "topaz",
+   "event": "qt_whisper",
+   "time": "noon",
+   "light": "dappled",
+   "spot": "right_third",
+   "turn": "",
+   "ostyle": {
+    "wear": "belted",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "street_noodle_stall",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "raise_chest",
+   "use": "iced_sip",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "of_bow_blouse",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "grey_pink",
+   "situ": "tie_loose",
+   "time": "neon",
+   "hair": "braid",
+   "light": "side",
+   "turn": "right",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "layer": "vest",
+    "acc": "pearls",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "deco_gown",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "ink_teal",
+   "time": "lamplight",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "home_bath",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_lookback",
+   "use": "heels_dangle",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_pause",
+   "gaze": "camera",
+   "item": "cabin_crew_retro",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "work_moment",
+   "time": "fluorescent",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a small live house with a low stage — holds a smartphone up at arm's length to take a selfie; a mossy path under ancient oaks with shafts of light — standing; a tiny mountain cable-car cabin passing over a misty valley — she protects a paper bag of pastries from rolling off the seat while enjoying the view; a quiet modern seaside tidal pool at sunrise — she has just climbed a pool ladder and pauses to feel the sea breeze; a calligraphy classroom with low wooden desks — shakes a gourd-shaped wine flask on a red cord by her ear to hear how much wine is left; the grand staircase of an old castle — standing; a forest trail junction with a wooden marker — lying on her left side; a cobbled plaza before a Gothic cathedral with a fountain — carries her keepsake low at her side; a fashion runway under white spotlights — taps a tambourine against her hip; a steel catwalk high inside a giant hangar — perched on a ledge or edge; an amusement-park carousel at rest — perched on a ledge or edge; terraced tea fields on a misty Sichuan hillside — standing; a street food stall at night under a tarp — sips a tall iced coffee in a clear cup with a straw through the straw; a vast fantasy library of towering shelves — standing",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "era": "nation",
+   "place": "nation_bridge_holo",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mc_locker",
+   "use": "phelmet_hug",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cycling_kit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "golden",
+   "ofreeRecent": "a small live house with a low stage — holds a smartphone up at arm's length to take a selfie; a mossy path under ancient oaks with shafts of light — standing; a tiny mountain cable-car cabin passing over a misty valley — she protects a paper bag of pastries from rolling off the seat while enjoying the view; a quiet modern seaside tidal pool at sunrise — she has just climbed a pool ladder and pauses to feel the sea breeze; a calligraphy classroom with low wooden desks — shakes a gourd-shaped wine flask on a red cord by her ear to hear how much wine is left; the grand staircase of an old castle — standing; a forest trail junction with a wooden marker — lying on her left side; a cobbled plaza before a Gothic cathedral with a fountain — carries her keepsake low at her side; a fashion runway under white spotlights — taps a tambourine against her hip; a steel catwalk high inside a giant hangar — perched on a ledge or edge; an amusement-park carousel at rest — perched on a ledge or edge; terraced tea fields on a misty Sichuan hillside — standing; a street food stall at night under a tarp — sips a tall iced coffee in a clear cup with a straw through the straw; a vast fantasy library of towering shelves — standing",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
