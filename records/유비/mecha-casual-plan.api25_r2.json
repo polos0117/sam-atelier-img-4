@@ -1,0 +1,408 @@
+{
+ "card": "유비",
+ "world": "mecha",
+ "seed": 693435313,
+ "tree": 2,
+ "style": "api25_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:rurouni_kenshin/sheer_robe · situ:strap · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_couture_cupsculpt",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "midnight_navy",
+   "event": "cork_pop",
+   "time": "day_indoor",
+   "hair": "half_up",
+   "light": "low_warm",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery",
+    "wear": "off_shoulder",
+    "pattern": "lace"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_colony_park",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mc_colony",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_waffle_set",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_purple",
+   "event": "r_lord_shelter",
+   "time": "golden",
+   "light": "back",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "stripe"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "photo_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "top",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "gc_sheer_robe__night_robe",
+   "cosplay": {
+    "game": "rurouni_kenshin",
+    "character": "Kenshin Himura",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__night_robe",
+     "design": "cosplay.sheer_robe.night_robe",
+     "ko": "시폰 숏 로브 + 레이스 세트",
+     "en": "an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "night_robe"
+     }
+    }
+   },
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "fluorescent",
+   "depth": "flat",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "paraglider_sky",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_side",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_duffle",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "ivory_teal",
+   "denier": "d40",
+   "event": "fam_wk_static_hair",
+   "time": "forenoon",
+   "hair": "hairband",
+   "light": "dappled",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "wear": "belted",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_wall",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_down_jacket",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "light_wash",
+   "time": "dusk",
+   "hair": "hat",
+   "turn": "front",
+   "ostyle": {
+    "pattern": "check"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_window",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "window",
+   "item": "hw2_devil_leotard",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "morning",
+   "hair": "tucked",
+   "turn": "left",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "둘레 사람 살피는 고개",
+    "en": "her head is turned to check on the people around her, her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "amuse_night",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_trouser_suit",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "neon",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze — standing; a towering magic library where books drift slowly through the air between tall shelves — reads a glowing spellbook with drifting rune light held open in both hands; a university festival lane of booths under bunting and paper lanterns — standing; a sunny lakeside boat-hire jetty in a medieval fantasy harbour town — she has just untied a small rented sailboat when; a grassy hilltop launch ramp above a wide valley — standing; a sun-warmed rooftop garden on a white-stone fantasy citadel at midday — she has dozed off in the hammock with a book of her own poems open on her stomach; a moonlit lotus pond with stepping stones and glowing fireflies — shifts a bridge under one string of a guzheng zither to tune it; a mirrored labyrinth of endless reflections and soft coloured light — standing with her back gently arched and her weight shifted onto one hip; a mirrored labyrinth of endless reflections and soft coloured light — standing; a park inside a rotating space colony — sitting on the ground; a photo studio with a seamless paper backdrop sweeping onto the floor — sitting on the ground; high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground; the top of a restored ancient city wall — standing; an old stone chapel lit by candles — standing",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "yacht_helm",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ac_cycling_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "breakdown",
+   "time": "dawn",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the riverside park at the Red Cliffs on the Yangtze — standing; a towering magic library where books drift slowly through the air between tall shelves — reads a glowing spellbook with drifting rune light held open in both hands; a university festival lane of booths under bunting and paper lanterns — standing; a sunny lakeside boat-hire jetty in a medieval fantasy harbour town — she has just untied a small rented sailboat when; a grassy hilltop launch ramp above a wide valley — standing; a sun-warmed rooftop garden on a white-stone fantasy citadel at midday — she has dozed off in the hammock with a book of her own poems open on her stomach; a moonlit lotus pond with stepping stones and glowing fireflies — shifts a bridge under one string of a guzheng zither to tune it; a mirrored labyrinth of endless reflections and soft coloured light — standing with her back gently arched and her weight shifted onto one hip; a mirrored labyrinth of endless reflections and soft coloured light — standing; a park inside a rotating space colony — sitting on the ground; a photo studio with a seamless paper backdrop sweeping onto the floor — sitting on the ground; high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground; the top of a restored ancient city wall — standing; an old stone chapel lit by candles — standing",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  }
+ ]
+}
