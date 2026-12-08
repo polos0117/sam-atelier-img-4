@@ -1,0 +1,408 @@
+{
+ "card": "손권",
+ "world": "fantasy",
+ "seed": 732745727,
+ "tree": 2,
+ "style": "api25_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:sword_art_online/street · situ:sheer_light · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "sam-atelier-img,sam-atelier-img-2,sam-atelier-img-3,sam-atelier-img-4",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_teahouse",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "go_clear",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_baker_jacket_apron_gown",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "time": "day_indoor",
+   "light": "two_tone",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "calm",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_spirit_spring",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_tilt_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_canvas_apron",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "emerald",
+   "event": "wear_apron_strings",
+   "turn": "",
+   "ostyle": {
+    "wear": "collar_open",
+    "fit": "cropped",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "calm.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "움찔도 안 함 · 고개만",
+    "en": "she has not flinched at all: her shoulders stay level and her back straight, only her head turned a little toward it",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_street__crop_wrap_skirt",
+   "cosplay": {
+    "game": "sword_art_online",
+    "character": "Asuna",
+    "cut": "street",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_street__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "r_lord_cheer",
+   "time": "fluorescent",
+   "light": "back",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_cloudpavilion",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw2_bat_sculpt",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "ultraviolet",
+   "situ": "sheer_light",
+   "hair": "hat",
+   "light": "back",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "calm.camera.3+glutton.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 반듯이 · 고요 · 먹다 만 빵을 입가에",
+    "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed; her right hand holds a half-eaten pastry right by her mouth, a crumb on her lower lip",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "yacht_helm",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_utility_vest",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "forenoon",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a space-station market promenade — holds her keepsake at chest height; an ocean-lido boarding pontoon at dawn — the access stair has just stalled in its raised position; a tiny baked-sweet-potato vending alcove beside a futuristic night-tram stop — she has bought a warm late-night snack and quietly leaves a second steaming paper sleeve on the empty seat beside the resting cleaner before taking her own first bite; an old stone chapel lit by candles — standing; the top of a restored ancient city wall — standing; high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground; a photo studio with a seamless paper backdrop sweeping onto the floor — sitting on the ground; a park inside a rotating space colony — sitting on the ground; an old Chengdu teahouse with bamboo chairs — sweeps the stones off a go board with black and white stones into their bowls; a clear spring glowing with soft blue light in a mossy grotto — standing; a themed concept café of pastel booths — standing; an open pavilion floating above a sea of clouds at sunrise — standing and leaning her upper body forward toward the camera from the hips; the plaza at the foot of a roller coaster — standing; a circus tent ring under a striped canopy — lying on her front",
+   "temper": {
+    "base": "calm",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_cropped_blazer",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "black_camel",
+   "time": "overcast",
+   "weather": "fog",
+   "hair": "tied",
+   "light": "dappled",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "tweed",
+    "wear": "collar_open",
+    "pattern": "houndstooth"
+   },
+   "moment": "frost_breath",
+   "temper": {
+    "base": "calm",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "amuse_night",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_knit_set",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "craft_fail",
+   "time": "neon",
+   "ofreeRecent": "a space-station market promenade — holds her keepsake at chest height; an ocean-lido boarding pontoon at dawn — the access stair has just stalled in its raised position; a tiny baked-sweet-potato vending alcove beside a futuristic night-tram stop — she has bought a warm late-night snack and quietly leaves a second steaming paper sleeve on the empty seat beside the resting cleaner before taking her own first bite; an old stone chapel lit by candles — standing; the top of a restored ancient city wall — standing; high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground; a photo studio with a seamless paper backdrop sweeping onto the floor — sitting on the ground; a park inside a rotating space colony — sitting on the ground; an old Chengdu teahouse with bamboo chairs — sweeps the stones off a go board with black and white stones into their bowls; a clear spring glowing with soft blue light in a mossy grotto — standing; a themed concept café of pastel booths — standing; an open pavilion floating above a sea of clouds at sunrise — standing and leaning her upper body forward toward the camera from the hips; the plaza at the foot of a roller coaster — standing; a circus tent ring under a striped canopy — lying on her front",
+   "temper": {
+    "base": "calm",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_lookback",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "feet_up",
+   "gaze": "camera",
+   "item": "pt_tube_cargo",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "ivory_teal",
+   "time": "lamplight",
+   "hair": "braid",
+   "light": "low_warm",
+   "depth": "deep",
+   "ostyle": {
+    "fit": "high_waist",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

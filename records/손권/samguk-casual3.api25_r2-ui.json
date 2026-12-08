@@ -1,0 +1,198 @@
+{
+ "atelier": "samguk",
+ "card": "손권",
+ "faction": "wu",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "api25_r2",
+ "styleVersion": "v1",
+ "ref": "손권_samguk_api25_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "fantasy",
+  "place": "fx_studio",
+  "ofam": "game_cosplay",
+  "item": "gc_sheer_robe__lg_kimono_robe",
+  "posture": "sit_chair",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "v_eye",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "day_indoor",
+  "hair": "pinned_up",
+  "depth": "flat",
+  "cosplay": {
+   "game": "sword_art_online",
+   "character": "Yuuki",
+   "cut": "sheer_robe",
+   "round": 1,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_sheer_robe__lg_kimono_robe",
+    "design": "cosplay.sheer_robe.lg_kimono_robe",
+    "ko": "와이드 소매 숏 로브 + 홀터 세트",
+    "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "lg_kimono_robe"
+    }
+   }
+  },
+  "expr": "soft_smile",
+  "preset": "veye_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "moderate"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "glutton"
+  },
+  "reaction": null
+ },
+ "file": "손권_samguk_api25_r2_f_casual3.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Sun Quan of the Three Kingdoms, off duty in an anime cosplay. Keep her face, eye and hair colours, skin tone and body proportions; expression and hair motion may change. In this cut she wears another character's costume: she is herself in that character's cosplay, not that character — her own face, hair colour and body stay exactly as in the attached image.\n\nSTYLE: Premium Korean MMORPG promotional character render: a semi-realistic, painterly 3D finish with porcelain skin and a soft subsurface glow, a small refined face with delicate realistic-anime features, long legs and a narrow waist on a full, curvaceous figure with soft volume at bust, hips and thighs. Glossy specular highlights on skin, fabric and jewellery. Refined fabric and accessory rendering with fine jewellery detail. Ethereal rim lighting, drifting light particles and atmospheric depth with a softly blurred background. Luxurious, high-detail, character-select-screen quality.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her wearing the anime cosplay chosen in SCENE — a daring adult cosplay of the anime or manga character named there, as worn to a cosplay event, an arcade night or a photo shoot. In this cut the outfit itself shows that anime or manga character: its recognisable colours, shapes and parts. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: an editorial photo studio with a seamless backdrop and dramatic lights\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nHair: her hair twisted up at the back of her head and held with a simple hairpin or clip, a few strands loose — same colour and length as the attached image.\nOutfit: a daring adult cosplay of Yuuki from Sword Art Online, reinterpreted as an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette\nCOSPLAY SIGNATURE: whatever the cut, keep Yuuki's most recognisable signature item or detail clearly visible — the prop, accessory, emblem or colour block fans know the character by — so the cosplay reads as that character at first glance; a signature weapon appears only as a small charm or emblem, never held.\nPOSTURE: seated on a chair.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters, her chest angled toward the right of the frame; head turned with her body, the tip of her nose pointing toward the right of the frame; camera at her eye level; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand holds a V sign over one eye, that eye peeking out between her two spread fingers — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nGAZE: she looks into the camera.\nEXPRESSION: a faint soft smile, relaxed eyes. Keep it subtle and natural, a light touch rather than acting: no sneer, glare, smirk-pulled cheek or chin lifted to look down at the viewer; her face stays relaxed and attractive. Her eyes are naturally open and clear, not heavy-lidded or half-closed; brows relaxed and even, neither raised on one side nor furrowed; lips softly closed or only just parted.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: moderate — some exposed shoulders or arms inside the crop, with intimate areas covered\n\nWARDROBE: change her clothes completely into the cosplay SCENE describes. From the attached image take only her face, hair colour and body — not its garment, armor, regalia, ornaments, mecha plates or background, and none of her Three Kingdoms colours or emblems. The costume must read at first glance as that anime or manga character's look, rebuilt as a glamorous adult outfit in the cut SCENE names; she is a real woman in a cosplay, not the character — never the character's face, body or creature shape, no logo or readable text, and no weapon or prop weapon in her hands.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: voluptuous, generously curved at bust, hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 2477,
+   "input_tokens_details": {
+    "image_tokens": 864,
+    "text_tokens": 1613
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2820
+  },
+  "seconds": 19.705,
+  "png_sha256": "4d1a2ed0a685d36273baa9c3ad74f0c8ae66ea074d103d50cf4a649d2a2de50a",
+  "prompt_sha256": "19ff9749d4b735285f7d8db8669e4a8af175a33f468bc4b123fea776056e665c",
+  "retries": [
+   {
+    "n": 1,
+    "status": "safety",
+    "exposure": "bold"
+   },
+   {
+    "n": 2,
+    "status": "safety",
+    "exposure": "bold"
+   },
+   {
+    "n": 1,
+    "status": "ok",
+    "exposure": "moderate"
+   }
+  ],
+  "date": "2026-12-08",
+  "ref_sha256": "44324956536ba023908afecc35cb9c1ed37cd8499bb70171fc1d5cc70b3be197",
+  "ref_sent": {
+   "size": [
+    768,
+    1152
+   ],
+   "sha256": "66196957e66a72c032f1b8e1a7698702bbcc744ac2f309cbd5bd32b9c474b573"
+  },
+  "cosplay": {
+   "game": "sword_art_online",
+   "character": "Yuuki",
+   "cut": "sheer_robe",
+   "source": "anime",
+   "outfit": {
+    "key": "gc_sheer_robe__lg_kimono_robe",
+    "design": "cosplay.sheer_robe.lg_kimono_robe",
+    "ko": "와이드 소매 숏 로브 + 홀터 세트",
+    "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+    "features": [
+     "act_robe",
+     "allure",
+     "cleavage",
+     "strap",
+     "undies"
+    ],
+    "kind": "variation",
+    "ref": {
+     "family": "lingerie",
+     "item": "lg_kimono_robe"
+    }
+   }
+  },
+  "prompt_form": "en-prompt",
+  "reference_variant": "ours1",
+  "prior_rejections": {
+   "slot": "samguk-casual3",
+   "prompt_sha256": "38034b27bde36db364e2f0c2aa45da41162f6b3e1c836a2b0a98199be7c0053b",
+   "exposure": "bold",
+   "attempts": [
+    {
+     "name": "samguk-casual3",
+     "model": "gpt-image-2.5-sunburst",
+     "blocked": true,
+     "error": "Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_fdbab1ed15d5456cb8",
+     "at": "2026-12-08T12:28:07.667Z"
+    },
+    {
+     "name": "samguk-casual3",
+     "model": "gpt-image-2.5-sunburst",
+     "blocked": true,
+     "error": "Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_9aae93bff2374b6ab2",
+     "at": "2026-12-08T12:28:09.775Z"
+    }
+   ]
+  },
+  "exposure_change_reason": "같은 bold 지시문 두 번 safety 거절 후 규칙에 따른 moderate 단계",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "execution": "sam-sunquan-api25-20261208",
+ "acceptance": "user_approval_2026-11-02",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "4d1a2ed0a685d36273baa9c3ad74f0c8ae66ea074d103d50cf4a649d2a2de50a",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "노출 moderate 단계로 생성한 성인 손권의 Yuuki 코스프레 컷, 눈가 브이 손과 업스타일이 읽힌다.",
+   "지정한 얇은 와이드 소매 로브·홀터 세트보다 목장식과 코르셋 형태가 강하다."
+  ],
+  "cause": "코스프레 원작 차림과 지정 재단 사이 차이"
+ },
+ "imported": "2026-12-08"
+}

@@ -1,0 +1,116 @@
+{
+ "atelier": "samguk",
+ "card": "손권",
+ "faction": "wu",
+ "role": "lord",
+ "world": "mecha",
+ "style": "api25_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "sapphire",
+   "age": "nineteen",
+   "impression": "haughty",
+   "skin_tone": "olive",
+   "eye_size": "medium",
+   "eye_tilt": "down",
+   "mark": "sun_kissed",
+   "expr": "confident",
+   "brows": "straight_thin",
+   "nose": "snub",
+   "lips": "thin_bow",
+   "face_shape": "round",
+   "eyes": "round_large"
+  },
+  "silhouette": {
+   "body": "athletic_hourglass",
+   "hair_color": "ombre_pink",
+   "hair": "giant_twin_tails",
+   "bangs": "none",
+   "parting": "none"
+  },
+  "sil": "ribbon_thrusters",
+  "outfit_detail": [
+   "disc_ring",
+   "hovering_shoulders"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "손권_mecha_api25_r2_f.webp",
+ "prompt": "CONCEPT: a female personification of Sun Quan (손권), a ruler of Eastern Wu in the Romance of the Three Kingdoms — the emperor of Wu, master of the Yangtze, famed for her deep indigo eyes and purple beard. Reimagined as a woman; her costume, ornaments, colours and bearing carry her famous deeds and temperament. This is a character design, not a historical portrait.\nSTYLE: Premium Korean MMORPG promotional character render — an in-engine 3D character model with hand-painted textures, not flat cel shading and not a 2D anime illustration: semi-realistic volumetric forms, porcelain skin with a soft subsurface glow and glossy specular highlights, a small refined face with delicate realistic-anime features, long legs and a narrow waist on a full, curvaceous figure — soft, rounded volume at bust, hips and thighs in the body type SILHOUETTE names; never thin, flat or boyishly straight. Polished metal, silk and gems catch sharp highlights. Extremely intricate ornamented costume — filigree metalwork, jewel inlays, layered translucent fabrics and fine embroidery. Character-select-screen lighting: strong rim light, soft key light on the face, drifting light particles, atmospheric depth with a softly blurred background. Luxurious, high-detail finish.\nTRAITS of Sun Quan to carry in her design and the scene: striking deep indigo-blue eyes and dark violet-red hair (her legendary 'blue eyes and purple beard'), steady judgment and trust in her ministers, a fearless tiger hunter, holding the Yangtze against two empires.\nFACTION — Eastern Wu. Palette: garnet red, river teal, black lacquer, bronze trim and a touch of amethyst.\nAGE: nineteen years old adult — a fresh, youthful adult face; no facial lines.\nSILHOUETTE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips build; huge voluminous twin tails reaching past the knees with no bangs, forehead bare and no visible parting; silver hair fading to pink at the tips.\nFACE — she must read as her own person at a glance, NOT the style's default pretty face and not a sister of the other characters: first impression — a haughty, untouchable pride — a cool, superior gaze and a proud, straight-backed poise; olive skin; softly rounded adult face with gentle cheekbones and a defined chin; round, open eyes, outer eye corners turned down; thin straight brows; a short snub nose; thin lips with a defined cupid's bow; sapphire-blue eyes; a sun-kissed flush across the nose and cheeks.\nWORLD — MECHA: year 2190, the Wu carrier fleet in orbit above an ocean world: crimson starships and carriers, a glowing nebula, the planet's blue oceans and storm clouds below, neon running lights on the hulls. MECHA DESIGN: she is a female mecha personification, built as a command-type mecha — crowned head unit with an antenna crest, cape-like binder wings, heavy chest plating with an emblem core, a flagship back unit; plates, joints, binders and glow lines carry her faction palette and the traits above; the plates must read as solid armor with visible joints, not as cloth or a gown; her signature item is rebuilt as part of the frame or as a mecha armament. Mecha plating covers her frame except where EXPOSURE opens it — no cloth robe, gown, skirt or long fabric over the plates; any cape is rigid armored binder plates. Her face and hair stay human. The setting is far-future science fiction — space stations, starships, planets, nebulae and high-tech structures; no traditional East-Asian architecture, no pagodas, tiled roofs or stone lanterns. FACTION FRAME: crimson and black lacquer plating with gold edges, streamlined naval hull shapes and fin binders, hydrojet thrusters, flame-orange glow lines.\nMECHA SILHOUETTE: several long ribbon-shaped energy thruster streamers flowing out from her back and waist through the air, with light body armor — the glowing ribbons make the shape. Only the overall shape and the costume details below are fixed; design the rest freely.\nCOSTUME DETAILS: a thin disc ring behind her; shoulder plates hovering off her shoulders.\nMOOD: sleek sci-fi key art — clean reflective plates, glowing light lines, hovering light particles and a soft bloom.\nEXPOSURE (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and a deep open chest window with natural cleavage framed by the chest plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Nothing slipped off. Intimate areas covered; keep the plate material and palette.\nOUTPUT: one character image that works as card art. Vertical 2:3 frame, full body with head and feet inside the frame with clear margins, face turned toward the camera (front or three-quarter). Standing, card-ready pose, her weapon held upright at her side, a calm, composed look; the environment may be rich while her design stays fully readable.\nSIGNATURE ITEM: an imperial jian sword with a red tassel — rebuilt as a far-future high-tech version of the same kind of object with the same silhouette: hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour and no wood, silk tassels or forged-bronze fittings. She holds or carries it, drawn at full scale. It is one whole object drawn once: a long weapon (spear, glaive, halberd, staff, bow) keeps a single straight, unbroken shaft from butt to head with exactly one head or blade, held in front of or beside her body — never passing behind her head or shoulders, never broken, bent, split in two by her body or arm, or duplicated; if the frame cuts it, it leaves the frame as one straight line.\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint. Hands and feet may be partly hidden by the pose or the frame.\nONE FIGURE ONLY. No second character, no horse or other creature, no logo, no watermark, no speech bubble, no frame border. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters.\nANATOMY: natural adult proportions, both hands drawn correctly as hands. No extra limbs.",
+ "date": "2026-12-08",
+ "variant": 2,
+ "generation": {
+  "tool": "tools/api-draw.cjs",
+  "model": "gpt-image-2.5-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "quality": "medium",
+  "usage": {
+   "input_tokens": 1411,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1411
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1754
+  },
+  "seconds": 16.687,
+  "png_sha256": "387af9bf5e11b8be30815f829e0a1728441e8bed065969a56aa0abe1069d29da",
+  "prompt_sha256": "8018cefb7b8b20642b6e5b3ab1094a82ef5e89595db77912f58ebdc9b1ee6955",
+  "retries": [
+   {
+    "n": 1,
+    "status": "ok",
+    "exposure": "bold"
+   }
+  ],
+  "date": "2026-12-08",
+  "design": "ours",
+  "variant": "ours2",
+  "prompt_form": "en-prompt",
+  "webp": {
+   "quality": 90
+  }
+ },
+ "execution": "sam-sunquan-api25-20261208",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "387af9bf5e11b8be30815f829e0a1728441e8bed065969a56aa0abe1069d29da",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "사용자가 선택한 성인 여성 한 명의 전신 세계컷.",
+   "1024×1536 크기·원본 해시 확인, 눈에 띄는 추가 팔·다리는 보이지 않는다."
+  ],
+  "cause": ""
+ },
+ "acceptance": "user_selection_2_2_3",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected_3"
+ },
+ "imported": "2026-12-08"
+}
