@@ -1,0 +1,397 @@
+{
+ "card": "한당",
+ "world": "samguk",
+ "seed": 802967531,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:dragon_ball/latex · situ:strap · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/ef6a66723978/guanping/usage/sam-atelier-img/records,/workspace/scratch/ef6a66723978/guanping/usage/sam-atelier-img-2/records,/workspace/scratch/ef6a66723978/guanping/usage/sam-atelier-img-3/records,/workspace/scratch/ef6a66723978/guanping/usage/sam-atelier-img-4/records",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "snowboard_slope",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "salute_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_couture_crystal",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "bronze_metal",
+   "event": "blossom_branch",
+   "time": "overcast",
+   "light": "dappled",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 휙 비틀어 피함",
+    "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_moon_roof",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_tiered_maxi",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "event": "tr_fletch_gust",
+   "time": "night",
+   "light": "side",
+   "spot": "right_third",
+   "ostyle": {
+    "layer": "sheer_shirt",
+    "acc": "belt",
+    "pattern": "dot"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "안 움직임 · 고개만 돌림",
+    "en": "she has not moved at all except to turn her head away, her body still angled aside",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_tummy",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "feet_up",
+   "gaze": "camera",
+   "item": "gc_latex__side_cutout",
+   "cosplay": {
+    "game": "dragon_ball",
+    "character": "Bulma",
+    "cut": "latex",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_latex__side_cutout",
+     "design": "cosplay.latex.side_cutout",
+     "ko": "옆선 컷아웃 라텍스 캣수트",
+     "en": "a glossy latex catsuit with waist cut-outs and a sweetheart neckline",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "weather": "night_snow",
+   "spot": "left_third",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "balloon_basket",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_turtleneck_trousers",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "romance",
+   "time": "dawn",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "an ancestral shrine hall with a bronze incense burner — standing; a quiet contemporary hydrotherapy pool lined with pale stone — she takes the strongest current lane as a personal challenge; a small indoor ferry waiting hall at night — a sudden squall has flung the heavy outer door inward; a calligraphy classroom with low wooden desks — standing; a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the still surface of a wide lotus lake in morning mist — walking; a sunny snowboard run with soft powder along its edges — standing; the curved black-tiled roof ridge of a great hall under a huge full moon — perched on a ledge or edge; a stage under a painted night sky of crystal stars — lying on her front; a chandelier ballroom at a masquerade — standing; inside a vintage tram rolling through the city — standing and leaning her upper body forward toward the camera from the hips; the Wuhou Shrine in Chengdu — standing",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 5,
+   "era": "nation",
+   "place": "nation_laundry",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ba_waffle_robe",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "forenoon",
+   "ofreeRecent": "an ancestral shrine hall with a bronze incense burner — standing; a quiet contemporary hydrotherapy pool lined with pale stone — she takes the strongest current lane as a personal challenge; a small indoor ferry waiting hall at night — a sudden squall has flung the heavy outer door inward; a calligraphy classroom with low wooden desks — standing; a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone; an old brush-and-ink shop in a heritage quarter — standing at a waist-high railing or sill; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the still surface of a wide lotus lake in morning mist — walking; a sunny snowboard run with soft powder along its edges — standing; the curved black-tiled roof ridge of a great hall under a huge full moon — perched on a ledge or edge; a stage under a painted night sky of crystal stars — lying on her front; a chandelier ballroom at a masquerade — standing; inside a vintage tram rolling through the city — standing and leaning her upper body forward toward the camera from the hips; the Wuhou Shrine in Chengdu — standing",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "gt_tulle_corset",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "day_indoor",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "fit": "tailored"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.stranger.1+nimble.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "소란에 등 반쯤 · 고개 돌림 · 손등 위로 동전 굴림",
+    "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away; her right hand spins a small coin across her knuckles",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "tram_inside",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_peacoat",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "golden",
+   "light": "two_tone",
+   "depth": "deep",
+   "turn": "front",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_shrine",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_utility_vest",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "dusty_blue",
+   "time": "dusk",
+   "light": "back",
+   "turn": "left",
+   "ostyle": {
+    "material": "leather",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  }
+ ]
+}

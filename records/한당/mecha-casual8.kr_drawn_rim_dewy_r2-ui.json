@@ -1,0 +1,170 @@
+{
+  "atelier": "samguk",
+  "card": "한당",
+  "faction": "wu",
+  "slot": "casual8",
+  "treeV": 2,
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "한당_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "pattern": "plain"
+    },
+    "era": "now",
+    "place": "pet_rabbit",
+    "ofam": "streetwear",
+    "item": "sw_bomber_mini",
+    "posture": "kneel",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "prop",
+    "left": "prop",
+    "use": "cap_puton",
+    "legs": "",
+    "gaze": "",
+    "turn": "left",
+    "time": "neon",
+    "hair": "one_side",
+    "light": "side",
+    "spot": "right_third",
+    "depth": "deep",
+    "color": "tonal",
+    "shade": "tonal_blue",
+    "denier": "d40",
+    "situ": "waist_tied",
+    "expr": "focused",
+    "preset": "kneel_work",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "temper": {
+      "base": "aloof",
+      "second": "nimble"
+    },
+    "reaction": {
+      "id": "nimble.familiar.2",
+      "sit": "familiar",
+      "lead": "second",
+      "gap": false,
+      "ko": "벌써 다음으로 고개",
+      "en": "her shoulders are light and her head quick, already turning to the next thing before the last is done",
+      "expr": "focused"
+    }
+  },
+  "file": "한당_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Han Dang of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — a quiet expert archer, river-marsh leather armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (garnet red, river teal, black lacquer, dark iron trim and a touch of ember orange). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a long bow) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a sunny garden lawn with a low picket fence and a bench, her own soft white rabbit with her\nTime of day: night under neon and signage light, coloured reflections.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: an oversized satin bomber jacket over a ribbed crop top and a pleated mini skirt — in layered blues — sky, cornflower and navy, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 40-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 25-denier nylon; shorts, skirts, leather, denim and other heavy materials stay opaque; right now — she has slipped her outer layer off and tied it around her waist by its sleeves, leaving only the fitted inner top over her bare shoulders and arms\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera at her eye level; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she pulls a soft baseball cap snugly onto her head — her own right hand holds the brim, her own left hand presses the back of the crown.\nLEGS: both knees side by side on the ground, her lower legs folded straight back beneath her.\nREACTION: her shoulders are light and her head quick, already turning to the next thing before the last is done. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only person in focus, with exactly one animal companion as SCENE describes — a separate animal at its own natural scale, its body never merged with hers, not a second human and not dressed like her; no other animals. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: athletic hourglass — toned shoulders and arms, a full bust, a sharply narrow waist and strong, rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-09",
+  "record": "records/한당/mecha-casual8.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "한당",
+    "out": "casual",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 8,
+    "scenes": {
+      "한당": {
+        "era": "now",
+        "place": "pet_rabbit",
+        "ofam": "streetwear",
+        "treeV": 2,
+        "prop": "",
+        "preset": "kneel_work",
+        "use": "cap_puton",
+        "posture": "kneel",
+        "support": "none",
+        "frame": "three_quarter",
+        "body": "side",
+        "head": "with_body",
+        "camera": "eye",
+        "right": "prop",
+        "left": "prop",
+        "legs": "",
+        "gaze": "",
+        "item": "sw_bomber_mini",
+        "expr": "focused",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "1:1",
+        "unlocked": [],
+        "color": "tonal",
+        "shade": "tonal_blue",
+        "denier": "d40",
+        "situ": "waist_tied",
+        "time": "neon",
+        "hair": "one_side",
+        "light": "side",
+        "spot": "right_third",
+        "depth": "deep",
+        "turn": "left",
+        "ostyle": {
+          "pattern": "plain"
+        },
+        "temper": {
+          "base": "aloof",
+          "second": "nimble"
+        },
+        "reaction": {
+          "id": "nimble.familiar.2",
+          "sit": "familiar",
+          "lead": "second",
+          "gap": false,
+          "ko": "벌써 다음으로 고개",
+          "en": "her shoulders are light and her head quick, already turning to the next thing before the last is done",
+          "expr": "focused"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/edits",
+    "size": [
+      1254,
+      1254
+    ],
+    "png_sha256": "8a7f30e76c5ceb1f9db17b65863d22a2520b508cea0699af88e1e349a412f514",
+    "ref_sha256": "e378b96a487204063b9d44692d93ed5a975482c1bbba22fd9e2c13a5ee8bd520",
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "34b5832f22c190afec3ef6af092b51e86d58b8858c364c620b35f80ee50a1f69",
+    "webp": {
+      "quality": 90
+    },
+    "variant": "ours2"
+  },
+  "execution": "sam-handang-20261209",
+  "imported": "2026-12-09",
+  "acceptance": "user approved creation and upload; no exposure-based regeneration",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "qa": {
+    "passed": false,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "Kneeling pose, cap held by both hands and separate rabbit present.",
+      "Hair appears longer than reference wavy bob, and lower outfit differs from planned bomber and mini skirt."
+    ],
+    "cause": "scene or outfit deviation",
+    "reviewer": "Codex visual review",
+    "image_sha256": "8a7f30e76c5ceb1f9db17b65863d22a2520b508cea0699af88e1e349a412f514"
+  }
+}
