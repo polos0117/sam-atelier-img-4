@@ -1,0 +1,166 @@
+{
+ "atelier": "samguk",
+ "card": "화웅",
+ "faction": "qun",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "화웅_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "embroidery",
+   "wear": "off_shoulder",
+   "acc": "earrings",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "water_dive_pool",
+  "ofam": "lingerie",
+  "item": "sari_blouse_set",
+  "posture": "soak",
+  "support": "water",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "hair_tuck",
+  "left": "water_trail",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "day_indoor",
+  "depth": "flat",
+  "color": "tonal",
+  "shade": "tonal_grey",
+  "expr": "pensive",
+  "preset": "soak_hair",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "bravado"
+  },
+  "reaction": {
+   "id": "fiery.camera.4",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "얼른 찍으라는 듯 찡그림",
+   "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+   "expr": "mildly_annoyed"
+  }
+ },
+ "file": "화웅_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Hua Xiong of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — brutal strength and pride, heavy dark armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (oxblood red, black iron, smoky grey, copper trim and a touch of plum wine). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a heavy saber) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a deep indoor diving pool with a large glass observation window set into its side wall, clear blue water and rippling light\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nOutfit: a sari-blouse-inspired set with a short fitted top and a draped lower piece — in layered greys — dove, slate and charcoal, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with tone-on-tone embroidery, worn slipping down off one shoulder and delicate drop earrings\nPOSTURE: chest-deep in the water.\nSUPPORT: the water holds her up to the chest.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand tucks hair behind her ear — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left fingertips trail across the water surface — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she scowls at the lens with her brows slammed down, impatient for the shot to be over. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: curvy — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-10",
+ "record": "records/화웅/samguk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "화웅",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "화웅": {
+    "era": "now",
+    "place": "water_dive_pool",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "soak_hair",
+    "use": "",
+    "posture": "soak",
+    "support": "water",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "with_body",
+    "camera": "high",
+    "right": "hair_tuck",
+    "left": "water_trail",
+    "legs": "",
+    "gaze": "camera",
+    "item": "sari_blouse_set",
+    "expr": "pensive",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "tonal",
+    "shade": "tonal_grey",
+    "time": "day_indoor",
+    "depth": "flat",
+    "turn": "front",
+    "ostyle": {
+     "material": "embroidery",
+     "wear": "off_shoulder",
+     "acc": "earrings",
+     "pattern": "plain"
+    },
+    "temper": {
+     "base": "fiery",
+     "second": "bravado"
+    },
+    "reaction": {
+     "id": "fiery.camera.4",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "얼른 찍으라는 듯 찡그림",
+     "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+     "expr": "mildly_annoyed"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "4e7a9345cbf243a18ae7e6d2e34de9e9c675e4a0e279f76ba15df3e08cff275d",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "a83a7e2b5ea5189205914fbbe722532f8bf93463e71c98fe649073e95a9a6bfa",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "2cdb6a7b0c28a335e9956199ea2301f1a8c0c911f6d22d5e853e53d5668a7947"
+ },
+ "execution": "sam-huaxiong-14febbb",
+ "imported": "2026-12-10",
+ "acceptance": "user authorized image and dex publication to main",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "a83a7e2b5ea5189205914fbbe722532f8bf93463e71c98fe649073e95a9a6bfa",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Reference face, hair color and body build retained; arms and visible hands are connected; off-duty scene contains no usable weapon.",
+   "Scene and outfit are recognizable; framing and expression follow the intended scene."
+  ],
+  "cause": ""
+ }
+}

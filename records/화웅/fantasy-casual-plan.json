@@ -1,0 +1,427 @@
+{
+ "card": "화웅",
+ "world": "fantasy",
+ "seed": 1412452,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:re_zero/crop_set · situ:wet · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/afa3bae34394/followup/sam-atelier-img/records,/workspace/scratch/afa3bae34394/followup/sam-atelier-img-3/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "../753144f2d4ba",
+    "../afa3bae34394/followup"
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "water_indoor_pool",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_close",
+   "use": "",
+   "posture": "swim",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "negligee_silk",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "time": "dawn",
+   "light": "back",
+   "depth": "flat",
+   "view": "glass",
+   "turn": "front",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "moment": "water_trail",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_potion_lab",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "cargo_crop",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "olive",
+   "event": "pot_boilover",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "choker",
+    "pattern": "animal"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "fiery.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 수줍게 볼 붉음",
+    "en": "for once she is soft and shy, her shoulders dropped and her cheeks pink",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_lookback",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_crop_set__crop_wrap_skirt",
+   "cosplay": {
+    "game": "re_zero",
+    "character": "Rem",
+    "cut": "crop_set",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_crop_set__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_proud_chest",
+   "time": "lamplight",
+   "hair": "one_side",
+   "view": "foreground",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "water_yacht",
+   "ofam": "active",
+   "item": "ski_suit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "yoga_seated_3q",
+   "use": "",
+   "posture": "yoga_seated",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "yoga_arms",
+   "left": "yoga_arms",
+   "legs": "",
+   "gaze": "camera",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "sport": true,
+   "color": "pop",
+   "shade": "white_red",
+   "situ": "wet",
+   "time": "noon",
+   "weather": "rain",
+   "light": "dappled",
+   "turn": "left",
+   "ostyle": {
+    "fit": "cropped",
+    "layer": "waist_tied",
+    "pattern": "gradient"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_sparkle_two",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "teal",
+   "time": "dusk",
+   "hair": "down",
+   "light": "dappled",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "material": "crushed_velvet",
+    "fit": "bodycon",
+    "layer": "cropped_jacket"
+   },
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "heritage_inkshop",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "toga_mini",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "fluorescent",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a hangar maintenance bay — standing; A sheltered roof above a far-future monorail corridor at night — She tests a paper glider on a narrow bench; a backstage dressing room with a bulb-lit mirror — holds a towel folded against her chest; overgrown jungle temple ruins — holds her keepsake at chest height; A civilian orbital reading room lit by the first pale dawn light — She uses an optical viewer to decipher the folds of a paper puzzle; her bedroom — seated sideways on a stool or bench; a hydroponic garden dome aboard a starship — rests a red oil-paper umbrella open on her shoulder; the long stone stairway of Baidicheng above the Yangtze gorge — reads a book held open in both hands; an indoor lap pool with lane ropes — swimming breaststroke; an alchemist's potion workshop — standing and leaning her upper body forward toward the camera from the hips; an editorial photo studio with a seamless backdrop and dramatic lights — standing with one foot up on a step; the cushioned foredeck of a moored yacht — seated cross-legged on a yoga mat in a gentle side stretch; a misty enchanted garden of moss — standing; an old Chengdu teahouse with bamboo chairs — standing",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_teahouse",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "club_cutout",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "jet",
+   "time": "golden",
+   "depth": "layered",
+   "ostyle": {
+    "material": "washed_denim",
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "가슴 펴고 턱 · 어깨 움찔",
+    "en": "she puffs out her chest with her chin high, while her shoulders give a nervous little hitch",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "travel_rural_station",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cocktail_mini",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "celebration",
+   "time": "night",
+   "ofreeRecent": "a hangar maintenance bay — standing; A sheltered roof above a far-future monorail corridor at night — She tests a paper glider on a narrow bench; a backstage dressing room with a bulb-lit mirror — holds a towel folded against her chest; overgrown jungle temple ruins — holds her keepsake at chest height; A civilian orbital reading room lit by the first pale dawn light — She uses an optical viewer to decipher the folds of a paper puzzle; her bedroom — seated sideways on a stool or bench; a hydroponic garden dome aboard a starship — rests a red oil-paper umbrella open on her shoulder; the long stone stairway of Baidicheng above the Yangtze gorge — reads a book held open in both hands; an indoor lap pool with lane ropes — swimming breaststroke; an alchemist's potion workshop — standing and leaning her upper body forward toward the camera from the hips; an editorial photo studio with a seamless backdrop and dramatic lights — standing with one foot up on a step; the cushioned foredeck of a moored yacht — seated cross-legged on a yoga mat in a gentle side stretch; a misty enchanted garden of moss — standing; an old Chengdu teahouse with bamboo chairs — standing",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   }
+  }
+ ]
+}

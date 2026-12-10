@@ -1,0 +1,162 @@
+{
+ "atelier": "samguk",
+ "card": "화웅",
+ "faction": "qun",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "화웅_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "street_shop",
+  "ofam": "halloween",
+  "item": "hw2_medusa_tailored",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "full_body",
+  "body": "rear_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "down",
+  "time": "overcast",
+  "light": "top",
+  "spot": "right_third",
+  "view": "foreground",
+  "color": "deep",
+  "shade": "ink_teal",
+  "expr": "confident",
+  "preset": "shelf_rear",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "fiery",
+   "second": "bravado"
+  },
+  "reaction": {
+   "id": "fiery.stranger.1",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "돌아서서 손가락으로 따짐",
+   "en": "she has rounded on someone just out of frame, her left hand jabbing a finger at them, her shoulders pushed forward",
+   "expr": "mildly_annoyed"
+  }
+ },
+ "file": "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Hua Xiong of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — brutal strength and pride, heavy dark armor — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (blood crimson, black iron, smoky grey, polished gold trim and a touch of amber). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSIGNATURE ACCESSORY: off duty she carries no weapon — no sword, saber, spear, glaive, halberd, bow, axe, shield or any blade in her hands, on her back or anywhere in the scene. Her signature weapon (a heavy saber) appears only as one small worn accessory modelled on its shape and colours — a hair ornament, pendant, earring, brooch or belt charm a few centimetres long, clearly jewellery and not a usable weapon.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: a small shop — a bookstore, record store or plant shop — with crowded shelves\nTime of day: an overcast day — soft, shadowless grey-white light; soft even light, colours calm, no hard shadows.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a Medusa costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — emerald and gold with a coiled-serpent headpiece — in deep ink teal; the outfit colour reads clearly at first glance\nPOSTURE: standing close to a high shelf or line, reaching up to it.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters away from the camera; head turned to the side; camera at her eye level; her shoulders, chest and hips turn away from the camera together, no twist at the waist; her chest stays turned away; she is placed in the right third of the frame, open space of the place to her left; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right arm reaches up, the hand on the shelf or line above her head — her near arm, on the image's right side toward the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she has rounded on someone just out of frame, her left hand jabbing a finger at them, her shoulders pushed forward. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEGS: weight even on both legs.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: strong and broad-shouldered with firm muscle, yet full-busted with wide rounded hips and a defined waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-10",
+ "record": "records/화웅/mecha-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "화웅",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 7,
+  "scenes": {
+   "화웅": {
+    "era": "now",
+    "place": "street_shop",
+    "ofam": "halloween",
+    "treeV": 2,
+    "prop": "",
+    "preset": "shelf_rear",
+    "use": "",
+    "posture": "reach_up",
+    "support": "none",
+    "frame": "full_body",
+    "body": "rear_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "reach_high",
+    "left": "natural",
+    "legs": "stand_relaxed",
+    "gaze": "down",
+    "item": "hw2_medusa_tailored",
+    "expr": "confident",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "deep",
+    "shade": "ink_teal",
+    "time": "overcast",
+    "light": "top",
+    "spot": "right_third",
+    "view": "foreground",
+    "ostyle": {
+     "pattern": "plain"
+    },
+    "temper": {
+     "base": "fiery",
+     "second": "bravado"
+    },
+    "reaction": {
+     "id": "fiery.stranger.1",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "돌아서서 손가락으로 따짐",
+     "en": "she has rounded on someone just out of frame, her left hand jabbing a finger at them, her shoulders pushed forward",
+     "expr": "mildly_annoyed"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "9bebd64d8072b21ffa90f8d43949ff35443f163a7363e01ac25e5636535ce063",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "0e26437db3cf7dc2cd174f9ec757ec4c84a552cf3a138ded82d305b1c45b9b54",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "e597eb6ba3b6ec43ce2de5fba0bb777308dfd3f95af8412940ea02b6d272ac81"
+ },
+ "execution": "sam-huaxiong-14febbb",
+ "imported": "2026-12-10",
+ "acceptance": "user authorized image and dex publication to main",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "0e26437db3cf7dc2cd174f9ec757ec4c84a552cf3a138ded82d305b1c45b9b54",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Reference face, hair color and body build retained; arms and visible hands are connected; off-duty scene contains no usable weapon.",
+   "Shelf reach and accusing finger match. Body faces the camera more than the planned rear three-quarter direction."
+  ],
+  "cause": "Shelf reach and accusing finger match. Body faces the camera more than the planned rear three-quarter direction."
+ }
+}

@@ -1,0 +1,412 @@
+{
+ "card": "화웅",
+ "world": "mecha",
+ "seed": 1412453,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:langrisser_2/faithful · situ:wet · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/afa3bae34394/followup/sam-atelier-img/records,/workspace/scratch/afa3bae34394/followup/sam-atelier-img-3/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [
+    "../753144f2d4ba",
+    "../afa3bae34394/followup"
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "violin_play",
+   "kind": "both",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "bralette_highwaist",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "bronze_metal",
+   "time": "forenoon",
+   "hair": "messy_bun",
+   "light": "dappled",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "material": "embroidery",
+    "wear": "off_shoulder",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_forest",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "fleece_joggers",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "navy_white",
+   "denier": "d80",
+   "event": "tr_tug_war",
+   "time": "dawn",
+   "hair": "tucked",
+   "light": "back",
+   "spot": "low_small",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "stage_event",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_chin_high",
+   "use": "",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_faithful",
+   "cosplay": {
+    "game": "langrisser_2",
+    "character": "Liana",
+    "cut": "faithful",
+    "round": 1,
+    "source": "game"
+   },
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "broke_apart.camera",
+   "time": "day_indoor",
+   "hair": "down",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "다 계획이었다는 듯 가슴 폄",
+    "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "studio_art",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chin_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "chin_table",
+   "left": "out",
+   "legs": "",
+   "gaze": "window",
+   "item": "festival_chain",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "night",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a hangar maintenance bay — standing; A sheltered roof above a far-future monorail corridor at night — She tests a paper glider on a narrow bench; a backstage dressing room with a bulb-lit mirror — holds a towel folded against her chest; overgrown jungle temple ruins — holds her keepsake at chest height; A civilian orbital reading room lit by the first pale dawn light — She uses an optical viewer to decipher the folds of a paper puzzle; her bedroom — seated sideways on a stool or bench; a hydroponic garden dome aboard a starship — rests a red oil-paper umbrella open on her shoulder; the long stone stairway of Baidicheng above the Yangtze gorge — reads a book held open in both hands; a retro-futurist home of rounded chrome appliances and soft panels — plays a violin and its bow; a walkway through a forest dome inside a colony ship — sitting on the ground; a themed costume event venue with props and a photo wall — hugs a striped tub of popcorn against her side; a riverside pavilion tower over the Yangtze — standing; a small shop — standing close to a high shelf or line; a fashion runway under white spotlights — shakes a tambourine high above her head",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "caftan_evening",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "encounter",
+   "time": "day_indoor",
+   "ofreeRecent": "a hangar maintenance bay — standing; A sheltered roof above a far-future monorail corridor at night — She tests a paper glider on a narrow bench; a backstage dressing room with a bulb-lit mirror — holds a towel folded against her chest; overgrown jungle temple ruins — holds her keepsake at chest height; A civilian orbital reading room lit by the first pale dawn light — She uses an optical viewer to decipher the folds of a paper puzzle; her bedroom — seated sideways on a stool or bench; a hydroponic garden dome aboard a starship — rests a red oil-paper umbrella open on her shoulder; the long stone stairway of Baidicheng above the Yangtze gorge — reads a book held open in both hands; a retro-futurist home of rounded chrome appliances and soft panels — plays a violin and its bow; a walkway through a forest dome inside a colony ship — sitting on the ground; a themed costume event venue with props and a photo wall — hugs a striped tub of popcorn against her side; a riverside pavilion tower over the Yangtze — standing; a small shop — standing close to a high shelf or line; a fashion runway under white spotlights — shakes a tambourine high above her head",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_tower",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lab_coat_crop",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "noon",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "moment": "cream_nose",
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "street_shop",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_rear",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "down",
+   "item": "hw2_medusa_tailored",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "ink_teal",
+   "time": "overcast",
+   "light": "top",
+   "spot": "right_third",
+   "view": "foreground",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "fiery.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "돌아서서 손가락으로 따짐",
+    "en": "she has rounded on someone just out of frame, her left hand jabbing a finger at them, her shoulders pushed forward",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "tamb_shake",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "transformation_drape",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_red",
+   "situ": "wet",
+   "time": "lamplight",
+   "light": "side",
+   "turn": "right",
+   "ostyle": {
+    "material": "brocade",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "가슴 펴고 턱 · 어깨 움찔",
+    "en": "she puffs out her chest with her chin high, while her shoulders give a nervous little hitch",
+    "expr": "proud"
+   }
+  }
+ ]
+}
