@@ -1,0 +1,179 @@
+{
+ "atelier": "samguk",
+ "card": "유파",
+ "faction": "shu",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "유파_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "crushed_velvet",
+   "wear": "belted",
+   "fit": "bodycon",
+   "acc": "silk_scarf",
+   "pattern": "lace"
+  },
+  "era": "nation",
+  "place": "nation_mech_catwalk",
+  "ofam": "evening",
+  "item": "high_slit_gown",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "rear_3q",
+  "head": "over_shoulder",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "time": "day_indoor",
+  "event": "sneak_bite",
+  "hair": "messy_bun",
+  "light": "low_warm",
+  "color": "mono",
+  "shade": "black_white",
+  "expr": "flustered",
+  "preset": "rail_lookback",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "frugal"
+  },
+  "reaction": {
+   "id": "haughty.gap.2",
+   "sit": "ev.prank",
+   "lead": "base",
+   "gap": true,
+   "ko": "기분 반전 — 경계 풀린 환한 웃음",
+   "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+   "expr": "amused"
+  },
+  "poseBy": "event"
+ },
+ "file": "유파_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Liu Ba of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — proud and reserved, scorning the uncultured, crisp formal robes — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep pine green, earthen brown, soft white, pale gold trim and a touch of wisteria lilac, with small accents of deep navy blue and black lacquer (Cao Wei), deep forest green and bronze (Liu Zhang)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes the form of her mecha world — a sleek metal charm, a tech tag, a glass-and-steel cup; no Chinese antique objects such as jade carvings, porcelain cups or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a square 1:1 (1024×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nWORLD: this scene happens inside her own world — the world of the attached image — as if she simply lives there: year 2190, the Shu frontier colony on a jade-green moon: terraced garden cities under vast glass domes, a ringed gas giant filling the sky, an orbital elevator climbing into space, starship docks glowing green. Its architecture, props, light and weather show the world; no second character, no readable text other than abstract heraldic or insignia shapes — never letters or Chinese characters. Her clothes stay the everyday outfit SCENE describes, not regalia or armor.\n\nSCENE (chosen):\nPlace: a steel catwalk high inside a giant hangar, level with the head of a towering mecha held in its maintenance gantry — hanging cables, warning lights and the long drop to the hangar floor\nEVENT — the picture is about this instant, caught mid-way: she is sneaking a bite of the dessert left on the counter — caught mid-bite with one finger to her lips, glancing back over her shoulder.\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nHair: her hair twisted up into a high, loose bun with soft strands falling around her face — same colour and length as the attached image.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a long gown with a high leg slit — in black with a single crisp white accent and delicate tone-on-tone lace panels; the outfit colour reads clearly at first glance; styled with crushed velvet with a soft broken sheen, cinched at the waist with a tie belt, a close, body-hugging bodycon fit and a small silk scarf knotted at the neck\nACTION: she is caught in the middle of the event, not posing for anyone — her hands, shoulders and gaze do what the event needs; one clear, readable action, with its cause in the frame beside her. She does not look at or play to the camera unless the event makes her.\nREACTION: for once her nose comes down: her whole face softens into an unguarded, delighted smile, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a waist-up shot of her head, torso and hands; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: hourglass-figured — full bust and hips, distinctly narrow-waisted — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-11",
+ "record": "records/유파/mecha-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "유파",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "유파": {
+    "era": "nation",
+    "place": "nation_mech_catwalk",
+    "ofam": "evening",
+    "treeV": 2,
+    "prop": "",
+    "preset": "rail_lookback",
+    "use": "",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "rear_3q",
+    "head": "over_shoulder",
+    "camera": "eye",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "high_slit_gown",
+    "expr": "flustered",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "mono",
+    "shade": "black_white",
+    "event": "sneak_bite",
+    "time": "day_indoor",
+    "hair": "messy_bun",
+    "light": "low_warm",
+    "ostyle": {
+     "material": "crushed_velvet",
+     "wear": "belted",
+     "fit": "bodycon",
+     "acc": "silk_scarf",
+     "pattern": "lace"
+    },
+    "poseBy": "event",
+    "temper": {
+     "base": "haughty",
+     "second": "frugal"
+    },
+    "reaction": {
+     "id": "haughty.gap.2",
+     "sit": "ev.prank",
+     "lead": "base",
+     "gap": true,
+     "ko": "기분 반전 — 경계 풀린 환한 웃음",
+     "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+     "expr": "amused"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "3c4b2b32c23d988e2a0e41db93b3487c239c35252ee1a5c5203b5229d345b31d",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "4b8289600875e0bb0c3a7cc0a6cac3a32f708770852dcd31e9545636b3c20e1f",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "variant": "ours2",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "78bb3a088997bdfe6c75b908a86571106ce2dfb2ba9dff4e63d67a04ae8dead5"
+ },
+ "execution": "sam-liuba-20261211",
+ "imported": "2026-12-11",
+ "acceptance": "user_authorized_commit_and_main_fast_forward_without_confirmation",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "4b8289600875e0bb0c3a7cc0a6cac3a32f708770852dcd31e9545636b3c20e1f",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "정해진 화면비 확인. 첨부 세계컷의 얼굴·머리색·눈색 유지.",
+   "추가 팔·다리 또는 분리된 손의 명확한 오류 없음.",
+   "격납고와 디저트를 몰래 맛보는 동작 확인.",
+   "뒤 3/4 돌아보기 대신 카메라 쪽 상반신으로 표현됨."
+  ],
+  "cause": "계획·사건·일상 의상 또는 구도 줄과 생성 결과의 차이. 원본 보존, 재생성하지 않음."
+ }
+}

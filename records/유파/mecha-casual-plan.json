@@ -1,0 +1,423 @@
+{
+ "card": "유파",
+ "world": "mecha",
+ "seed": 1211125,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:marvel_endgame/bunny · situ:sheer_light · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-meta/sam-atelier-img/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [
+    "../5c8a101fdca5",
+    "."
+   ],
+   "cuts": 27
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "garter_set",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_brown",
+   "event": "tr_proud_rematch",
+   "time": "noon",
+   "weather": "summer",
+   "hair": "side_tail",
+   "ostyle": {
+    "material": "embroidery",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "haughty.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 턱 높이",
+    "en": "she tosses her head back, chin high and shoulders back, as if the result were obvious",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_mech_catwalk",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "high_slit_gown",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "black_white",
+   "event": "sneak_bite",
+   "time": "day_indoor",
+   "hair": "messy_bun",
+   "light": "low_warm",
+   "ostyle": {
+    "material": "crushed_velvet",
+    "wear": "belted",
+    "fit": "bodycon",
+    "acc": "silk_scarf",
+    "pattern": "lace"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_low_kneel",
+   "use": "",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "low_shelf",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_bunny__sweetheart_bunny",
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Gamora",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__sweetheart_bunny",
+     "design": "cosplay.bunny.sweetheart_bunny",
+     "ko": "스위트하트 바니",
+     "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage",
+      "legwear"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "fluorescent",
+   "light": "two_tone",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_castle",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_mesh_duster",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "lamplight",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; a narrow city alley with hanging signboards and wet pavement — perched on a ledge or edge; A candlelit indoor flotation spa with a shallow circular mineral pool and an antique-style brass thermometer without writing — She discovers her test dunk has dislodged a hidden hot-water inlet: a ring of bubbles erupts around her waist; A bright indoor duckpin bowling lane beneath cool white overhead lights — She has rolled the ball too hard; a chandelier ballroom at a masquerade — standing at a waist-high railing or sill; a Three Kingdoms festival street — standing; a stage under a painted night sky of crystal stars — standing with one foot up on a step; a flat dark rock in a pool at the foot of a tall waterfall — standing and leaning her upper body forward toward the camera from the hips; a retro-futurist home of rounded chrome appliances and soft panels — sitting on the ground; a steel catwalk high inside a giant hangar — standing at a waist-high railing or sill; a board-game café — kneeling on one knee; inside a vintage tram rolling through the city — holds her keepsake up beside her face; the riverside park at the Red Cliffs on the Yangtze — standing; a sunlit white marble temple — crouching down low",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "tram_inside",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_cardigan_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "grey_pink",
+   "denier": "d40",
+   "time": "dawn",
+   "light": "back",
+   "turn": "left",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_redcliff",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "thumbs_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "thumbs_up",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_corset_hoodie",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "topaz",
+   "time": "morning",
+   "weather": "autumn",
+   "light": "dappled",
+   "turn": "front",
+   "ostyle": {
+    "material": "washed_denim",
+    "acc": "sunglasses",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "haughty.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_wuzhang",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_eye",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "camera",
+   "item": "of_cardigan_set",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "breakdown",
+   "time": "dusk",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; a narrow city alley with hanging signboards and wet pavement — perched on a ledge or edge; A candlelit indoor flotation spa with a shallow circular mineral pool and an antique-style brass thermometer without writing — She discovers her test dunk has dislodged a hidden hot-water inlet: a ring of bubbles erupts around her waist; A bright indoor duckpin bowling lane beneath cool white overhead lights — She has rolled the ball too hard; a chandelier ballroom at a masquerade — standing at a waist-high railing or sill; a Three Kingdoms festival street — standing; a stage under a painted night sky of crystal stars — standing with one foot up on a step; a flat dark rock in a pool at the foot of a tall waterfall — standing and leaning her upper body forward toward the camera from the hips; a retro-futurist home of rounded chrome appliances and soft panels — sitting on the ground; a steel catwalk high inside a giant hangar — standing at a waist-high railing or sill; a board-game café — kneeling on one knee; inside a vintage tram rolling through the city — holds her keepsake up beside her face; the riverside park at the Red Cliffs on the Yangtze — standing; a sunlit white marble temple — crouching down low",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_side_high",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "lap",
+   "left": "natural",
+   "legs": "squat_heels",
+   "gaze": "down",
+   "item": "pt_metallic_halter",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "kelly",
+   "situ": "sheer_light",
+   "time": "overcast",
+   "light": "back",
+   "spot": "left_third",
+   "turn": "right",
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "shoulders_draped",
+    "acc": "bangles"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "card": "유파",
+ "world": "samguk",
+ "seed": 1211123,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:evangelion/bunny · situ:wet · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-meta/sam-atelier-img/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "../5c8a101fdca5",
+    "."
+   ],
+   "cuts": 27
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "pet_fish",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_arch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "hip",
+   "left": "down",
+   "legs": "pinup_knee",
+   "gaze": "camera",
+   "item": "lg_suspender_set",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "neon_lime",
+   "time": "fluorescent",
+   "light": "two_tone",
+   "spot": "left_third",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "layer": "stockings_garter",
+    "acc": "bangles"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "haughty.camera.4+frugal.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치 · 맹물 한 잔만",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention; her right hand holds only a plain glass of water",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bamboo_tops",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_waffle_set",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "denier": "d40",
+   "event": "first_snow",
+   "time": "dawn",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "pattern": "paisley"
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "salute_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "salute",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_bunny__backless_bunny",
+   "cosplay": {
+    "game": "evangelion",
+    "character": "Asuka Langley Soryu",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__backless_bunny",
+     "design": "cosplay.bunny.backless_bunny",
+     "ko": "오픈백 바니",
+     "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "legwear",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "wet",
+   "time": "night",
+   "turn": "front",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_teahouse",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_tube_cargo",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "lilac_stripe",
+   "event": "tr_frugal_ricecake",
+   "time": "golden",
+   "depth": "layered",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "gt_victorian_blouse",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "oxblood",
+   "time": "day_indoor",
+   "turn": "left",
+   "ostyle": {
+    "layer": "shawl",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "ride_teacup",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "chair_cross_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "at_prop",
+   "item": "of_trouser_suit",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "chambray",
+   "time": "neon",
+   "hair": "pinned_up",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "fit": "bodycon",
+    "pattern": "check"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "haughty.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 돌리고 머리 넘김",
+    "en": "she has turned her shoulder to the people around her, chin lifted high, her left hand flicking her hair back over her shoulder",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "waterski_bay",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_ride_far",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "board_knees",
+   "gaze": "horizon",
+   "item": "sw_utility_vest",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "celebration",
+   "time": "dusk",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; a narrow city alley with hanging signboards and wet pavement — perched on a ledge or edge; A candlelit indoor flotation spa with a shallow circular mineral pool and an antique-style brass thermometer without writing — She discovers her test dunk has dislodged a hidden hot-water inlet: a ring of bubbles erupts around her waist; A bright indoor duckpin bowling lane beneath cool white overhead lights — She has rolled the ball too hard; a chandelier ballroom at a masquerade — standing at a waist-high railing or sill; a Three Kingdoms festival street — standing; a stage under a painted night sky of crystal stars — standing with one foot up on a step; a flat dark rock in a pool at the foot of a tall waterfall — standing and leaning her upper body forward toward the camera from the hips; her quiet room beside a large home aquarium of green water plants — standing with her back gently arched and her weight shifted onto one hip; high above a dense bamboo forest — standing; a stage under a painted night sky of crystal stars — standing; an old Chengdu teahouse with bamboo chairs — sitting astride a chair turned backwards; a fashion runway under white spotlights — standing; a giant spinning teacup ride — holds her keepsake at chest height",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "aquarium_jelly",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_knit_set",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "lamplight",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; a narrow city alley with hanging signboards and wet pavement — perched on a ledge or edge; A candlelit indoor flotation spa with a shallow circular mineral pool and an antique-style brass thermometer without writing — She discovers her test dunk has dislodged a hidden hot-water inlet: a ring of bubbles erupts around her waist; A bright indoor duckpin bowling lane beneath cool white overhead lights — She has rolled the ball too hard; a chandelier ballroom at a masquerade — standing at a waist-high railing or sill; a Three Kingdoms festival street — standing; a stage under a painted night sky of crystal stars — standing with one foot up on a step; a flat dark rock in a pool at the foot of a tall waterfall — standing and leaning her upper body forward toward the camera from the hips; her quiet room beside a large home aquarium of green water plants — standing with her back gently arched and her weight shifted onto one hip; high above a dense bamboo forest — standing; a stage under a painted night sky of crystal stars — standing; an old Chengdu teahouse with bamboo chairs — sitting astride a chair turned backwards; a fashion runway under white spotlights — standing; a giant spinning teacup ride — holds her keepsake at chest height",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   }
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "card": "유파",
+ "world": "fantasy",
+ "seed": 1211124,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:fate_grand_order/sheer_robe · situ:strap · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-meta/sam-atelier-img/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "../5c8a101fdca5",
+    "."
+   ],
+   "cuts": 27
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "surf_beach",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_prop",
+   "use": "",
+   "kind": "hold",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_garter_highwaist",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "red_cream",
+   "event": "tr_frugal_patch",
+   "time": "forenoon",
+   "weather": "snow",
+   "hair": "tucked",
+   "turn": "",
+   "ostyle": {
+    "layer": "sheer_robe",
+    "acc": "choker",
+    "pattern": "lace"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_isle_edge",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mg_potion",
+   "use": "potion_light",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "rs_short_kaftan",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "champagne_gold",
+   "time": "dusk",
+   "turn": "right",
+   "ostyle": {
+    "material": "satin",
+    "wear": "wrap_side",
+    "acc": "hair_scarf"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "haughty.familiar.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "물건에 팔 걸치고 옥좌처럼",
+    "en": "she leans back with her chin raised, her left hand draped over her own things as if they were a throne",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "feet_up",
+   "gaze": "screen_left",
+   "item": "gc_sheer_robe__lg_feather_robe",
+   "cosplay": {
+    "game": "fate_grand_order",
+    "character": "Koyanskaya",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_feather_robe",
+     "design": "cosplay.sheer_robe.lg_feather_robe",
+     "ko": "깃털 트림 숏 로브 + 새틴 세트",
+     "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_feather_robe"
+     }
+    }
+   },
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "spot": "right_third",
+   "turn": "right",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 4,
+   "era": "nation",
+   "place": "nation_balcony",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "feet_up",
+   "gaze": "screen_left",
+   "item": "ww_coverall",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "time": "morning",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; a narrow city alley with hanging signboards and wet pavement — perched on a ledge or edge; A candlelit indoor flotation spa with a shallow circular mineral pool and an antique-style brass thermometer without writing — She discovers her test dunk has dislodged a hidden hot-water inlet: a ring of bubbles erupts around her waist; A bright indoor duckpin bowling lane beneath cool white overhead lights — She has rolled the ball too hard; a chandelier ballroom at a masquerade — standing at a waist-high railing or sill; a Three Kingdoms festival street — standing; a stage under a painted night sky of crystal stars — standing with one foot up on a step; a flat dark rock in a pool at the foot of a tall waterfall — standing and leaning her upper body forward toward the camera from the hips; a surf beach of clean rolling waves under a bright sky — clutches a clear waterproof phone pouch on a lanyard hanging at her chest; the grassy edge of a floating island high in the sky — holds a small potion bottle of glowing liquid up to the light; an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front; the open deck of a wooden sightseeing boat on the Yangtze — standing with her back gently arched and her weight shifted onto one hip; a circus tent ring under a striped canopy — standing; a dark jellyfish room — holds her keepsake in both hands in front of her",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_boat",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback_full",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_capelet_dress",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "oatmeal",
+   "event": "wear_cape_snag",
+   "time": "overcast",
+   "spot": "left_third",
+   "depth": "deep",
+   "ostyle": {
+    "material": "leather",
+    "fit": "bodycon",
+    "layer": "shawl",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sc_cyber_y2k",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "grey_pink",
+   "time": "lamplight",
+   "turn": "front",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "hair_ribbon"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "aquarium_jelly",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "kneel_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "of_wrap_dress",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mustard",
+   "denier": "d80",
+   "time": "fluorescent",
+   "light": "top",
+   "turn": "left",
+   "ostyle": {
+    "layer": "vest",
+    "pattern": "check"
+   },
+   "moment": "heels_kicked",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "frugal.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "수수하게 · 바라는 것 없음",
+    "en": "she keeps herself small and plain, her shoulders neat, her eyes passing over the crowd without wanting anything",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "tram_stop",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "cap_brim",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rs_linen_set",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "dawn",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; a narrow city alley with hanging signboards and wet pavement — perched on a ledge or edge; A candlelit indoor flotation spa with a shallow circular mineral pool and an antique-style brass thermometer without writing — She discovers her test dunk has dislodged a hidden hot-water inlet: a ring of bubbles erupts around her waist; A bright indoor duckpin bowling lane beneath cool white overhead lights — She has rolled the ball too hard; a chandelier ballroom at a masquerade — standing at a waist-high railing or sill; a Three Kingdoms festival street — standing; a stage under a painted night sky of crystal stars — standing with one foot up on a step; a flat dark rock in a pool at the foot of a tall waterfall — standing and leaning her upper body forward toward the camera from the hips; a surf beach of clean rolling waves under a bright sky — clutches a clear waterproof phone pouch on a lanyard hanging at her chest; the grassy edge of a floating island high in the sky — holds a small potion bottle of glowing liquid up to the light; an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front; the open deck of a wooden sightseeing boat on the Yangtze — standing with her back gently arched and her weight shifted onto one hip; a circus tent ring under a striped canopy — standing; a dark jellyfish room — holds her keepsake in both hands in front of her",
+   "temper": {
+    "base": "haughty",
+    "second": "frugal"
+   }
+  }
+ ]
+}

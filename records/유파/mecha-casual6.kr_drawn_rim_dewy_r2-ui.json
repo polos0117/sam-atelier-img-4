@@ -1,0 +1,173 @@
+{
+ "atelier": "samguk",
+ "card": "유파",
+ "faction": "shu",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "유파_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "washed_denim",
+   "acc": "sunglasses",
+   "pattern": "plain"
+  },
+  "era": "heritage",
+  "place": "heritage_redcliff",
+  "ofam": "streetwear",
+  "item": "sw_corset_hoodie",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "thumbs_up",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "weather": "autumn",
+  "time": "morning",
+  "light": "dappled",
+  "color": "jewel",
+  "shade": "topaz",
+  "expr": "confident",
+  "preset": "thumbs_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "frugal"
+  },
+  "reaction": {
+   "id": "haughty.camera.4",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+   "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+   "expr": "unimpressed"
+  }
+ },
+ "file": "유파_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Liu Ba of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — proud and reserved, scorning the uncultured, crisp formal robes — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep pine green, earthen brown, white jade, pale gold trim and a touch of wisteria lilac, with small accents of deep navy blue and black lacquer (Cao Wei), deep forest green and bronze (Liu Zhang)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nERA: a present-day place where the Three Kingdoms is remembered — a museum of Han relics, a restored plank road, the Red Cliffs park, an old city wall, a Chengdu teahouse, the Wuhou Shrine, a Guan Yu temple, Baidicheng, the Changban Bridge, a film set, an opera dressing room, a calligraphy class or a festival street.\n\nSCENE (chosen):\nPlace: the riverside park at the Red Cliffs on the Yangtze — the red rock face, shallow water at the stony shore, wide sky\nWeather / season: autumn — falling leaves and warm low light outside.\nTime of day: early morning — low clean light, long soft shadows; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a cropped hoodie cinched with a wide utility corset belt over parachute trousers — in deep topaz gold; the outfit colour reads clearly at first glance; styled with soft, faded washed denim and dark oversized sunglasses\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body facing the camera; head facing the camera straight on, both ears about equally visible; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand gives a thumbs-up at chest height — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nREACTION: she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: hourglass-figured — full bust and hips, distinctly narrow-waisted — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-11",
+ "record": "records/유파/mecha-casual6.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "유파",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "유파": {
+    "era": "heritage",
+    "place": "heritage_redcliff",
+    "ofam": "streetwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "thumbs_chest",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "thumbs_up",
+    "left": "out",
+    "legs": "",
+    "gaze": "camera",
+    "item": "sw_corset_hoodie",
+    "expr": "confident",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "jewel",
+    "shade": "topaz",
+    "time": "morning",
+    "weather": "autumn",
+    "light": "dappled",
+    "turn": "front",
+    "ostyle": {
+     "material": "washed_denim",
+     "acc": "sunglasses",
+     "pattern": "plain"
+    },
+    "temper": {
+     "base": "haughty",
+     "second": "frugal"
+    },
+    "reaction": {
+     "id": "haughty.camera.4",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+     "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+     "expr": "unimpressed"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "3c4b2b32c23d988e2a0e41db93b3487c239c35252ee1a5c5203b5229d345b31d",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "0691a73bc62305d962f33d828eaa01ee8f20e0ae1335343e56b764d8c2b6bdb5",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "variant": "ours2",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "00d59bb2ea91957c9c00a8dfdd074f9823710e352d8b57e886e7928fda6ac289"
+ },
+ "execution": "sam-liuba-20261211",
+ "imported": "2026-12-11",
+ "acceptance": "user_authorized_commit_and_main_fast_forward_without_confirmation",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "0691a73bc62305d962f33d828eaa01ee8f20e0ae1335343e56b764d8c2b6bdb5",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "정해진 화면비 확인. 첨부 세계컷의 얼굴·머리색·눈색 유지.",
+   "추가 팔·다리 또는 분리된 손의 명확한 오류 없음.",
+   "적벽 배경과 토파즈색 후디 확인.",
+   "엄지 척 대신 후디 끈을 잡는 동작으로 읽힘."
+  ],
+  "cause": "계획·사건·일상 의상 또는 구도 줄과 생성 결과의 차이. 원본 보존, 재생성하지 않음."
+ }
+}

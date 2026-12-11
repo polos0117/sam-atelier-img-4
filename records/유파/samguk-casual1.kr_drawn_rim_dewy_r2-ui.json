@@ -1,0 +1,171 @@
+{
+ "atelier": "samguk",
+ "card": "유파",
+ "faction": "shu",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "유파_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "stockings_garter",
+   "acc": "bangles"
+  },
+  "era": "now",
+  "place": "pet_fish",
+  "ofam": "lingerie",
+  "item": "lg_suspender_set",
+  "posture": "stand_arch",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "worm",
+  "right": "hip",
+  "left": "down",
+  "use": "",
+  "legs": "pinup_knee",
+  "gaze": "camera",
+  "turn": "right",
+  "time": "fluorescent",
+  "light": "two_tone",
+  "spot": "left_third",
+  "depth": "flat",
+  "color": "neon",
+  "shade": "neon_lime",
+  "expr": "confident",
+  "preset": "worm_arch",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "frugal"
+  },
+  "reaction": {
+   "id": "haughty.camera.4+frugal.accent",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "눈꼬리로 렌즈 · 눈썹 아치 · 맹물 한 잔만",
+   "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention; her right hand holds only a plain glass of water",
+   "expr": "unimpressed"
+  }
+ },
+ "file": "유파_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Liu Ba of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — proud and reserved, scorning the uncultured, crisp formal robes — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep green, earthen brown, soft white, rose gold trim and a touch of saffron yellow, with small accents of deep navy blue and black lacquer (Cao Wei), deep forest green and bronze (Liu Zhang)). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: her quiet room beside a large home aquarium of green water plants, her own single goldfish swimming in it\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a lingerie set with a wide lace suspender belt and matching briefs — in neon lime green; the outfit colour reads clearly at first glance; styled with sheer thigh-high stockings held by a lace garter belt and a few thin stacked bangles on one wrist\nPOSTURE: standing with her back gently arched and her weight shifted onto one hip, shoulders eased back.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the right of the frame; head tilted slightly, her face turned a little toward the right of the frame; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention; her right hand holds only a plain glass of water. Her right arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEFT HAND: her own left arm hangs relaxed at her side.\nLEGS: weight on one leg, the other knee bent softly inward with that heel lifted.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only person in focus, with exactly one animal companion as SCENE describes — a separate animal at its own natural scale, its body never merged with hers, not a second human and not dressed like her; no other animals. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: voluptuous, generously curved at bust, hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-11",
+ "record": "records/유파/samguk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "유파",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "유파": {
+    "era": "now",
+    "place": "pet_fish",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "worm_arch",
+    "use": "",
+    "posture": "stand_arch",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "worm",
+    "right": "hip",
+    "left": "down",
+    "legs": "pinup_knee",
+    "gaze": "camera",
+    "item": "lg_suspender_set",
+    "expr": "confident",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "neon",
+    "shade": "neon_lime",
+    "time": "fluorescent",
+    "light": "two_tone",
+    "spot": "left_third",
+    "depth": "flat",
+    "turn": "right",
+    "ostyle": {
+     "layer": "stockings_garter",
+     "acc": "bangles"
+    },
+    "temper": {
+     "base": "haughty",
+     "second": "frugal"
+    },
+    "reaction": {
+     "id": "haughty.camera.4+frugal.accent",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "눈꼬리로 렌즈 · 눈썹 아치 · 맹물 한 잔만",
+     "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention; her right hand holds only a plain glass of water",
+     "expr": "unimpressed"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "7a24408701f09d58810860c758ae1090855abe970380506387af5d919a114ce7",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "a353025cd0ee8fc9f4e08e153dae39c3939ad89635bfafb200ce1e6cf733b9f8",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "variant": "ours1",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "84c38b01f3937003ed490acea95e1da4fe6f8843a1af804ef2bfa95b7bc39a39"
+ },
+ "execution": "sam-liuba-20261211",
+ "imported": "2026-12-11",
+ "acceptance": "user_authorized_commit_and_main_fast_forward_without_confirmation",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "a353025cd0ee8fc9f4e08e153dae39c3939ad89635bfafb200ce1e6cf733b9f8",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "정해진 화면비 확인. 첨부 세계컷의 얼굴·머리색·눈색 유지.",
+   "추가 팔·다리 또는 분리된 손의 명확한 오류 없음.",
+   "계획한 의상·장면·행동을 대체로 유지."
+  ]
+ }
+}
