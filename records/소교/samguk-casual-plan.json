@@ -1,0 +1,416 @@
+{
+ "card": "소교",
+ "world": "samguk",
+ "seed": 952008494,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:sword_art_online/bunny · situ:undone · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-meta/sam-atelier-img/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "plane_stairs",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_police_gown",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "snow_fair",
+   "time": "forenoon",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "cheerful.gap.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 조용히 생각에",
+    "en": "for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_rain_bridge",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dt_ribbed_maxi",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "kelly",
+   "hair": "down",
+   "light": "side",
+   "turn": "front",
+   "ostyle": {
+    "layer": "cropped_jacket",
+    "acc": "choker",
+    "pattern": "animal"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "cheerful.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 보며 깔깔",
+    "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bunny__backless_bunny",
+   "cosplay": {
+    "game": "sword_art_online",
+    "character": "Leafa",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__backless_bunny",
+     "design": "cosplay.bunny.backless_bunny",
+     "ko": "오픈백 바니",
+     "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "legwear",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_string_snap",
+   "time": "night",
+   "weather": "night_snow",
+   "light": "side",
+   "depth": "deep",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "멋쩍은 보조개 웃음",
+    "en": "she tilts her head right over with a sheepish dimpled smile, as if that could fix it",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "waterpark_slide",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_prop",
+   "use": "pouch_neck",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "at_prop",
+   "item": "od_convertible",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "weather",
+   "time": "neon",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; a narrow city alley with hanging signboards and wet pavement — perched on a ledge or edge; A candlelit indoor flotation spa with a shallow circular mineral pool and an antique-style brass thermometer without writing — She discovers her test dunk has dislodged a hidden hot-water inlet: a ring of bubbles erupts around her waist; A bright indoor duckpin bowling lane beneath cool white overhead lights — She has rolled the ball too hard; a chandelier ballroom at a masquerade — standing at a waist-high railing or sill; a Three Kingdoms festival street — standing; a stage under a painted night sky of crystal stars — standing with one foot up on a step; a flat dark rock in a pool at the foot of a tall waterfall — standing and leaning her upper body forward toward the camera from the hips; the boarding stairs of a small plane on a sunny airfield — standing at a waist-high railing or sill; a high arched stone bridge over a canal of an old water town in fine rain — standing and leaning her upper body forward toward the camera from the hips; a stage under a painted night sky of crystal stars — standing; the Changban Bridge memorial — holds her keepsake in both hands in front of her; a kendo hall — stepping in for a kendo head strike; a floating sky garden of hanging vines and flowering terraces above the clouds — standing",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_changban",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "half_kneel_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "of_trouser_suit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "navy_white",
+   "denier": "d80",
+   "time": "noon",
+   "hair": "side_tail",
+   "light": "dappled",
+   "spot": "left_third",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "acc": "brooch",
+    "pattern": "plain"
+   },
+   "moment": "heels_kicked",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "cheerful.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 기울여 말 걸기 · 어깨 들썩",
+    "en": "she has turned to chat with someone just out of frame, her whole upper body leaning toward them and her shoulders bouncing",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_strike_full",
+   "use": "",
+   "posture": "kendo_strike",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "situ": "undone",
+   "time": "fluorescent",
+   "light": "top",
+   "turn": "right",
+   "ostyle": {
+    "material": "ribbed",
+    "fit": "cropped",
+    "acc": "baseball_cap",
+    "pattern": "gradient"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_wall",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_eye",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "camera",
+   "item": "of_trouser_suit",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; a narrow city alley with hanging signboards and wet pavement — perched on a ledge or edge; A candlelit indoor flotation spa with a shallow circular mineral pool and an antique-style brass thermometer without writing — She discovers her test dunk has dislodged a hidden hot-water inlet: a ring of bubbles erupts around her waist; A bright indoor duckpin bowling lane beneath cool white overhead lights — She has rolled the ball too hard; a chandelier ballroom at a masquerade — standing at a waist-high railing or sill; a Three Kingdoms festival street — standing; a stage under a painted night sky of crystal stars — standing with one foot up on a step; a flat dark rock in a pool at the foot of a tall waterfall — standing and leaning her upper body forward toward the camera from the hips; the boarding stairs of a small plane on a sunny airfield — standing at a waist-high railing or sill; a high arched stone bridge over a canal of an old water town in fine rain — standing and leaning her upper body forward toward the camera from the hips; a stage under a painted night sky of crystal stars — standing; the Changban Bridge memorial — holds her keepsake in both hands in front of her; a kendo hall — stepping in for a kendo head strike; a floating sky garden of hanging vines and flowering terraces above the clouds — standing",
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "flower_chin",
+   "left": "flower_chin",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sarong_set",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "sand",
+   "time": "dawn",
+   "turn": "front",
+   "ostyle": {
+    "material": "crinkle_silk",
+    "pattern": "stripe"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}
