@@ -1,0 +1,418 @@
+{
+ "card": "종회",
+ "world": "fantasy",
+ "seed": 949144909,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:evangelion/bunny · situ:tie_loose · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-meta/sam-atelier-img/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-meta/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "suite_balcony",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_widepants",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "champagne_gold",
+   "event": "secret_letter",
+   "time": "neon",
+   "hair": "twin_tails",
+   "spot": "left_third",
+   "view": "foreground",
+   "ostyle": {
+    "layer": "boyfriend_shirt",
+    "acc": "anklet",
+    "pattern": "animal"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_moon_glade",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_cape_gown",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "event": "tr_proud_chest",
+   "time": "night",
+   "spot": "right_third",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "tailored",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "reach_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "reach",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_bunny__sweetheart_bunny",
+   "cosplay": {
+    "game": "evangelion",
+    "character": "Shinji Ikari",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__sweetheart_bunny",
+     "design": "cosplay.bunny.sweetheart_bunny",
+     "ko": "스위트하트 바니",
+     "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage",
+      "legwear"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "tie_loose",
+   "time": "day_indoor",
+   "turn": "front",
+   "temper": {
+    "base": "haughty",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "cs_forest_spirit_sculpt",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "lamplight",
+   "hair": "braid",
+   "light": "top",
+   "turn": "left",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "pet_fish",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "sax_play",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "of_trouser_suit",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "denier": "d80",
+   "time": "forenoon",
+   "hair": "side_tail",
+   "turn": "right",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "haughty.familiar.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 젖히고 턱 들어 품평",
+    "en": "she leans back from her own things with her chin raised and her head tilted back, judging them",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "airship_cabin",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_hair",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw2_spider_tailored",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; a narrow city alley with hanging signboards and wet pavement — perched on a ledge or edge; A candlelit indoor flotation spa with a shallow circular mineral pool and an antique-style brass thermometer without writing — She discovers her test dunk has dislodged a hidden hot-water inlet: a ring of bubbles erupts around her waist; A bright indoor duckpin bowling lane beneath cool white overhead lights — She has rolled the ball too hard; a chandelier ballroom at a masquerade — standing at a waist-high railing or sill; a Three Kingdoms festival street — standing; a stage under a painted night sky of crystal stars — standing with one foot up on a step; a flat dark rock in a pool at the foot of a tall waterfall — standing and leaning her upper body forward toward the camera from the hips; a hotel suite balcony high above the city at night — sitting on the ground; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — kneeling upright on a soft surface; an editorial photo studio with a seamless backdrop and dramatic lights — standing; a fashion runway under white spotlights — standing; her quiet room beside a large home aquarium of green water plants — plays a brass saxophone; the Changban Bridge memorial — carries her keepsake low at her side",
+   "temper": {
+    "base": "haughty",
+    "second": "mischievous"
+   }
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_changban",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "sw_print_tee",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "stone",
+   "denier": "d60",
+   "time": "golden",
+   "weather": "spring",
+   "light": "dappled",
+   "turn": "left",
+   "ostyle": {
+    "material": "ribbed",
+    "wear": "half_tuck",
+    "fit": "cropped",
+    "acc": "sunglasses"
+   },
+   "moment": "petals_hair",
+   "temper": {
+    "base": "haughty",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "haughty.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 돌리고 머리 넘김",
+    "en": "she has turned her shoulder to the people around her, chin lifted high, her left hand flicking her hair back over her shoulder",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_lace_mini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "weather",
+   "time": "day_indoor",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era inn — holds her keepsake at chest height; a narrow city alley with hanging signboards and wet pavement — perched on a ledge or edge; A candlelit indoor flotation spa with a shallow circular mineral pool and an antique-style brass thermometer without writing — She discovers her test dunk has dislodged a hidden hot-water inlet: a ring of bubbles erupts around her waist; A bright indoor duckpin bowling lane beneath cool white overhead lights — She has rolled the ball too hard; a chandelier ballroom at a masquerade — standing at a waist-high railing or sill; a Three Kingdoms festival street — standing; a stage under a painted night sky of crystal stars — standing with one foot up on a step; a flat dark rock in a pool at the foot of a tall waterfall — standing and leaning her upper body forward toward the camera from the hips; a hotel suite balcony high above the city at night — sitting on the ground; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — kneeling upright on a soft surface; an editorial photo studio with a seamless backdrop and dramatic lights — standing; a fashion runway under white spotlights — standing; her quiet room beside a large home aquarium of green water plants — plays a brass saxophone; the Changban Bridge memorial — carries her keepsake low at her side",
+   "temper": {
+    "base": "haughty",
+    "second": "mischievous"
+   }
+  }
+ ]
+}

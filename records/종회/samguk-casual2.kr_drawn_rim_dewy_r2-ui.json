@@ -1,0 +1,172 @@
+{
+ "atelier": "samguk",
+ "card": "종회",
+ "faction": "wei",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "종회_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "nation",
+  "place": "nation_lotus_lake",
+  "ofam": "dongtan",
+  "item": "dt_square_neck",
+  "posture": "water_step",
+  "support": "qinggong",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "down",
+  "turn": "left",
+  "moment": "cranes",
+  "hair": "tucked",
+  "light": "side",
+  "depth": "deep",
+  "color": "tonal",
+  "shade": "tonal_pink",
+  "expr": "confident",
+  "preset": "wx_lotus",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "mischievous"
+  },
+  "reaction": {
+   "id": "mischievous.familiar.1",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "물건을 머리에 얹고 목 꼿꼿",
+   "en": "she balances her own thing upside down on top of her head, her neck held stiff and her shoulders hunched up gleefully",
+   "expr": "playful"
+  }
+ },
+ "file": "종회_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Three kingdoms card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Zhong Hui of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her Three Kingdoms identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — brilliant, vain and ambitious, elegant armor-robes, a smile hiding betrayal — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (Prussian blue, black lacquer, ivory white, bronze trim and a touch of amethyst). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside her own world — the world of the attached image — as if she simply lives there: Cao Wei in northern China, around 200–235 AD: the walled capitals of Xuchang, Ye and Luoyang, rammed-earth ramparts and tiled watchtowers, black-and-navy banners over vast northern plains, armoured cavalry, bronze ritual vessels and lacquered halls. Its architecture, props, light and weather show the world; no second character, no readable text other than the single character 魏 or 鍾. Her clothes stay the everyday outfit SCENE describes, not regalia or armor. This corner of her world is the jianghu of wuxia legend — the wandering martial world of misty peaks, bamboo seas, roadside inns and moonlit rooftops, where masters cross treetops and water with lightness skill and inner qi stirs the air around them; the mood is wuxia romance and quiet mastery, not a battlefield.\n\nSCENE (chosen):\nPlace: the still surface of a wide lotus lake in morning mist — broad lotus leaves and pink blossoms, willows and a distant pavilion on the shore\nHair: her hair tucked neatly behind both ears — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nSmall moment: a pair of white cranes glide past through the mist below.\nOutfit: a fitted square-neck mini dress with long sleeves — in layered pinks — blush, rose and deep berry, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with a few thin stacked bangles on one wrist\nPOSTURE: stepping lightly across the surface of the water as if it were solid ground — the tip of one foot just touching the water, the other foot lifted mid-step.\nSUPPORT: her qinggong lightness skill carries her weight — the thin tip, the water or the air holds her without bending or sinking, nothing else supports her.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nREACTION: she balances her own thing upside down on top of her head, her neck held stiff and her shoulders hunched up gleefully. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her Three Kingdoms identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: hourglass-figured — full bust and hips, distinctly narrow-waisted — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-11",
+ "record": "records/종회/samguk-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "종회",
+  "out": "casual",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "종회": {
+    "era": "nation",
+    "place": "nation_lotus_lake",
+    "ofam": "dongtan",
+    "treeV": 2,
+    "prop": "",
+    "preset": "wx_lotus",
+    "use": "",
+    "posture": "water_step",
+    "support": "qinggong",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "natural",
+    "left": "natural",
+    "legs": "",
+    "gaze": "down",
+    "item": "dt_square_neck",
+    "expr": "confident",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "tonal",
+    "shade": "tonal_pink",
+    "hair": "tucked",
+    "light": "side",
+    "depth": "deep",
+    "turn": "left",
+    "ostyle": {
+     "acc": "bangles",
+     "pattern": "plain"
+    },
+    "moment": "cranes",
+    "temper": {
+     "base": "haughty",
+     "second": "mischievous"
+    },
+    "reaction": {
+     "id": "mischievous.familiar.1",
+     "sit": "familiar",
+     "lead": "second",
+     "gap": false,
+     "ko": "물건을 머리에 얹고 목 꼿꼿",
+     "en": "she balances her own thing upside down on top of her head, her neck held stiff and her shoulders hunched up gleefully",
+     "expr": "playful"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "347e72639f310471e514ec58b58a3eccd0f224ec226da5f5a7a08230ef724475",
+  "reference_file": "samguk-2.png",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "0e56c4b6fd355741828f2a126f04b44734a3315cc25a6a61b75f579cbade8e63",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "a24ea8ed0dc522888f2a7aa4168a28b891b55c00b70d6ea14c8013a5e91c25a7",
+  "retries": []
+ },
+ "execution": "zhonghui-5c8a101",
+ "imported": "2026-12-11",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "0e56c4b6fd355741828f2a126f04b44734a3315cc25a6a61b75f579cbade8e63",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Steps across a lotus lake; bronze vessel balanced on head.",
+   "Dress reads as a draped halter rather than the planned square-neck long-sleeve mini."
+  ],
+  "cause": "Visual mismatch with the scene or wardrobe instruction; preserved for user review."
+ },
+ "acceptance": "User approved registration and ordinary main update; exposure-based regeneration prohibited.",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}
