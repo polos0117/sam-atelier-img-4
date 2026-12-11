@@ -1,0 +1,432 @@
+{
+ "card": "유요",
+ "world": "samguk",
+ "seed": 263431,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:attack_on_titan/sporty · situ:strap · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../liuyou/usage-summary",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "../334099889a92/gosun-work/casual",
+    "../753144f2d4ba/caoang-world"
+   ],
+   "cuts": 27
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "home_veranda",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hang_line",
+   "use": "sheet_hang",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_boudoir_tap",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "leaf",
+   "time": "noon",
+   "light": "back",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_cliff_pavilion",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "cardigan_skirt",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "camel",
+   "event": "lantern_release",
+   "spot": "low_small",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "haughty.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆에서 턱 들고 어깨 돌림",
+    "en": "she watches from the side with her chin raised and her shoulders turned away from it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "mic_sing",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_sporty__sprint_kit",
+   "cosplay": {
+    "game": "attack_on_titan",
+    "character": "Hange Zoë",
+    "cut": "sporty",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sporty__sprint_kit",
+     "design": "active.sprint_kit",
+     "ko": "육상 차림",
+     "en": "a sprint crop top and briefs",
+     "features": [
+      "act_active",
+      "act_run",
+      "allure",
+      "cleavage",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "sprint_kit"
+     }
+    }
+   },
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "night",
+   "weather": "night_snow",
+   "hair": "one_side",
+   "light": "side",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_boat",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_tech_skirt",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "navy_white",
+   "time": "dusk",
+   "hair": "braid",
+   "light": "dappled",
+   "turn": "right",
+   "ostyle": {
+    "material": "washed_denim",
+    "wear": "sleeves_up",
+    "acc": "baseball_cap",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "haughty.face.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 비끼고 코 높이 · 입 꾹",
+    "en": "she turns her face slightly aside with her nose in the air, her lips pressed in a thin unimpressed line",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_boat",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_prop",
+   "use": "book_hold",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "at_prop",
+   "item": "wk_ski_layer",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "craft_fail",
+   "time": "forenoon",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; a stage under a painted night sky of crystal stars; stepping lightly across the surface of the water as if it were solid ground; a beach club of white daybeds and parasols on the sand; a circus tent ring under a striped canopy — kneeling on one knee; an open-air flower market; a retro-futurist home of rounded chrome appliances and soft panels — seated on a chair; a sunny enclosed veranda with drying racks overhead — pins a freshly washed sheet to the line above her; a small open pavilion with upturned eaves perched on a sheer mountain cliff above a sea of clouds — holds a bound bundle of bamboo slips against her chest; a stage under a painted night sky of crystal stars — holds a microphone close to her lips; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake up beside her face; a Roman marble bath hall — shifts a bridge under one string of a guzheng zither to tune it; a kendo hall — stepping in for a kendo head strike",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_sideboob_halter",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "sunflower",
+   "event": "qt_whisper",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "material": "sequin",
+    "fit": "bodycon",
+    "layer": "cropped_jacket",
+    "acc": "choker",
+    "pattern": "lace"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "haughty.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 내려다봄",
+    "en": "she has stopped with her chin raised and her shoulders turned a little aside, looking down her nose at them",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_strike_full",
+   "use": "",
+   "posture": "kendo_strike",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "event": "tr_heir_likeness",
+   "time": "fluorescent",
+   "turn": "",
+   "ostyle": {
+    "material": "ribbed",
+    "acc": "bangles",
+    "pattern": "stripe"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "gt_tulle_corset",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "morning",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; a stage under a painted night sky of crystal stars; stepping lightly across the surface of the water as if it were solid ground; a beach club of white daybeds and parasols on the sand; a circus tent ring under a striped canopy — kneeling on one knee; an open-air flower market; a retro-futurist home of rounded chrome appliances and soft panels — seated on a chair; a sunny enclosed veranda with drying racks overhead — pins a freshly washed sheet to the line above her; a small open pavilion with upturned eaves perched on a sheer mountain cliff above a sea of clouds — holds a bound bundle of bamboo slips against her chest; a stage under a painted night sky of crystal stars — holds a microphone close to her lips; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake up beside her face; a Roman marble bath hall — shifts a bridge under one string of a guzheng zither to tune it; a kendo hall — stepping in for a kendo head strike",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   }
+  }
+ ]
+}

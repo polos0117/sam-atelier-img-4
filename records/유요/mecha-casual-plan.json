@@ -1,0 +1,432 @@
+{
+ "card": "유요",
+ "world": "mecha",
+ "seed": 2,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:violet_evergarden/cutout_dress · situ:undone · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../liuyou/usage-summary",
+ "read": {
+  "otherWorlds": {
+   "samguk": 0,
+   "fantasy": 0
+  },
+  "pending": {
+   "roots": [
+    "liuyou"
+   ],
+   "cuts": 2133
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "train_sleeper",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lounger_drink",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_harness_body",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "electric_blue",
+   "event": "tr_heir_portrait",
+   "time": "night",
+   "weather": "rain",
+   "light": "top",
+   "spot": "low_small",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "timid.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "움츠려 고개만 빼꼼",
+    "en": "she has shrunk back as far as she can, shoulders pulled in and only her head peeking toward it",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_launch_deck",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "mc_deck_walk",
+   "use": "phelmet_carry",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "natural",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "ev_tuxedo_jumpsuit",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_purple",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "wear": "belted",
+    "fit": "midi",
+    "acc": "wide_hat",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "camera_low",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__club_cutout",
+   "cosplay": {
+    "game": "violet_evergarden",
+    "character": "Gilbert Bougainvillea",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__club_cutout",
+     "design": "cosplay.cutout_dress.club_cutout",
+     "ko": "기하학 컷아웃 미니",
+     "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "dongtan",
+      "item": "club_cutout"
+     }
+    }
+   },
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "day_indoor",
+   "light": "low_warm",
+   "spot": "right_third",
+   "depth": "flat",
+   "turn": "left",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "timid.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 솟고 턱 묻음",
+    "en": "her shoulders have crept up toward her ears and her chin is tucked, making herself small among the crowd",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_cup",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "harness_tailoring",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mustard",
+   "time": "lamplight",
+   "hair": "side_tail",
+   "light": "top",
+   "spot": "right_third",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "material": "sequin",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "side_saddle",
+   "use": "cup_hold",
+   "posture": "ride_side",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "ankles_crossed",
+   "gaze": "camera",
+   "item": "cinema_date",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "noon",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; a stage under a painted night sky of crystal stars; stepping lightly across the surface of the water as if it were solid ground; a beach club of white daybeds and parasols on the sand; a circus tent ring under a striped canopy — kneeling on one knee; an open-air flower market; a retro-futurist home of rounded chrome appliances and soft panels — seated on a chair; a night-train sleeper compartment with a narrow berth — holds a book closed against her chest; the launch deck of a carrier ship of her world — carries a sleek pilot helmet with a tinted visor low at her side by its rim; an editorial photo studio with a seamless backdrop and dramatic lights — crouches low with a camera raised to her eye; an ice palace hall of carved crystal pillars — holds her keepsake at chest height; the stone stairway up to an old city gate tower — standing; a riverside cycle path with a parked bicycle — strums a small ukulele",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_gate_stairs",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_fisherman_knit",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "dusty_sage",
+   "event": "qt_snowflake_lashes",
+   "time": "golden",
+   "light": "back",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "uke_strum",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_windbreaker",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "choc_pink",
+   "situ": "undone",
+   "time": "dawn",
+   "hair": "twin_tails",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "material": "leather",
+    "acc": "cap_backward",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "maintenance_shed",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "toga_mini",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "encounter",
+   "time": "morning",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; a stage under a painted night sky of crystal stars; stepping lightly across the surface of the water as if it were solid ground; a beach club of white daybeds and parasols on the sand; a circus tent ring under a striped canopy — kneeling on one knee; an open-air flower market; a retro-futurist home of rounded chrome appliances and soft panels — seated on a chair; a night-train sleeper compartment with a narrow berth — holds a book closed against her chest; the launch deck of a carrier ship of her world — carries a sleek pilot helmet with a tinted visor low at her side by its rim; an editorial photo studio with a seamless backdrop and dramatic lights — crouches low with a camera raised to her eye; an ice palace hall of carved crystal pillars — holds her keepsake at chest height; the stone stairway up to an old city gate tower — standing; a riverside cycle path with a parked bicycle — strums a small ukulele",
+   "temper": {
+    "base": "haughty",
+    "second": "timid"
+   }
+  }
+ ]
+}

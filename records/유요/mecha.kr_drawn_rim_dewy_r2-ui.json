@@ -1,0 +1,131 @@
+{
+ "atelier": "samguk",
+ "card": "유요",
+ "faction": "qun",
+ "role": "lord",
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "violet",
+   "impression": "haughty",
+   "expr": "pensive",
+   "skin_tone": "honey_tan",
+   "age": "early_20s",
+   "eye_size": "large",
+   "eye_tilt": "level",
+   "mark": "mole_cheek",
+   "brows": "soft_round",
+   "nose": "pointed_tip",
+   "lips": "plush_pout",
+   "face_shape": "heart",
+   "eyes": "doe",
+   "eye_spacing": "close",
+   "cheeks": "high"
+  },
+  "silhouette": {
+   "body": "voluptuous",
+   "hair_color": "teal",
+   "hair": "long_straight",
+   "bangs": "choppy"
+  },
+  "sil": "scale_train",
+  "outfit_detail": [
+   "compact_pack",
+   "two_tier_skirt"
+  ],
+  "chest": "sideboob"
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "유요_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Liu Yao of the Romance of the Three Kingdoms, reimagined as an adult woman — the inspector who held Jiangdong until Sun Ce pushed her out.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a haughty, untouchable pride — a cool, superior gaze and a proud, straight-backed poise; light honey-beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin, high, prominent cheekbones; large eyes — large, round doe eyes with a soft lower lid, level outer eye corners, close-set eyes; soft rounded brows; a slim nose with a delicately pointed tip; soft, full lips; pale violet eyes; two tiny moles on one cheekbone.\nBody and hair: voluptuous, generously curved at bust, hips and thighs build; long straight hair with choppy uneven bangs; teal hair.\nLegend, carried in her design and bearing: dignified but outmatched, official robes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as a command-type mecha — crowned head unit with an antenna crest, cape-like binder wings, heavy chest plating with an emblem core, a flagship back unit. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: a long train of small overlapping scale plates trailing on the ground from the back of her waist, short in front — a trailing silhouette. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: a compact antenna back unit; a short two-tier plate skirt.\nColours: camellia pink, river silver-blue, ivory, black lacquer, copper trim and a touch of saffron yellow, with small accents of Han black and vermilion (the Han court). Faction frame: peony-pink and river silver-blue plating with ivory panels on a black-lacquer frame, ferry-crossing riverguard silhouette, Yangtze-ford wave motifs, soft pink glow lines.\nSignature item: a seal of office, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — side openings from the underarm, the side curve of her bust showing, no cleavage line, and bare upper thighs between the hip armor and thigh-high leg plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Free Zones — a lawless asteroid belt between the three powers: warlord fortresses carved into asteroids, wrecked starships drifting in the dark, a violet nebula, warning lights blinking.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her seal held loosely at her side, a cool, faint smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-11",
+ "variant": 2,
+ "record": "records/유요/mecha.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "유요",
+  "out": "world",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "유요|mecha": {}
+  },
+  "looks": {
+   "유요|mecha": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "유요|mecha": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "design": "ours",
+  "variant": "ours2",
+  "prompt_form": "en-prompt",
+  "prompt": "A full-body character image, vertical 2:3 (1024×1536): Liu Yao of the Romance of the Three Kingdoms, reimagined as an adult woman — the inspector who held Jiangdong until Sun Ce pushed her out.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a haughty, untouchable pride — a cool, superior gaze and a proud, straight-backed poise; light honey-beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin, high, prominent cheekbones; large eyes — large, round doe eyes with a soft lower lid, level outer eye corners, close-set eyes; soft rounded brows; a slim nose with a delicately pointed tip; soft, full lips; pale violet eyes; two tiny moles on one cheekbone.\nBody and hair: voluptuous, generously curved at bust, hips and thighs build; long straight hair with choppy uneven bangs; teal hair.\nLegend, carried in her design and bearing: dignified but outmatched, official robes.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as a command-type mecha — crowned head unit with an antenna crest, cape-like binder wings, heavy chest plating with an emblem core, a flagship back unit. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: a long train of small overlapping scale plates trailing on the ground from the back of her waist, short in front — a trailing silhouette. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: a compact antenna back unit; a short two-tier plate skirt.\nColours: camellia pink, river silver-blue, ivory, black lacquer, copper trim and a touch of saffron yellow, with small accents of Han black and vermilion (the Han court). Faction frame: peony-pink and river silver-blue plating with ivory panels on a black-lacquer frame, ferry-crossing riverguard silhouette, Yangtze-ford wave motifs, soft pink glow lines.\nSignature item: a seal of office, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — side openings from the underarm, the side curve of her bust showing, no cleavage line, and bare upper thighs between the hip armor and thigh-high leg plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Free Zones — a lawless asteroid belt between the three powers: warlord fortresses carved into asteroids, wrecked starships drifting in the dark, a violet nebula, warning lights blinking.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her seal held loosely at her side, a cool, faint smile.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "selection_number": 3,
+  "png_sha256": "8fe5f21c2a8766d0b1aa43ac902730e8ad194ad7bcdc43e6fba6c40bd6a5c2bf",
+  "prompt_sha256": "69aa8168d1ae944c77d7f4ea78c9a068452e5e3f67ad314a4e076ac338a904ee",
+  "webp": {
+   "quality": 90
+  },
+  "retries": []
+ },
+ "execution": "sam-liuyou-e86333b",
+ "imported": "2026-12-11",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "selection_pending"
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "8fe5f21c2a8766d0b1aa43ac902730e8ad194ad7bcdc43e6fba6c40bd6a5c2bf",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "세로 1024×1536, 성인 여성 한 명. 뚜렷한 여분 팔·다리 없음. 손가락 일부는 소품 또는 장갑에 가려져 확정하기 어려움.",
+   "일부 컷의 인물 크기가 지정된 4/5보다 크고 머리 수평·얼굴 정면 조건에서 기울어짐.",
+   "세부 얼굴과 의상 외곽이 지시문의 설계 차이보다 비슷하게 수렴한 컷이 있음.",
+   "노출을 이유로 재생성하지 않았고 생성 결과를 그대로 보존함.",
+   "사용자가 삼국시대 4·판타지 6·메카 3 선택. 선택 원본 보존."
+  ],
+  "cause": "생성 결과의 구도·자세와 지시문 사이 차이. 선택 대기."
+ },
+ "selected": 3,
+ "acceptance": "user_selection_4_6_3"
+}
