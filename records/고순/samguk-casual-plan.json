@@ -1,0 +1,434 @@
+{
+ "card": "고순",
+ "world": "samguk",
+ "seed": 967660839,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:fairy_tail/sporty · situ:undone · free:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../gosun-work/usage-summary",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "water_indoor_pool",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_zip_high",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "lavender",
+   "event": "float_drift",
+   "time": "dawn",
+   "weather": "fog",
+   "hair": "one_side",
+   "light": "dappled",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_jianghu_inn",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_tuxedo_jumpsuit",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_green",
+   "event": "tr_loyal_coat",
+   "time": "overcast",
+   "weather": "snow",
+   "light": "top",
+   "spot": "low_small",
+   "depth": "layered",
+   "turn": "",
+   "ostyle": {
+    "pattern": "gradient"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸은 그대로 살짝 끄덕",
+    "en": "she gives them a single slight nod without turning her body toward them, her shoulders loose",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stride_prop",
+   "use": "camera_carry",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "gc_sporty__running_set",
+   "cosplay": {
+    "game": "fairy_tail",
+    "character": "Mirajane Strauss",
+    "cut": "sporty",
+    "round": 2,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sporty__running_set",
+     "design": "cosplay.sporty.running_set",
+     "ko": "스포츠 브라 + 러닝 쇼츠",
+     "en": "a sports bra and tiny split running shorts with an open cropped track jacket",
+     "features": [
+      "act_run",
+      "allure",
+      "cleavage",
+      "collar",
+      "sportswear",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "active",
+      "item": "running_set"
+     }
+    }
+   },
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "undone",
+   "time": "lamplight",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "library_reading",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "phone_selfie",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_shirt_dress",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "fluorescent",
+   "ofreeFamily": "roleplay",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; a stage under a painted night sky of crystal stars; stepping lightly across the surface of the water as if it were solid ground; a beach club of white daybeds and parasols on the sand; a circus tent ring under a striped canopy — kneeling on one knee; an open-air flower market; a retro-futurist home of rounded chrome appliances and soft panels — seated on a chair; an indoor lap pool with lane ropes — dips a bubble wand with a little bottle of soap into its little bottle of soap; the upper floor of a busy roadside inn of the jianghu martial world — holds a cup at chest height; an editorial photo studio with a seamless backdrop and dramatic lights — carries a camera by its grip at her side; the stone stairway up to an old city gate tower — holds a silver flute resting against her shoulder; a self-service car wash bay — standing; a circus tent ring under a striped canopy — shakes a tambourine high above her head",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 5,
+   "era": "nation",
+   "place": "nation_lotus_lake",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "bowl_drink",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dt_knit_bodycon",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "weather",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; a stage under a painted night sky of crystal stars; stepping lightly across the surface of the water as if it were solid ground; a beach club of white daybeds and parasols on the sand; a circus tent ring under a striped canopy — kneeling on one knee; an open-air flower market; a retro-futurist home of rounded chrome appliances and soft panels — seated on a chair; an indoor lap pool with lane ropes — dips a bubble wand with a little bottle of soap into its little bottle of soap; the upper floor of a busy roadside inn of the jianghu martial world — holds a cup at chest height; an editorial photo studio with a seamless backdrop and dramatic lights — carries a camera by its grip at her side; the stone stairway up to an old city gate tower — holds a silver flute resting against her shoulder; a self-service car wash bay — standing; a circus tent ring under a striped canopy — shakes a tambourine high above her head",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_gate_stairs",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_teddy_coat",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mustard",
+   "event": "wear_coat_chin",
+   "time": "golden",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "wear": "belted",
+    "acc": "earrings",
+    "pattern": "houndstooth"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개만 돌림 · 몸은 비낀 채",
+    "en": "she turns only her head toward it, her body still angled away and her shoulders loose",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "car_wash",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "flower_chin",
+   "left": "flower_chin",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_bow_blouse",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "cherry",
+   "denier": "d60",
+   "time": "night",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "material": "linen",
+    "wear": "sleeves_up",
+    "acc": "pearls",
+    "pattern": "stripe"
+   },
+   "moment": "goggles_up",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "light_check",
+   "use": "tamb_shake",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "ed_pleat_column",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "midnight_navy",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "brocade",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

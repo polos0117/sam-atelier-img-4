@@ -1,0 +1,421 @@
+{
+ "card": "고순",
+ "world": "mecha",
+ "seed": 967660841,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "swimwear · nation · cosplay:lupin_the_third/street · situ:sweat · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../gosun-work/usage-summary",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_prop",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_mock",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "mushroom",
+   "event": "kite_tug",
+   "time": "night",
+   "hair": "down",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "layer": "sheer_robe",
+    "acc": "wide_hat",
+    "pattern": "stripe"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_orbit_cupola",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_glass_wave",
+   "use": "",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "slip_tights",
+   "expr": "mischievous",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "leaf",
+   "denier": "d60",
+   "event": "hide_behind.notebook",
+   "light": "low_warm",
+   "view": "glass_space",
+   "turn": "",
+   "ostyle": {
+    "fit": "tailored"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "cup_wrap",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_street__crop_wrap_skirt",
+   "cosplay": {
+    "game": "lupin_the_third",
+    "character": "Goemon Ishikawa",
+    "cut": "street",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_street__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "sweat",
+   "time": "lamplight",
+   "light": "top",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머 무심한 옆눈",
+    "en": "she gives the lens a cool sideways look over her shoulder, her face turned three-quarters away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_inkshop",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "wk_hood_knit",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "breakdown",
+   "time": "dawn",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; a stage under a painted night sky of crystal stars; stepping lightly across the surface of the water as if it were solid ground; a beach club of white daybeds and parasols on the sand; a circus tent ring under a striped canopy — kneeling on one knee; an open-air flower market; a retro-futurist home of rounded chrome appliances and soft panels — seated on a chair; a moonlit lotus pond with stepping stones and glowing fireflies — holds a red oil-paper umbrella open over her shoulder; a domed observation cupola of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a neon-lit game arcade — holds a cup in both hands; a kendo hall — stepping in for a kendo head strike; a chandelier ballroom at a masquerade — lifts a folding fan open to just below her eyes; an old brush-and-ink shop in a heritage quarter — carries a small storage box against her waist",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_strike_full",
+   "use": "",
+   "posture": "kendo_strike",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "event": "tr_drill_whistle",
+   "time": "fluorescent",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "material": "ribbed",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_boat",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "camera_carry",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "sw_hoodie_cargo",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "morning",
+   "ofreeRecent": "the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; a stage under a painted night sky of crystal stars; stepping lightly across the surface of the water as if it were solid ground; a beach club of white daybeds and parasols on the sand; a circus tent ring under a striped canopy — kneeling on one knee; an open-air flower market; a retro-futurist home of rounded chrome appliances and soft panels — seated on a chair; a moonlit lotus pond with stepping stones and glowing fireflies — holds a red oil-paper umbrella open over her shoulder; a domed observation cupola of an orbital station of her world — floating weightless in mid-air with nothing beneath her; a neon-lit game arcade — holds a cup in both hands; a kendo hall — stepping in for a kendo head strike; a chandelier ballroom at a masquerade — lifts a folding fan open to just below her eyes; an old brush-and-ink shop in a heritage quarter — carries a small storage box against her waist",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "fan_raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_velvet_wrap",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "cobalt_lemon",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "light": "top",
+   "turn": "right",
+   "ostyle": {
+    "layer": "cropped_jacket",
+    "acc": "choker",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_inkshop",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "box_carry",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "wk_knit_set",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "graphite",
+   "time": "forenoon",
+   "weather": "summer",
+   "spot": "right_third",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "wear": "layer_peek",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반듯 · 옷 주름 하나 없이",
+    "en": "she holds herself neat and straight, her shoulders squared and every fold of her clothes in place",
+    "expr": "serious"
+   }
+  }
+ ]
+}
