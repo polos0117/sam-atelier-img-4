@@ -1,0 +1,119 @@
+{
+  "atelier": "samguk",
+  "card": "육항",
+  "faction": "wu",
+  "role": "general",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "notes": {},
+  "look": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+  },
+  "design": {
+    "face": {
+      "eye_color": "ice_blue",
+      "impression": "elegant",
+      "expr": "calm",
+      "skin_tone": "olive",
+      "age": "early_20s",
+      "eye_size": "medium",
+      "eye_tilt": "up",
+      "mark": "gloss",
+      "brows": "feathered",
+      "nose": "small_button",
+      "lips": "soft_medium",
+      "face_shape": "v_line",
+      "eyes": "peach_blossom"
+    },
+    "silhouette": {
+      "body": "tall_curvy",
+      "hair_color": "smoky_lilac",
+      "hair": "asymmetric_bob",
+      "bangs": "swept_back"
+    }
+  },
+  "shot": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+  },
+  "file": "육항_samguk_kr_drawn_rim_dewy_r2_f.webp",
+  "prompt": "A full-body character image, vertical 2:3 (1024×1536): Lu Kang of the Romance of the Three Kingdoms, reimagined as an adult woman — Lu Xun's child, the last pillar of Wu.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: an elegant, refined presence; olive skin; sharp V-line face with a slim, pointed chin; peach-blossom eyes with a soft, curved lower lid, outer eye corners lifted; soft feathered brows; a small button nose with a rounded tip; soft medium lips; ice-blue eyes; glossy nude lips.\nBody and hair: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist build; an asymmetric bob, longer on one side with hair swept back off the forehead; smoky lilac-gray hair.\nLegend, carried in her design and bearing: noble restraint and honor, a friendly rivalry with the enemy general Yang Hu.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Three Kingdoms war general's armor — lamellar scale armor laced over a silk battle robe, beast-head shoulder guards, a plumed helmet or a war headband, a long war cape, her weapon at hand. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: light armor pieces over a fitted silk martial dress, long silk sashes and a light skirt flowing from the waist and shoulders — a light, dancing silhouette. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: scarlet, river teal, black lacquer, blackened steel trim and a touch of pearl white.\nSignature item: a white-feathered fan. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Eastern Wu along the Yangtze, around 200–280 AD: the river capital Jianye, great war junks with crimson sails, river fortresses, southern rain and lotus marshes, the fire ships of the Red Cliffs.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her fan held upright at waist height in front of her, a calm, composed look.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 吳 or 陸, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-13",
+  "record": "records/육항/samguk.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "육항",
+    "out": "world",
+    "world": "samguk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {
+      "육항|samguk": {}
+    },
+    "looks": {
+      "육항|samguk": {
+        "params": {},
+        "faceDesignOn": true,
+        "silhouetteOn": true,
+        "exposure": "bold"
+      }
+    },
+    "shots": {
+      "육항|samguk": {
+        "scene": "",
+        "time": "",
+        "pose": "",
+        "expr": "",
+        "frame": ""
+      }
+    },
+    "walked": {},
+    "casualN": 1,
+    "scenes": {}
+  },
+  "execution": "sam-lukang-8eb401f",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/generations",
+    "variant": "ours1",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "c8d69d16e45e66f9492ff5850f62354978aad2efcf9e6f1c7d62b34ee5d63651",
+    "prompt_sha256": "73b8f6106dd7b98e29f76d257f537defa686a9d38d8ea35293b99c62f9b7bf42",
+    "prompt_form": "en-prompt",
+    "free_prompt": null,
+    "webp": {
+      "quality": 90,
+      "method": 6
+    }
+  },
+  "qa": {
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "성인 여성 한 명, 머리와 양발이 화면 안에 있음",
+      "양팔과 두 손이 부채 앞에서 이어짐",
+      "백우선 형태와 세계별 배경 확인",
+      "1안 단발 지시와 달리 올림머리처럼 표현됨"
+    ],
+    "exposure": "match",
+    "note": "노출 검열을 이유로 재생성하지 않음",
+    "reviewer": "sam-lukang-8eb401f",
+    "image_sha256": "c8d69d16e45e66f9492ff5850f62354978aad2efcf9e6f1c7d62b34ee5d63651"
+  },
+  "imported": "2026-12-13",
+  "acceptance": "user selection 1 1 4; completion, commit and normal main update authorized",
+  "review": {
+    "reviewed": true,
+    "by": "user",
+    "result": "selected",
+    "selection_number": 1
+  }
+}

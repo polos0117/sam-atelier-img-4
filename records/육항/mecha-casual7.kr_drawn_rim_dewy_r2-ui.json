@@ -1,0 +1,170 @@
+{
+  "atelier": "samguk",
+  "card": "육항",
+  "faction": "wu",
+  "slot": "casual7",
+  "treeV": 2,
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "ref": "육항_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "material": "corduroy",
+      "layer": "vest",
+      "acc": "baseball_cap",
+      "pattern": "check"
+    },
+    "era": "now",
+    "place": "balloon_basket",
+    "ofam": "outdoor",
+    "item": "od_hiking_dress",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "side",
+    "head": "tilt",
+    "camera": "low",
+    "right": "prop",
+    "left": "out",
+    "use": "sig_raise",
+    "kind": "raise",
+    "legs": "",
+    "gaze": "at_prop",
+    "turn": "left",
+    "time": "forenoon",
+    "light": "dappled",
+    "color": "block",
+    "shade": "block_mustard",
+    "expr": "pensive",
+    "preset": "light_check",
+    "prop": "0",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "calm",
+      "second": "frugal"
+    },
+    "reaction": {
+      "id": "frugal.stranger.2",
+      "sit": "stranger",
+      "lead": "second",
+      "gap": false,
+      "ko": "수수하게 · 바라는 것 없음",
+      "en": "she keeps herself small and plain, her shoulders neat, her eyes passing over the crowd without wanting anything",
+      "expr": "pensive"
+    }
+  },
+  "file": "육항_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+  "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Lu Kang of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — noble restraint and honor, a friendly rivalry with the enemy general Yang Hu — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep madder red, river teal, black lacquer, dark iron trim and a touch of lapis blue). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nERA: the present-day real world — today's clothing, hair, devices and interiors; an ordinary woman of today, nothing of her legend in her clothes.\n\nSCENE (chosen):\nPlace: the wicker basket of a hot-air balloon drifting at sunrise, the rim at her waist, the bright envelope above and valleys far below\nTime of day: late morning — clear fresh daylight, soft short shadows; fresh low sunlight, long cool shadows.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a quick-dry sleeveless hiking dress with a webbing belt and trail sandals — colour-blocked in mustard, rust and cream with a subtle tonal check, bold separate panels of each; every colour reads clearly at first glance; styled with soft fine-wale corduroy, a fitted vest buttoned over it and a soft baseball cap\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body in side profile, facing the right of the frame, so her own right side is toward the camera; head tilted slightly; camera slightly below, looking up at her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame — her far arm, on the side away from the camera.\nPROP: with her own right hand she holds a white-feathered fan up beside her face; it is all she holds.\nSIGNATURE ITEM SHAPE: it is one whole object drawn once: a long weapon (spear, glaive, halberd, staff, bow) keeps a single straight, unbroken shaft from butt to head with exactly one head or blade, held in front of or beside her body — never passing behind her head or shoulders, never broken, bent, split in two by her body or arm, or duplicated; if the frame cuts it, it leaves the frame as one straight line.\nREACTION: she keeps herself small and plain, her shoulders neat, her eyes passing over the crowd without wanting anything. Her face shape and features stay exactly as in the attached image.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: long-legged and curvy — a compact torso over very long legs, a full bust and rounded hips — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-13",
+  "record": "records/육항/mecha-casual7.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "육항",
+    "out": "casual",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 7,
+    "scenes": {
+      "육항": {
+        "era": "now",
+        "place": "balloon_basket",
+        "ofam": "outdoor",
+        "treeV": 2,
+        "prop": "0",
+        "preset": "light_check",
+        "use": "sig_raise",
+        "kind": "raise",
+        "posture": "stand",
+        "support": "none",
+        "frame": "chest_up",
+        "body": "side",
+        "head": "tilt",
+        "camera": "low",
+        "right": "prop",
+        "left": "out",
+        "legs": "",
+        "gaze": "at_prop",
+        "item": "od_hiking_dress",
+        "expr": "pensive",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "block",
+        "shade": "block_mustard",
+        "time": "forenoon",
+        "light": "dappled",
+        "turn": "left",
+        "ostyle": {
+          "material": "corduroy",
+          "layer": "vest",
+          "acc": "baseball_cap",
+          "pattern": "check"
+        },
+        "temper": {
+          "base": "calm",
+          "second": "frugal"
+        },
+        "reaction": {
+          "id": "frugal.stranger.2",
+          "sit": "stranger",
+          "lead": "second",
+          "gap": false,
+          "ko": "수수하게 · 바라는 것 없음",
+          "en": "she keeps herself small and plain, her shoulders neat, her eyes passing over the crowd without wanting anything",
+          "expr": "pensive"
+        }
+      }
+    }
+  },
+  "execution": "sam-lukang-8eb401f",
+  "imported": "2026-12-13",
+  "acceptance": "user selection 1 1 4; completion, commit and normal main update authorized",
+  "review": {
+    "reviewed": false,
+    "by": "user",
+    "result": "pending"
+  },
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "endpoint": "images/edits",
+    "ref_sha256": "91c3434b76fbb8f8f8d16a9bf27cae7d277b9e04c1fa9f9cca10bc1301bea00f",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "3e8fd0284dfc1d8e4245522fe159c9287d4c719490dc6ff38c524ddb354788e9",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "retries": [],
+    "prompt_form": "gpt-structured",
+    "prompt_sha256": "2e0325073ce2fd92461cfa789a3442e187e82ec05a0452248bc8e781b505af2f"
+  },
+  "qa": {
+    "reviewer": "sam-lukang-8eb401f",
+    "image_sha256": "3e8fd0284dfc1d8e4245522fe159c9287d4c719490dc6ff38c524ddb354788e9",
+    "passed": false,
+    "anatomy": "ok",
+    "exposure": "match",
+    "observations": [
+      "열기구 안에서 백우선을 얼굴 옆에 들어 빛에 보는 행동. 하이킹 원피스가 조각배색 조끼 재단처럼 표현됨.",
+      "추가되거나 끊어진 주인공 팔다리 없음. 원본과 지정 화면비 확인."
+    ],
+    "cause": "계획의 의상·프레이밍·세계 배경·보조 인물 조건과 출력 차이",
+    "regeneration": false
+  }
+}

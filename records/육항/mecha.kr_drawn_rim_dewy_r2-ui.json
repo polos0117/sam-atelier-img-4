@@ -1,0 +1,129 @@
+{
+  "atelier": "samguk",
+  "card": "육항",
+  "faction": "wu",
+  "role": "general",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "notes": {},
+  "look": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+  },
+  "design": {
+    "face": {
+      "eye_color": "indigo",
+      "impression": "sharp",
+      "expr": "calm",
+      "skin_tone": "warm_beige",
+      "age": "early_20s",
+      "eye_size": "large",
+      "eye_tilt": "down",
+      "mark": "dark_lip",
+      "brows": "angled_sharp",
+      "nose": "upturned",
+      "lips": "small_bow",
+      "face_shape": "heart",
+      "eyes": "round_large",
+      "eye_spacing": "close",
+      "cheeks": "high"
+    },
+    "silhouette": {
+      "body": "long_legged_curvy",
+      "hair_color": "amethyst",
+      "hair": "voluminous",
+      "bangs": "choppy",
+      "hair_length": "mid_back"
+    },
+    "sil": "shield_arms",
+    "outfit_detail": [
+      "hex_vambraces",
+      "collar_core"
+    ],
+    "chest": "underboob"
+  },
+  "shot": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+  },
+  "file": "육항_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "prompt": "A full-body character image, vertical 2:3 (1024×1536): Lu Kang of the Romance of the Three Kingdoms, reimagined as an adult woman — Lu Xun's child, the last pillar of Wu.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: early twenties — an adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a sharp, striking, intense look; warm beige skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin, high, prominent cheekbones; large eyes — round, open eyes, outer eye corners turned down, close-set eyes; sharply angled brows with a high peak; a small nose with an upturned tip; small bow-shaped lips with a defined cupid's bow; deep indigo-blue eyes; dark berry lipstick.\nBody and hair: long-legged and curvy — a compact torso over very long legs, a full bust and rounded hips build; voluminous hair, falling to mid-back with choppy uneven bangs; bright amethyst-purple hair.\nLegend, carried in her design and bearing: noble restraint and honor, a friendly rivalry with the enemy general Yang Hu.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as an assault-type mecha frame — heavy armor plates, thruster packs, reinforced limbs, her weapon rebuilt as a large mecha armament. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: two huge shield plates, each as tall as her torso, mounted on both forearms over medium body armor — the paired shields make the shape. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: hexagon-patterned vambraces; a glowing core below the throat.\nColours: deep madder red, river teal, black lacquer, dark iron trim and a touch of lapis blue. Faction frame: crimson and black lacquer plating with gold edges, streamlined naval hull shapes and fin binders, hydrojet thrusters, flame-orange glow lines.\nSignature item: a white-feathered fan, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — an underbust opening, the lower curve of her bust showing below the plate edge, no cleavage line, and bare upper thighs between the hip armor and thigh-high leg plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Wu carrier fleet in orbit above an ocean world: crimson starships and carriers, a glowing nebula, the planet's blue oceans and storm clouds below, neon running lights on the hulls.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her fan held upright at waist height in front of her, a calm, composed look.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-13",
+  "variant": 2,
+  "record": "records/육항/mecha.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "육항",
+    "out": "world",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {
+      "육항|mecha": {}
+    },
+    "looks": {
+      "육항|mecha": {
+        "params": {},
+        "faceDesignOn": true,
+        "silhouetteOn": true,
+        "exposure": "bold"
+      }
+    },
+    "shots": {
+      "육항|mecha": {
+        "scene": "",
+        "time": "",
+        "pose": "",
+        "expr": "",
+        "frame": ""
+      }
+    },
+    "walked": {},
+    "casualN": 1,
+    "scenes": {}
+  },
+  "execution": "sam-lukang-8eb401f",
+  "generation": {
+    "tool": "image_gen",
+    "endpoint": "images/generations",
+    "variant": "ours2",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "d98330c82153365406a62b1520c754cd92e2731e1ea2d0280b9808b021defb3a",
+    "prompt_sha256": "3c715e0118dab861f51dff3145e673d257f4ceb9118b61954946cd8717180480",
+    "prompt_form": "en-prompt",
+    "free_prompt": null,
+    "webp": {
+      "quality": 90,
+      "method": 6
+    }
+  },
+  "qa": {
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "성인 여성 한 명, 머리와 양발이 화면 안에 있음",
+      "양팔과 두 손이 부채 앞에서 이어짐",
+      "백우선 형태와 세계별 배경 확인",
+      "가슴 개방 위치가 지정된 깊은 가슴 창보다 하부 개방에 가까움"
+    ],
+    "exposure": "match",
+    "note": "노출 검열을 이유로 재생성하지 않음",
+    "reviewer": "sam-lukang-8eb401f",
+    "image_sha256": "d98330c82153365406a62b1520c754cd92e2731e1ea2d0280b9808b021defb3a"
+  },
+  "imported": "2026-12-13",
+  "acceptance": "user selection 1 1 4; completion, commit and normal main update authorized",
+  "review": {
+    "reviewed": true,
+    "by": "user",
+    "result": "selected",
+    "selection_number": 4
+  }
+}
