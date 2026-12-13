@@ -90,10 +90,11 @@
    "method": 6
   },
   "prompt_form": "en-prompt",
-  "prompt_sha256": "7a439a961dcd7ae5a60504d1108db9c9b2f7d04662ca77817989ef9ca08a1404"
+  "prompt_sha256": "7a439a961dcd7ae5a60504d1108db9c9b2f7d04662ca77817989ef9ca08a1404",
+  "design": "ours"
  },
  "execution": "sam-huangyueying-380a7",
- "imported": "2026-12-14",
+ "imported": "2026-12-13",
  "qa": {
   "reviewer": "Codex",
   "passed": false,
