@@ -1,0 +1,422 @@
+{
+ "card": "황월영",
+ "world": "fantasy",
+ "seed": 168399524,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:sword_art_online/cutout_dress · situ:wind · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-cache/sam-atelier-img/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "paraglider_sky",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_fly",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_lifeguard_event_sculpt",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "r_strategist_umbrella",
+   "time": "forenoon",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_moon_glade",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ba_hammam_set",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "taupe",
+   "event": "fam_ba_turban_slip",
+   "time": "night",
+   "hair": "tucked",
+   "light": "side",
+   "spot": "left_third",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "wear": "wrap_side",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "curious.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 바짝 · 목 쭉",
+    "en": "she has dropped her head right down to see what went wrong, her shoulders hunched in and her neck craned",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "gc_cutout_dress__cutout_mini",
+   "cosplay": {
+    "game": "sword_art_online",
+    "character": "Leafa",
+    "cut": "cutout_dress",
+    "round": 2,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__cutout_mini",
+     "design": "evening.cutout_mini",
+     "ko": "컷아웃 미니",
+     "en": "a cut-out mini dress",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cutout_mini"
+     }
+    }
+   },
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "wind",
+   "time": "night",
+   "weather": "night_snow",
+   "light": "side",
+   "depth": "deep",
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "clumsy.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "돌다가 손에서 미끄러짐",
+    "en": "something small is slipping out of her right hand as she turns, her eyes going wide",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_wall",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_mohair",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "gingham",
+   "denier": "d40",
+   "event": "goldfish_scoop",
+   "spot": "right_third",
+   "depth": "flat",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "curious.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 쭉 내밀어 구경",
+    "en": "she leans her upper body far out over the edge for a better look, her neck craned",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 5,
+   "era": "nation",
+   "place": "nation_platform",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ww_coverall",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "festival",
+   "time": "dusk",
+   "ofreeRecent": "a Han-era workshop beside a smithy — holds her keepsake in both hands in front of her; a circus tent ring under a striped canopy — plays a violin and its bow; a futuristic spa of white curves and soft light — standing; a traditional archery ground beside a temple wall — standing and leaning her upper body forward toward the camera from the hips; the open deck of a wooden sightseeing boat on the Yangtze — standing; a surf beach of clean rolling waves under a bright sky — standing in tree pose on a yoga mat; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the upper floor of a busy roadside inn of the jianghu martial world — standing at a waist-high railing or sill; high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — kneeling upright on a soft surface; a stage under a painted night sky of crystal stars — sitting on the ground; the top of a restored ancient city wall — standing at a waist-high railing or sill; an old stone chapel lit by candles — holds her keepsake up beside her face; the open side door of a camper van parked by a lake at night — standing",
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "balloon_basket",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_harness_shirt",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era workshop beside a smithy — holds her keepsake in both hands in front of her; a circus tent ring under a striped canopy — plays a violin and its bow; a futuristic spa of white curves and soft light — standing; a traditional archery ground beside a temple wall — standing and leaning her upper body forward toward the camera from the hips; the open deck of a wooden sightseeing boat on the Yangtze — standing; a surf beach of clean rolling waves under a bright sky — standing in tree pose on a yoga mat; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the upper floor of a busy roadside inn of the jianghu martial world — standing at a waist-high railing or sill; high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — kneeling upright on a soft surface; a stage under a painted night sky of crystal stars — sitting on the ground; the top of a restored ancient city wall — standing at a waist-high railing or sill; an old stone chapel lit by candles — holds her keepsake up beside her face; the open side door of a camper van parked by a lake at night — standing",
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "light_check",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "rs_tiered_maxi",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "rust",
+   "time": "golden",
+   "light": "two_tone",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "camper_van",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_track_jacket",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "black_cobalt",
+   "time": "neon",
+   "hair": "down",
+   "light": "side",
+   "turn": "front",
+   "ostyle": {
+    "acc": "cap_backward",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "curious.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 속을 들여다보듯",
+    "en": "she peers into the lens with her head cocked and her eyes wide, as if trying to see inside it",
+    "expr": "curious"
+   }
+  }
+ ]
+}

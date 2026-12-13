@@ -1,0 +1,120 @@
+{
+ "atelier": "samguk",
+ "card": "황월영",
+ "faction": "shu",
+ "role": "strategist",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "navy",
+   "impression": "melancholic",
+   "expr": "curious",
+   "skin_tone": "honey_tan",
+   "age": "nineteen",
+   "eye_size": "large",
+   "eye_tilt": "level",
+   "mark": "gloss",
+   "brows": "faint",
+   "nose": "pointed_tip",
+   "lips": "heart_full",
+   "face_shape": "round",
+   "eyes": "hooded"
+  },
+  "silhouette": {
+   "body": "curvy",
+   "hair_color": "blue_black",
+   "hair": "half_up_buns",
+   "bangs": "parted"
+  },
+  "sil": "loose_open_robe",
+  "outfit_detail": [
+   "tassel_knots",
+   "shawl_loop"
+  ],
+  "chest": "underboob"
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "황월영_samguk_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Huang Yueying of the Romance of the Three Kingdoms, reimagined as an adult woman — the brilliant inventor, rumored plain-looking yet equal in genius to Zhuge Liang.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: nineteen years old adult — a fresh, youthful adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a quiet melancholy; light honey-beige skin; softly rounded adult face with gentle cheekbones and a defined chin; large eyes — hooded eyes with heavy upper lids, level outer eye corners; faint, pale brows; a slim nose with a delicately pointed tip; full, plush heart-shaped lips; navy-blue eyes; glossy nude lips.\nBody and hair: curvy build; long hair worn down with two small half-up buns with center-parted bangs framing the face; blue-black hair with a cold indigo sheen.\nLegend, carried in her design and bearing: wooden gears and lever contraptions, ink-stained fingers, yellow hair and tanned skin of the legend, endless curiosity.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: a strategist's scholar robes — flowing layered silk robes with wide sleeves, a scholar's guan cap or silk ribbon, a feather fan or bound bamboo scrolls, a jade pendant. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a very loose open outer robe hanging unbelted over a fitted inner dress, with huge sleeves and a hem pooling on the ground — a careless, drifting silhouette. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: silk tassel knots at both shoulders; a sheer scarf looped behind her.\nColours: jade green, earthen brown, white jade, polished gold trim and a touch of amethyst.\nSignature item: a wooden gear-and-lever contraption. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the top cut short at the underbust, the soft lower curve of her bust showing beneath its edge, no cleavage line, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: Shu Han in the Sichuan basin, around 208–263 AD: the city of Chengdu, cliffside plank roads over gorges, mist-wrapped mountains and bamboo forests, peach orchards, green-and-gold banners.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her signature item held up at chest height, eyes bright with interest.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — a banner, seal or emblem may carry the single character 蜀 or 黃, and her weapon or armour a short engraved inscription of a few Chinese characters. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-13",
+ "variant": 2,
+ "record": "records/황월영/samguk.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "황월영",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "황월영|samguk": {}
+  },
+  "looks": {
+   "황월영|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "황월영|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "ours2",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "7286ebd67d6cfacdab7a0281426fe7b414e698b5e8d2f060a43f233957fa39a7",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "e0361fac2538bd88171a5e70d3332a413e43c828137d03ce519e1da4b9fd3fef"
+ },
+ "execution": "sam-huangyueying-380a7",
+ "imported": "2026-12-14",
+ "qa": {
+  "reviewer": "Codex",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "사용자가 선택한 세계컷 원본 보존. 전신과 두 팔·다리 연결 확인.",
+   "발명 장비를 두 손에 든 모습 확인."
+  ]
+ },
+ "acceptance": "User selected 4 1 4; authorized publication",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}
