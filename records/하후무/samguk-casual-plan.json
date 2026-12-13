@@ -1,0 +1,430 @@
+{
+ "card": "하후무",
+ "world": "samguk",
+ "seed": 126778288,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:one_punch_man/cutout_dress · situ:wind · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-20261213/shard-1,/workspace/shared-git/sam-usage-20261213/shard-2,/workspace/shared-git/sam-usage-20261213/shard-3,/workspace/shared-git/sam-usage-20261213/shard-4",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "kayak_river",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "boat_far",
+   "use": "",
+   "posture": "sit_boat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_boudoir_knicker",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "choc_pink",
+   "event": "g_xiahoumao_maze",
+   "time": "neon",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bamboo_tops",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_hair",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dt_knit_bodycon",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "pine",
+   "denier": "d80",
+   "time": "noon",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "layer": "cropped_jacket",
+    "pattern": "plain"
+   },
+   "moment": "cranes",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "arm_heart_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__pt_cutout_mini",
+   "cosplay": {
+    "game": "one_punch_man",
+    "character": "Saitama",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__pt_cutout_mini",
+     "design": "party.pt_cutout_mini",
+     "ko": "사이드 컷아웃 미니",
+     "en": "a fitted mini dress with small side cutouts and pointed heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_cutout_mini"
+     }
+    }
+   },
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "lantern_release",
+   "time": "night",
+   "weather": "night_snow",
+   "hair": "down",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "haughty.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆에서 턱 들고 어깨 돌림",
+    "en": "she watches from the side with her chin raised and her shoulders turned away from it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_redcliff",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cs_sorceress_robe_tailored",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "situ": "wind",
+   "time": "dusk",
+   "hair": "messy_bun",
+   "turn": "front",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "haughty.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "pet_dog_walk",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "cap_brim",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_bomber_mini",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeRecent": "a Han-era workshop beside a smithy — seated sideways on a stool or bench; the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; A bright indoor autumn harvest fair — Insisting she can build the tallest cake tower; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake up beside her face; A private modern dressing room with a circular swivel stool and cool white overhead lights — She spins the stool to face the mirror with a deliberately grand flourish; a stage under a painted night sky of crystal stars — standing; the still surface of a wide lotus lake in morning mist — stepping lightly across the surface of the water as if it were solid ground; a calm green river between wooded banks — seated low in the small boat; high above a dense bamboo forest — standing; the riverside park at the Red Cliffs on the Yangtze — lying on her front; a neighbourhood grocery or convenience store with bright aisles — holds her keepsake at chest height; a circus tent ring under a striped canopy — standing",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "street_grocery",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "sw_puffer_crop",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "tangerine",
+   "time": "fluorescent",
+   "light": "top",
+   "spot": "left_third",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "가슴 펴고 턱 · 어깨 움찔",
+    "en": "she puffs out her chest with her chin high, while her shoulders give a nervous little hitch",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 7,
+   "era": "heritage",
+   "place": "heritage_changban",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_camp_set",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "rush",
+   "time": "dawn",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era workshop beside a smithy — seated sideways on a stool or bench; the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; A bright indoor autumn harvest fair — Insisting she can build the tallest cake tower; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake up beside her face; A private modern dressing room with a circular swivel stool and cool white overhead lights — She spins the stool to face the mirror with a deliberately grand flourish; a stage under a painted night sky of crystal stars — standing; the still surface of a wide lotus lake in morning mist — stepping lightly across the surface of the water as if it were solid ground; a calm green river between wooded banks — seated low in the small boat; high above a dense bamboo forest — standing; the riverside park at the Red Cliffs on the Yangtze — lying on her front; a neighbourhood grocery or convenience store with bright aisles — holds her keepsake at chest height; a circus tent ring under a striped canopy — standing",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "pt_sideboob_halter",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "camel_burgundy",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "material": "crushed_velvet",
+    "fit": "bodycon",
+    "acc": "choker",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  }
+ ]
+}

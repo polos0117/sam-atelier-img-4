@@ -1,0 +1,430 @@
+{
+ "card": "하후무",
+ "world": "mecha",
+ "seed": 126778290,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "lingerie · nation · cosplay:one_piece/winter · situ:tie_loose · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-20261213/shard-1,/workspace/shared-git/sam-usage-20261213/shard-2,/workspace/shared-git/sam-usage-20261213/shard-3,/workspace/shared-git/sam-usage-20261213/shard-4",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "home_balcony",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "lg_boudoir_marabou",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "indigo",
+   "time": "dawn",
+   "light": "dappled",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "haughty.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꼬리로 렌즈 · 눈썹 아치",
+    "en": "she glances at the lens from the corner of her eye with one eyebrow arched, as if it had to earn her attention",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_pilot_locker",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_3q_high",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_waffle_set",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "green_ivory",
+   "denier": "d80",
+   "event": "paint_smear",
+   "time": "day_indoor",
+   "hair": "one_side",
+   "light": "top",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_lookback",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_winter__fur_coat_mini",
+   "cosplay": {
+    "game": "one_piece",
+    "character": "Nefertari Vivi",
+    "cut": "winter",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_winter__fur_coat_mini",
+     "design": "everyday.fur_coat_mini",
+     "ko": "퍼 코트 + 미니 원피스",
+     "en": "a short faux-fur coat open over a fitted mini dress",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "fur_coat_mini"
+     }
+    }
+   },
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "tr_heir_likeness",
+   "time": "lamplight",
+   "depth": "flat",
+   "view": "foreground",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "nation",
+   "place": "nation_laundry",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "sw_sculpt_panel",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era workshop beside a smithy — seated sideways on a stool or bench; the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; A bright indoor autumn harvest fair — Insisting she can build the tallest cake tower; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake up beside her face; A private modern dressing room with a circular swivel stool and cool white overhead lights — She spins the stool to face the mirror with a deliberately grand flourish; a stage under a painted night sky of crystal stars — standing; the still surface of a wide lotus lake in morning mist — stepping lightly across the surface of the water as if it were solid ground; a small balcony with potted plants — kneeling upright on a soft surface; a pilot ready room — seated on a chair; an editorial photo studio with a seamless backdrop and dramatic lights — kneeling on the ground; an old Chengdu teahouse with bamboo chairs — holds her keepsake up beside her face; the grand staircase of an old castle — standing; the serving window of a bright food truck at an evening street market — standing",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_teahouse",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "light_check",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "ww_coverall",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "powder_pink",
+   "time": "noon",
+   "weather": "spring",
+   "hair": "twin_tails",
+   "light": "two_tone",
+   "turn": "left",
+   "ostyle": {
+    "acc": "newsboy_cap",
+    "pattern": "plain"
+   },
+   "moment": "crumb_lip",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_wuzhang",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "backrest_both",
+   "left": "backrest_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_sideboob_halter",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "work_moment",
+   "time": "dusk",
+   "ofreeRecent": "a Han-era workshop beside a smithy — seated sideways on a stool or bench; the deck of a tall wooden sailing ship at sea — standing with her back gently arched and her weight shifted onto one hip; a sunny concrete skate park of smooth bowls and ramps — standing and leaning her upper body forward toward the camera from the hips; A bright indoor autumn harvest fair — Insisting she can build the tallest cake tower; the open deck of a wooden sightseeing boat on the Yangtze — holds her keepsake up beside her face; A private modern dressing room with a circular swivel stool and cool white overhead lights — She spins the stool to face the mirror with a deliberately grand flourish; a stage under a painted night sky of crystal stars — standing; the still surface of a wide lotus lake in morning mist — stepping lightly across the surface of the water as if it were solid ground; a small balcony with potted plants — kneeling upright on a soft surface; a pilot ready room — seated on a chair; an editorial photo studio with a seamless backdrop and dramatic lights — kneeling on the ground; an old Chengdu teahouse with bamboo chairs — holds her keepsake up beside her face; the grand staircase of an old castle — standing; the serving window of a bright food truck at an evening street market — standing",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_castle",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "ed_cape_suit",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "navy_yellow",
+   "situ": "tie_loose",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "depth": "deep",
+   "ostyle": {
+    "material": "sheer_layer",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "haughty.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 돌리고 머리 넘김",
+    "en": "she has turned her shoulder to the people around her, chin lifted high, her right hand flicking her hair back over her shoulder",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "food_truck",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_bomber_mini",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_purple",
+   "denier": "d60",
+   "time": "forenoon",
+   "weather": "autumn",
+   "light": "back",
+   "turn": "front",
+   "ostyle": {
+    "wear": "layer_peek",
+    "pattern": "plain"
+   },
+   "moment": "leaf_hair",
+   "temper": {
+    "base": "haughty",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "haughty.camera.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 손등 브이 · 새끼손가락",
+    "en": "she lifts her chin and turns her face a little aside; her right hand shows a small V sign at shoulder height with the back of the hand to the camera, two fingers clearly up, little finger lifted",
+    "expr": "cold_smile"
+   }
+  }
+ ]
+}
