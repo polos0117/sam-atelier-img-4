@@ -1,0 +1,420 @@
+{
+ "card": "사마염",
+ "world": "samguk",
+ "seed": 552513,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:fairy_tail/latex · situ:wind · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-cache/sam-atelier-img/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sports_range",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_idol_stage_sculpt",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "sunflower",
+   "event": "r_lord_cheer",
+   "time": "forenoon",
+   "hair": "side_tail",
+   "depth": "flat",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_sect_gate",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cat_paws_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cat_paws",
+   "left": "cat_paws",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cinema_date",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_blue",
+   "denier": "d60",
+   "hair": "tied",
+   "light": "side",
+   "turn": "right",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_lookback",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_latex__halter_catsuit",
+   "cosplay": {
+    "game": "fairy_tail",
+    "character": "Ultear Milkovich",
+    "cut": "latex",
+    "round": 2,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_latex__halter_catsuit",
+     "design": "cosplay.latex.halter_catsuit",
+     "ko": "홀터 라텍스 캣수트",
+     "en": "a glossy latex halter catsuit with bare shoulders and an open back",
+     "features": [
+      "allure",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "snowball_ambush",
+   "time": "night",
+   "hair": "braid",
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 우쭐한 웃음",
+    "en": "she wears a superior little smirk with her chin raised, as if the joke were beneath her",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_wall",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "od_convertible",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "golden",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era workshop beside a smithy — holds her keepsake in both hands in front of her; a circus tent ring under a striped canopy — plays a violin and its bow; a futuristic spa of white curves and soft light — standing; a traditional archery ground beside a temple wall — standing and leaning her upper body forward toward the camera from the hips; the open deck of a wooden sightseeing boat on the Yangtze — standing; a surf beach of clean rolling waves under a bright sky — standing in tree pose on a yoga mat; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the upper floor of a busy roadside inn of the jianghu martial world — standing at a waist-high railing or sill; an archery range of targets on a green field — standing at a waist-high railing or sill; long mossy stone steps climbing to the carved gate of a mountain sect — standing; a stage under a painted night sky of crystal stars — sitting on the ground; the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill; a bath-house changing room of wooden lockers — holds her keepsake in both hands in front of her; an old brush-and-ink shop in a heritage quarter — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "sc_mod",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "oat_emerald",
+   "situ": "wind",
+   "time": "noon",
+   "weather": "summer",
+   "hair": "tucked",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "ostyle": {
+    "material": "washed_denim",
+    "acc": "beret",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 돌리고 머리 넘김",
+    "en": "she has turned her shoulder to the people around her, chin lifted high, her right hand flicking her hair back over her shoulder",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "bath_changing",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stand_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "sarong_set",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "lavender",
+   "time": "fluorescent",
+   "hair": "wet",
+   "light": "top",
+   "spot": "left_third",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "sheer_layer",
+    "wear": "wrap_side",
+    "fit": "high_waist",
+    "acc": "sunglasses_on_head",
+    "pattern": "stripe"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "era": "nation",
+   "place": "nation_balcony",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_lookback",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "feet_up",
+   "gaze": "camera",
+   "item": "ww_chore_jacket",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "challenge",
+   "time": "overcast",
+   "ofreeRecent": "a Han-era workshop beside a smithy — holds her keepsake in both hands in front of her; a circus tent ring under a striped canopy — plays a violin and its bow; a futuristic spa of white curves and soft light — standing; a traditional archery ground beside a temple wall — standing and leaning her upper body forward toward the camera from the hips; the open deck of a wooden sightseeing boat on the Yangtze — standing; a surf beach of clean rolling waves under a bright sky — standing in tree pose on a yoga mat; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the upper floor of a busy roadside inn of the jianghu martial world — standing at a waist-high railing or sill; an archery range of targets on a green field — standing at a waist-high railing or sill; long mossy stone steps climbing to the carved gate of a mountain sect — standing; a stage under a painted night sky of crystal stars — sitting on the ground; the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill; a bath-house changing room of wooden lockers — holds her keepsake in both hands in front of her; an old brush-and-ink shop in a heritage quarter — standing",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "era": "heritage",
+   "place": "heritage_inkshop",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "wk_mohair",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "teal",
+   "denier": "d80",
+   "time": "morning",
+   "hair": "one_side",
+   "light": "two_tone",
+   "turn": "right",
+   "ostyle": {
+    "material": "corduroy",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

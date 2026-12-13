@@ -1,0 +1,167 @@
+{
+ "atelier": "samguk",
+ "card": "사마염",
+ "faction": "wei",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "사마염_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "pearls",
+   "pattern": "plain"
+  },
+  "era": "fantasy",
+  "place": "fx_chapel",
+  "ofam": "bridal",
+  "item": "br_tea_length",
+  "posture": "stand",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "v_sign",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "dusk",
+  "color": "tonal",
+  "shade": "tonal_grey",
+  "expr": "pensive",
+  "preset": "vsign_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "haughty",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "haughty.camera.1",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "턱 들고 손등 브이 · 새끼손가락",
+   "en": "she lifts her chin and turns her face a little aside; her right hand shows a small V sign at shoulder height with the back of the hand to the camera, two fingers clearly up, little finger lifted",
+   "expr": "cold_smile"
+  }
+ },
+ "file": "사마염_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Sima Yan of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — imperial splendor and ambition, the first Jin emperor's regalia — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep plum purple, black lacquer, pale gold, brass trim and a touch of jade green). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nCROP: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nSETTING: a stylised stage, editorial or fantasy set, not bound to a real year — still one real adult woman in a believable space.\n\nSCENE (chosen):\nPlace: an old stone chapel lit by candles\nTime of day: dusk — blue hour, lights coming on; the first lamps lit inside, blue dusk in the window.\nOutfit: a tea-length wedding dress with a full skirt and a short veil — in layered greys — dove, slate and charcoal, lighter and darker shades of one colour on different pieces; the tonal layering reads clearly at first glance; styled with a single strand of small pearls\nPOSTURE: standing.\nCOMPOSITION: a close-up of her face and hair; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly below, looking up at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nREACTION: she lifts her chin and turns her face a little aside; her right hand shows a small V sign at shoulder height with the back of the hand to the camera, two fingers clearly up, little finger lifted. Her right arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nLEFT HAND: her own left hand stays outside the frame.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — inside the crop, the chosen outfit is worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders and collarbones, skin clearly showing; the crop stays exactly where CROP sets it and never moves down to show more; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; the part of that outfit inside the crop must read at first glance in its own colours. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: keep her exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-13",
+ "refDesign": "gpt_free",
+ "record": "records/사마염/mecha-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "사마염",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "사마염": {
+    "era": "fantasy",
+    "place": "fx_chapel",
+    "ofam": "bridal",
+    "treeV": 2,
+    "prop": "",
+    "preset": "vsign_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "face_close",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "v_sign",
+    "left": "out",
+    "legs": "",
+    "gaze": "camera",
+    "item": "br_tea_length",
+    "expr": "pensive",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "tonal",
+    "shade": "tonal_grey",
+    "time": "dusk",
+    "turn": "front",
+    "ostyle": {
+     "acc": "pearls",
+     "pattern": "plain"
+    },
+    "temper": {
+     "base": "haughty",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "haughty.camera.1",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "턱 들고 손등 브이 · 새끼손가락",
+     "en": "she lifts her chin and turns her face a little aside; her right hand shows a small V sign at shoulder height with the back of the hand to the camera, two fingers clearly up, little finger lifted",
+     "expr": "cold_smile"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "c0034f3cfd0519dd322b591a565453412d52ba673e69ae5fb16ae805fed646dc",
+  "size": [
+   1024,
+   1536
+  ],
+  "output_size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "f32ee91ba386d9ae8df3fbabcb327398eaf3a772ad0c0887a5ef0987afdeb7de",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": [],
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "c9ce3560dfa91d4848ecb2695c38ff4a10ad6114a283ad0c378ad12b789096ef"
+ },
+ "execution": "sam-simayan-c5fb55",
+ "imported": "2026-12-13",
+ "acceptance": "user selected world 5 / 2 / 5 and approved commit and normal main update",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ },
+ "qa": {
+  "reviewer": "sam-simayan-c5fb55",
+  "image_sha256": "f32ee91ba386d9ae8df3fbabcb327398eaf3a772ad0c0887a5ef0987afdeb7de",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Approved world reference face and hair color retained.",
+   "No visible extra, disconnected or duplicated limbs.",
+   "Aspect ratio matches planned output; larger square originals are downscaled."
+  ],
+  "cause": ""
+ }
+}

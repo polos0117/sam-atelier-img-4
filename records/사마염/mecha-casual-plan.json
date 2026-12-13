@@ -1,0 +1,399 @@
+{
+ "card": "사마염",
+ "world": "mecha",
+ "seed": 552515,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:evangelion/backless · situ:wet · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-cache/sam-atelier-img/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_wall",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "lip_touch",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_flight_attendant_sculpt",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "dusty_blue",
+   "time": "overcast",
+   "turn": "right",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_pilot_locker",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_lookback",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_corset_jeans",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "green_ivory",
+   "event": "tr_heir_likeness",
+   "time": "day_indoor",
+   "light": "top",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "acc": "hair_ribbon"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_carousel",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "gc_backless__ruched_halter",
+   "cosplay": {
+    "game": "evangelion",
+    "character": "Kaworu Nagisa",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__ruched_halter",
+     "design": "cosplay.backless.ruched_halter",
+     "ko": "셔링 홀터 미니",
+     "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "wet",
+   "time": "neon",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "flat"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_lanternriver",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "edge_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "at_prop",
+   "item": "gt_glove_veil",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "taupe",
+   "time": "night",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "acc": "brooch"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 몸 비낌",
+    "en": "she keeps her chin raised and her body angled away from the crowd, her shoulders turned aside",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "br_tea_length",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "time": "dusk",
+   "turn": "front",
+   "ostyle": {
+    "acc": "pearls",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.camera.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 손등 브이 · 새끼손가락",
+    "en": "she lifts her chin and turns her face a little aside; her right hand shows a small V sign at shoulder height with the back of the hand to the camera, two fingers clearly up, little finger lifted",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_museum",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "sw_track_jacket",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "fluorescent",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era workshop beside a smithy — holds her keepsake in both hands in front of her; a circus tent ring under a striped canopy — plays a violin and its bow; a futuristic spa of white curves and soft light — standing; a traditional archery ground beside a temple wall — standing and leaning her upper body forward toward the camera from the hips; the open deck of a wooden sightseeing boat on the Yangtze — standing; a surf beach of clean rolling waves under a bright sky — standing in tree pose on a yoga mat; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the upper floor of a busy roadside inn of the jianghu martial world — standing at a waist-high railing or sill; the top of a restored ancient city wall — standing; a pilot ready room — seated on a chair; an amusement-park carousel at rest — standing; a night river covered with floating paper lanterns — holds her keepsake at chest height; an old stone chapel lit by candles — standing; a neighbourhood playground in the late afternoon — seated on one end of a seesaw",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 7,
+   "era": "now",
+   "place": "playground",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "seesaw_full",
+   "use": "",
+   "posture": "seesaw_sit",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "seesaw_both",
+   "left": "seesaw_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rt_seventies",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "rust",
+   "time": "morning",
+   "hair": "messy_bun",
+   "light": "dappled",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "wear": "cuffed",
+    "fit": "tailored",
+    "layer": "stockings_garter",
+    "acc": "fedora",
+    "pattern": "plain"
+   },
+   "moment": "balloon_string",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_wave",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_mesh_duster",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "romance",
+   "time": "noon",
+   "ofreeRecent": "a Han-era workshop beside a smithy — holds her keepsake in both hands in front of her; a circus tent ring under a striped canopy — plays a violin and its bow; a futuristic spa of white curves and soft light — standing; a traditional archery ground beside a temple wall — standing and leaning her upper body forward toward the camera from the hips; the open deck of a wooden sightseeing boat on the Yangtze — standing; a surf beach of clean rolling waves under a bright sky — standing in tree pose on a yoga mat; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the upper floor of a busy roadside inn of the jianghu martial world — standing at a waist-high railing or sill; the top of a restored ancient city wall — standing; a pilot ready room — seated on a chair; an amusement-park carousel at rest — standing; a night river covered with floating paper lanterns — holds her keepsake at chest height; an old stone chapel lit by candles — standing; a neighbourhood playground in the late afternoon — seated on one end of a seesaw",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   }
+  }
+ ]
+}
