@@ -1,0 +1,410 @@
+{
+ "card": "진도",
+ "world": "fantasy",
+ "seed": 143582177,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:final_fantasy_7/latex · situ:sleeves_up · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-cache/sam-atelier-img/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "heritage",
+   "place": "heritage_plank",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_librarian_crop_set",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "chambray",
+   "denier": "d40",
+   "event": "tr_loyal_umbrella",
+   "time": "dawn",
+   "light": "back",
+   "spot": "low_small",
+   "depth": "flat",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_spirit_spring",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_halter_romper",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_green",
+   "event": "nw_spring_spirit_finger",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "pattern": "dot"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "stage_event",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "phone_frame",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_latex__halter_catsuit",
+   "cosplay": {
+    "game": "final_fantasy_7",
+    "character": "Cloud Strife",
+    "cut": "latex",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_latex__halter_catsuit",
+     "design": "cosplay.latex.halter_catsuit",
+     "ko": "홀터 라텍스 캣수트",
+     "en": "a glossy latex halter catsuit with bare shoulders and an open back",
+     "features": [
+      "allure",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "fluorescent",
+   "spot": "left_third",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "소란에 등 반쯤 · 고개 돌림",
+    "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kendo_strike_full",
+   "use": "",
+   "posture": "kendo_strike",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "situ": "sleeves_up",
+   "time": "day_indoor",
+   "light": "top",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "material": "matte_tech",
+    "pattern": "gradient"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_sideboob_halter",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "polka",
+   "time": "night",
+   "hair": "tied",
+   "light": "side",
+   "turn": "right",
+   "ostyle": {
+    "fit": "bodycon",
+    "acc": "choker",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "indoor_court",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_utility_vest",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "lamplight",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a lit dance stage or milonga floor — holds a smartphone up at arm's length to take a selfie; the Zhuge Liang shrine on the Wuzhang Plains plateau — holds a cup at chest height; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; a restored wooden plank road bolted to a sheer cliff in Sichuan — sitting on the ground; a clear spring glowing with soft blue light in a mossy grotto — lying on her front; a themed costume event venue with props and a photo wall — frames a shot on a smartphone held out in both hands; a kendo hall — stepping in for a kendo head strike; a moonlit lotus pond with stepping stones and glowing fireflies — standing; a circus tent ring under a striped canopy — kneeling upright on a soft surface",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_slip_cardigan",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "clay_pink",
+   "denier": "d60",
+   "event": "first_try.tambourine",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "ev_corset_gown",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "romance",
+   "time": "noon",
+   "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a lit dance stage or milonga floor — holds a smartphone up at arm's length to take a selfie; the Zhuge Liang shrine on the Wuzhang Plains plateau — holds a cup at chest height; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; a restored wooden plank road bolted to a sheer cliff in Sichuan — sitting on the ground; a clear spring glowing with soft blue light in a mossy grotto — lying on her front; a themed costume event venue with props and a photo wall — frames a shot on a smartphone held out in both hands; a kendo hall — stepping in for a kendo head strike; a moonlit lotus pond with stepping stones and glowing fireflies — standing; a circus tent ring under a striped canopy — kneeling upright on a soft surface",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  }
+ ]
+}

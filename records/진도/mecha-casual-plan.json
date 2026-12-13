@@ -1,0 +1,406 @@
+{
+ "card": "진도",
+ "world": "mecha",
+ "seed": 143582178,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:sword_art_online/latex · situ:strap · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-cache/sam-atelier-img/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cabaret_dancer_crop_set",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "oat_emerald",
+   "event": "blossom_branch",
+   "time": "dusk",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bridge_holo",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ba_waffle_robe",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "fuchsia",
+   "event": "r_general_wrestle",
+   "time": "noon",
+   "light": "two_tone",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "gc_latex__zip_catsuit",
+   "cosplay": {
+    "game": "sword_art_online",
+    "character": "Kirito",
+    "cut": "latex",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_latex__zip_catsuit",
+     "design": "cosplay.latex.zip_catsuit",
+     "ko": "지퍼 라텍스 캣수트",
+     "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "forenoon",
+   "depth": "deep",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 돌리고 폰은 골반 옆",
+    "en": "her head is turned away from the crowd, her right hand holding her phone low at her hip, her shoulders loose",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_shrine",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "lipstick_apply",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_ski_layer",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "stripe",
+   "time": "golden",
+   "hair": "twin_tails",
+   "turn": "right",
+   "ostyle": {
+    "material": "corduroy",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "moment": "crumb_lip",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머 무심한 옆눈",
+    "en": "she gives the lens a cool sideways look over her shoulder, her face turned three-quarters away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback_full",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_glitter_bodysuit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "gunmetal",
+   "event": "wear_sequin_sparks",
+   "time": "dawn",
+   "weather": "spring",
+   "hair": "messy_bun",
+   "light": "top",
+   "depth": "flat",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "nation",
+   "place": "nation_platform",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rs_short_kaftan",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "prank",
+   "time": "morning",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a lit dance stage or milonga floor — holds a smartphone up at arm's length to take a selfie; the Zhuge Liang shrine on the Wuzhang Plains plateau — holds a cup at chest height; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; a misty enchanted garden of moss — standing; the bridge of a warship of her world — standing; a university festival lane of booths under bunting and paper lanterns — standing at a waist-high railing or sill; the Wuhou Shrine in Chengdu — glides a slim tube of deep-red lipstick slowly across her lower lip; an old stone chapel lit by candles — standing with her back gently arched and her weight shifted onto one hip; a beach volleyball court on soft sand — peels the wrapper off an ice pop on a wooden stick",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ad_treasure",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a lit dance stage or milonga floor — holds a smartphone up at arm's length to take a selfie; the Zhuge Liang shrine on the Wuzhang Plains plateau — holds a cup at chest height; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; a misty enchanted garden of moss — standing; the bridge of a warship of her world — standing; a university festival lane of booths under bunting and paper lanterns — standing at a waist-high railing or sill; the Wuhou Shrine in Chengdu — glides a slim tube of deep-red lipstick slowly across her lower lip; an old stone chapel lit by candles — standing with her back gently arched and her weight shifted onto one hip; a beach volleyball court on soft sand — peels the wrapper off an ice pop on a wooden stick",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 8,
+   "era": "now",
+   "place": "beach_volleyball",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "pop_unwrap",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "sw_skate_set",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_purple",
+   "situ": "strap",
+   "time": "neon",
+   "hair": "down",
+   "turn": "front",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

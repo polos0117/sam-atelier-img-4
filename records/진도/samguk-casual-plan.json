@@ -1,0 +1,405 @@
+{
+ "card": "진도",
+ "world": "samguk",
+ "seed": 143582176,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:dc_justice_league/festival · situ:wind · free:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-cache/sam-atelier-img/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "amuse_night",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_mechanic_jumpsuit_crop_set",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "event": "prop_snap",
+   "time": "neon",
+   "hair": "down",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_jianghu_inn",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "amuse_date",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "chocolate",
+   "time": "forenoon",
+   "light": "two_tone",
+   "depth": "deep",
+   "view": "foreground",
+   "ostyle": {
+    "acc": "silk_scarf",
+    "pattern": "paisley"
+   },
+   "moment": "qi_mist"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_festival__yukata_daily",
+   "cosplay": {
+    "game": "dc_justice_league",
+    "character": "Wonder Woman",
+    "cut": "festival",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_festival__yukata_daily",
+     "design": "cosplay.festival.yukata_daily",
+     "ko": "짧은 유카타",
+     "en": "a short summer yukata wrapped left over right, with a high-thigh hem and an obi tied at the back",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "traditional",
+      "item": "yukata_daily"
+     }
+    }
+   },
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "wear_robe_sleeve_cup",
+   "time": "day_indoor",
+   "light": "top",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "tidy.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "어질러진 데 눈살",
+    "en": "her brows pinch at the mess of it, her shoulders drawn up primly",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "surf_beach",
+   "ofam": "active",
+   "item": "ac_cycling_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "yoga_tree_full",
+   "use": "",
+   "posture": "yoga_tree",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "color": "mono",
+   "shade": "charcoal",
+   "denier": "d40",
+   "event": "tr_drill_blanket",
+   "time": "dusk",
+   "light": "dappled",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "acc": "cap_backward",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 5,
+   "era": "heritage",
+   "place": "heritage_boat",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cat_paws_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "cat_paws",
+   "left": "cat_paws",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_sheath_dress",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "situ": "wind",
+   "time": "golden",
+   "weather": "spring",
+   "light": "back",
+   "turn": "left",
+   "ostyle": {
+    "material": "linen",
+    "acc": "earrings",
+    "pattern": "check"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 6,
+   "era": "heritage",
+   "place": "heritage_archery",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_shirt_dress",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "morning",
+   "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a lit dance stage or milonga floor — holds a smartphone up at arm's length to take a selfie; the Zhuge Liang shrine on the Wuzhang Plains plateau — holds a cup at chest height; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; an amusement park at night — sitting astride a chair turned backwards; the upper floor of a busy roadside inn of the jianghu martial world — standing at a waist-high railing or sill; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; a surf beach of clean rolling waves under a bright sky — standing in tree pose on a yoga mat; the open deck of a wooden sightseeing boat on the Yangtze — standing; a futuristic spa of white curves and soft light — standing",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 7,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "rs_crochet_cover",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "ultraviolet",
+   "time": "lamplight",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "violin_play",
+   "kind": "both",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_tiered_maxi",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "discovery",
+   "time": "day_indoor",
+   "ofreeFamily": "swimwear",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era workshop beside a smithy — adjusts a small mechanism on the work surface with a small screwdriver; an ice palace hall of carved crystal pillars — plays a violin and its bow; a desert oasis at golden hour — standing; a cedar-wood tub by the window of a mountain inn — dangles a pair of strappy high-heeled shoes from two fingers by their straps; a lit dance stage or milonga floor — holds a smartphone up at arm's length to take a selfie; the Zhuge Liang shrine on the Wuzhang Plains plateau — holds a cup at chest height; a private karaoke room with spinning coloured lights — hugs a striped tub of popcorn against her side; the upper floor of a busy roadside inn of the jianghu martial world — raises a coarse earthenware wine bowl to her lips; an amusement park at night — sitting astride a chair turned backwards; the upper floor of a busy roadside inn of the jianghu martial world — standing at a waist-high railing or sill; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; a surf beach of clean rolling waves under a bright sky — standing in tree pose on a yoga mat; the open deck of a wooden sightseeing boat on the Yangtze — standing; a futuristic spa of white curves and soft light — standing",
+   "temper": {
+    "base": "aloof",
+    "second": "tidy"
+   }
+  }
+ ]
+}

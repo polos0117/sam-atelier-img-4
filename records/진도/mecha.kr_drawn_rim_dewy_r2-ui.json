@@ -1,0 +1,137 @@
+{
+  "atelier": "samguk",
+  "card": "진도",
+  "faction": "shu",
+  "role": "general",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v1",
+  "notes": {},
+  "look": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+  },
+  "design": {
+    "face": {
+      "eye_color": "rose",
+      "impression": "cool",
+      "expr": "focused",
+      "skin_tone": "fair",
+      "age": "mid_20s",
+      "eye_size": "small",
+      "eye_tilt": "down",
+      "mark": "sun_kissed",
+      "brows": "low_heavy",
+      "nose": "broad_soft",
+      "lips": "small_bow",
+      "eye_spacing": "close",
+      "face_shape": "round",
+      "eyes": "sleepy"
+    },
+    "silhouette": {
+      "body": "hourglass",
+      "hair_color": "snow_white",
+      "hair": "giant_braid",
+      "bangs": "curtain"
+    },
+    "outfit_detail": [
+      "hair_light_rings",
+      "layered_greaves"
+    ]
+  },
+  "shot": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+  },
+  "file": "진도_mecha_kr_drawn_rim_dewy_r2_f.webp",
+  "prompt": "A full-body character image, vertical 2:3 (1024×1536): Chen Dao of the Romance of the Three Kingdoms, reimagined as an adult woman — commander of Liu Bei's elite white-armored guard.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a cool, aloof beauty; fair skin; softly rounded adult face with gentle cheekbones and a defined chin; smaller eyes — sleepy, half-lidded eyes, outer eye corners turned down, close-set eyes; full, heavy brows set low over the eyes; a nose with a soft, rounded tip and natural width; small bow-shaped lips with a defined cupid's bow; rose-pink eyes; a sun-kissed flush across the nose and cheeks.\nBody and hair: hourglass-figured — full bust and hips, distinctly narrow-waisted build; one enormous thick braid down to the knees with curtain bangs; snow-white hair.\nLegend, carried in her design and bearing: as dependable as Zhao Yun, polished white armor, silent professionalism.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as an assault-type mecha frame — heavy armor plates, thruster packs, reinforced limbs, her weapon rebuilt as a large mecha armament. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: two huge shield plates, each as tall as her torso, mounted on both forearms over medium body armor — the paired shields make the shape. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: glowing rings clipped in her hair; layered shin greaves.\nColours: jade green, earthen brown, white jade, polished gold trim and a touch of ink black. Faction frame: jade-green and white plating with imperial-gold trims, organic layered armor like overlapping leaves, a resilient all-terrain frame, warm green glow lines.\nSignature item: a white-lacquered spear, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and a deep open chest window with natural cleavage framed by the chest plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Shu frontier colony on a jade-green moon: terraced garden cities under vast glass domes, a ringed gas giant filling the sky, an orbital elevator climbing into space, starship docks glowing green.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon resting on her shoulder, a cool, distant look.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+  "date": "2026-12-13",
+  "record": "records/진도/mecha.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "진도",
+    "out": "world",
+    "world": "mecha",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {
+      "진도|mecha": {}
+    },
+    "looks": {
+      "진도|mecha": {
+        "params": {},
+        "faceDesignOn": true,
+        "silhouetteOn": true,
+        "exposure": "bold"
+      }
+    },
+    "shots": {
+      "진도|mecha": {
+        "scene": "",
+        "time": "",
+        "pose": "",
+        "expr": "",
+        "frame": ""
+      }
+    },
+    "walked": {},
+    "casualN": 1,
+    "scenes": {}
+  },
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "endpoint": "images/generations",
+    "variant": "gpt2",
+    "design": "gpt_free",
+    "prompt": "SUMMARY: hairstyle a high half-up topknot with two narrow hip-length tails, with a right part and short wispy forehead locks; costume silhouette several long rigid jointed plates hanging from behind the shoulders to the ankles like a cape — plates, not cloth; design idea Paired shield-shaped white alloy chest plates interlock at a recessed jade clasp, echoing a silent guard unit closing ranks.; face face with high cheekbones narrowing sharply to a small chin; expression cool, distant look.\n\nA full-body character image, vertical 2:3 (1024×1536): Chen Dao of the Romance of the Three Kingdoms, reimagined as an adult woman — commander of Liu Bei's elite white-armored guard.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a sharp, striking, intense look; light honey-beige skin; face with high cheekbones narrowing sharply to a small chin; bright eyes with a pronounced double-eyelid crease; teal eyes; gracefully arched brows; a short snub nose; an M-shaped upper lip with a sharp cupid's bow over a fuller lower lip; high, prominent cheekbones; wide-set eyes; heavy upper lids.\nBody and hair: muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips build; a high half-up topknot with two narrow hip-length tails, with a right part and short wispy forehead locks; bright cyan hair.\nLegend, carried in her design and bearing: as dependable as Zhao Yun, polished white armor, silent professionalism.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as an assault-type mecha frame — heavy armor plates, thruster packs, reinforced limbs, her weapon rebuilt as a large mecha armament. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: several long rigid jointed plates hanging from behind the shoulders to the ankles like a cape — plates, not cloth. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: flared bell-shaped armored cuffs; twin small hip thrusters.\nDesign idea: Paired shield-shaped white alloy chest plates interlock at a recessed jade clasp, echoing a silent guard unit closing ranks.\nColours: jade green, earthen brown, white jade, polished gold trim and a touch of ink black. Faction frame: jade-green and white plating with imperial-gold trims, organic layered armor like overlapping leaves, a resilient all-terrain frame, warm green glow lines.\nSignature item: a white-lacquered spear, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and a deep open chest window with natural cleavage framed by the chest plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Shu frontier colony on a jade-green moon: terraced garden cities under vast glass domes, a ringed gas giant filling the sky, an orbital elevator climbing into space, starship docks glowing green.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon resting on her shoulder, a cool, distant look.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+    "prompt_sha256": "a5c549817f3b310fb059b6b307b29d28ec6c04a72a9295b9ed1726ad7f35ebc9",
+    "png_sha256": "60679eee87c043cb1bdf6e31820d153b53d721adfbc3837aa1399b9cfe0062c1",
+    "original": "originals/mecha-6.png",
+    "selection_number": 6,
+    "retries": [],
+    "plan": "B",
+    "free_prompt": "SUMMARY: hairstyle a high half-up topknot with two narrow hip-length tails, with a right part and short wispy forehead locks; costume silhouette several long rigid jointed plates hanging from behind the shoulders to the ankles like a cape — plates, not cloth; design idea Paired shield-shaped white alloy chest plates interlock at a recessed jade clasp, echoing a silent guard unit closing ranks.; face face with high cheekbones narrowing sharply to a small chin; expression cool, distant look.\n\nA full-body character image, vertical 2:3 (1024×1536): Chen Dao of the Romance of the Three Kingdoms, reimagined as an adult woman — commander of Liu Bei's elite white-armored guard.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a sharp, striking, intense look; light honey-beige skin; face with high cheekbones narrowing sharply to a small chin; bright eyes with a pronounced double-eyelid crease; teal eyes; gracefully arched brows; a short snub nose; an M-shaped upper lip with a sharp cupid's bow over a fuller lower lip; high, prominent cheekbones; wide-set eyes; heavy upper lids.\nBody and hair: muscular and curvy — visibly muscled shoulders, arms and thighs with defined abs, a full bust and wide hips build; a high half-up topknot with two narrow hip-length tails, with a right part and short wispy forehead locks; bright cyan hair.\nLegend, carried in her design and bearing: as dependable as Zhao Yun, polished white armor, silent professionalism.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as an assault-type mecha frame — heavy armor plates, thruster packs, reinforced limbs, her weapon rebuilt as a large mecha armament. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: several long rigid jointed plates hanging from behind the shoulders to the ankles like a cape — plates, not cloth. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: flared bell-shaped armored cuffs; twin small hip thrusters.\nDesign idea: Paired shield-shaped white alloy chest plates interlock at a recessed jade clasp, echoing a silent guard unit closing ranks.\nColours: jade green, earthen brown, white jade, polished gold trim and a touch of ink black. Faction frame: jade-green and white plating with imperial-gold trims, organic layered armor like overlapping leaves, a resilient all-terrain frame, warm green glow lines.\nSignature item: a white-lacquered spear, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — bare upper arms below the pauldrons, which stay seated on top of her shoulders, and a deep open chest window with natural cleavage framed by the chest plates; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Shu frontier colony on a jade-green moon: terraced garden cities under vast glass domes, a ringed gas giant filling the sky, an orbital elevator climbing into space, starship docks glowing green.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her weapon resting on her shoulder, a cool, distant look.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+    "summary": "SUMMARY: hairstyle a high half-up topknot with two narrow hip-length tails, with a right part and short wispy forehead locks; costume silhouette several long rigid jointed plates hanging from behind the shoulders to the ankles like a cape — plates, not cloth; design idea Paired shield-shaped white alloy chest plates interlock at a recessed jade clasp, echoing a silent guard unit closing ranks.; face face with high cheekbones narrowing sharply to a small chin; expression cool, distant look.",
+    "size": [
+      1024,
+      1536
+    ],
+    "webp": {
+      "quality": 90
+    },
+    "prompt_form": "en-prompt"
+  },
+  "qa": {
+    "result": "reviewed_for_selection",
+    "size": "1024x1536, 2:3 verified",
+    "figure": "one adult woman, full body visible; no second figure or animal",
+    "weapon": "one spear, shafts continuous in displayed selection sheet; lateral tips approach or cross frame edges in several options",
+    "world": "distinct Chinese / western fantasy / futuristic settings",
+    "exposure": "match",
+    "design_fidelity": "some eye details, hairstyle length and silhouette shapes simplified by model; all original outputs retained for user selection",
+    "review": {
+      "reviewed": false,
+      "by": "user",
+      "result": "pending_selection"
+    },
+    "reviewer": "sam-chendao-6a71a77",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+      "Selected by user: 6",
+      "Spear extends beyond lateral frame boundary; original retained per no weapon-crop regeneration rule.",
+      "Model simplifies some exact silhouette and face-detail wording."
+    ]
+  },
+  "execution": "sam-chendao-6a71a77",
+  "imported": "2026-12-13",
+  "review": {
+    "reviewed": true,
+    "by": "user",
+    "result": "selected",
+    "selection": 6
+  }
+}
