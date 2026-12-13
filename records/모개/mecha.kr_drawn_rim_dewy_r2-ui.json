@@ -1,0 +1,122 @@
+{
+ "atelier": "samguk",
+ "card": "모개",
+ "faction": "wei",
+ "role": "official",
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "jade",
+   "impression": "coquettish",
+   "expr": "calm",
+   "skin_tone": "olive",
+   "age": "mid_20s",
+   "eye_size": "small",
+   "eye_tilt": "down",
+   "mark": "mole_cheek",
+   "brows": "high_arched",
+   "nose": "snub",
+   "lips": "downturned",
+   "face_shape": "heart",
+   "eyes": "peach_blossom",
+   "eye_spacing": "wide",
+   "cheeks": "high"
+  },
+  "silhouette": {
+   "body": "wasp_waist",
+   "hair_color": "sunflower",
+   "hair": "wavy_bob",
+   "bangs": "curtain"
+  },
+  "sil": "retro_blocky",
+  "outfit_detail": [
+   "swept_shoulder_fins",
+   "layered_greaves"
+  ]
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "모개_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Mao Jie of the Romance of the Three Kingdoms, reimagined as an adult woman — the incorruptible selector of officials whom Cao Cao rewarded with a plain screen and a plain armrest.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nFace proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: mid-twenties — a young-adult face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a coquettish, flirtatious charm — a sidelong glance and a playful pout; olive skin; heart-shaped face — a wider brow and cheekbones tapering to a small pointed chin, high, prominent cheekbones; smaller eyes — peach-blossom eyes with a soft, curved lower lid, outer eye corners turned down, wide-set eyes; gracefully arched brows; a short snub nose; lips with softly downturned corners; jade-green eyes; two tiny moles on one cheekbone.\nBody and hair: wasp-waisted — a full bust, an extremely narrow waist and dramatically wide, rounded hips and thighs build; a tousled, wavy bob with curtain bangs; sunflower-yellow hair.\nLegend, carried in her design and bearing: austere honesty, a plain undyed official's robe, a single plain wooden hairpin.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — MECHA\nCostume: a female mecha personification built as a support and logistics mecha frame — lighter plating, data panels and shield units, utility sub-arms. Solid hard-surface plates with visible joints cover her frame except at the openings named under Exposure; any cape or skirt is made of rigid armored plates; her face and hair stay human.\nSilhouette: chunky retro robot armor — square block limbs, a boxy chest plate and a flat-topped head unit — a blocky, toy-robot silhouette. It sets the costume's overall shape — keep its materials, ornaments and rank.\nCostume details: swept-back shoulder fins; layered shin greaves.\nColours: deep navy blue, black lacquer, ivory white, dark iron trim and a touch of rose pink. Faction frame: navy-blue and black lacquer heavy plating with cold steel-silver edges, angular command fins, a disciplined symmetrical frame, cold blue glow lines.\nSignature item: a plain undecorated folding screen panel, rebuilt as a far-future high-tech version of the same kind of object with the same silhouette — hard-surface alloy plates with panel lines, mechanical joints, vents and emitter nodes, an energy edge, plasma blade or glowing core in her glow-line colour and small status lights, with any animal motif re-sculpted as sleek machined armour. Full scale: one whole object, drawn once; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her mecha frame is cut open by design in only these places — a deep open chest window with natural cleavage framed by the chest plates, and a bare waist and midriff between the bust plate and the hip armor; everywhere else she stays fully plated. The plates stay on, fitted and symmetrical, with skin clearly showing in each opening. Intimate areas covered; keep the plate material and palette.\n\n4. SCENE\nWorld: year 2190, the Wei Federation in orbit: a navy-black orbital fortress and capital-ship fleet above a cold blue planet, starfields and a distant sun, hard white floodlights on armored hulls.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer, her signature item held squarely in front of her chest, a serious, attentive look.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No captions, floating or frame text — emblems are abstract insignia shapes; her armour plates may carry small unit markings or glyph decals, never readable words or Chinese characters. No logo, watermark, speech bubble or frame border. A far-future setting only — space stations, starships and high-tech structures — with no traditional East-Asian architecture.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-13",
+ "variant": 2,
+ "record": "records/모개/mecha.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "모개",
+  "out": "world",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {
+   "모개|mecha": {}
+  },
+  "looks": {
+   "모개|mecha": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "모개|mecha": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "execution": "sam-maojie-17419",
+ "imported": "2026-12-13",
+ "acceptance": "user selected 2 2 4",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "variant": "ours2",
+  "design": "ours",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "fc5d0cfe5a1599af74a0b7fbc992f086196b58c24981b46c3ed116aae293c4ea",
+  "prompt_form": "en-prompt",
+  "prompt_sha256": "21ada184d694499ad92dc6f34b7e2d89b1662aa1ad06dd8aabeeba22b211154e",
+  "webp": {
+   "quality": 90
+  },
+  "selection": 4
+ },
+ "qa": {
+  "reviewer": "Codex",
+  "passed": true,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "사용자 선택 원본 그대로 보존",
+   "2안 얼굴과 메카 프레임 확인"
+  ]
+ },
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ }
+}

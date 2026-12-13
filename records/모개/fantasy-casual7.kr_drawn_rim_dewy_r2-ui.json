@@ -1,0 +1,175 @@
+{
+ "atelier": "samguk",
+ "card": "모개",
+ "faction": "wei",
+ "slot": "casual7",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "모개_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "maxi",
+   "layer": "shoulders_draped",
+   "pattern": "animal"
+  },
+  "era": "heritage",
+  "place": "heritage_gate_stairs",
+  "ofam": "evening",
+  "item": "ev_tuxedo_jumpsuit",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "down",
+  "use": "sig_low",
+  "kind": "hold",
+  "legs": "walk_stride",
+  "gaze": "horizon",
+  "turn": "left",
+  "time": "morning",
+  "moment": "heels_kicked",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "layered",
+  "color": "deep",
+  "shade": "pine",
+  "expr": "soft_smile",
+  "preset": "walk_side_low",
+  "prop": "0",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "frugal"
+  },
+  "reaction": {
+   "id": "earnest.stranger.2",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "목록 들고 한 줄씩",
+   "en": "she checks a written list held in her left hand, her shoulders squared and her head bent to it line by line",
+   "expr": "focused"
+  }
+ },
+ "file": "모개_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Mao Jie of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — austere honesty, a plain undyed official's robe, a single plain wooden hairpin — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (slate blue-grey, black lacquer, ivory white, pale gold trim and a touch of wisteria lilac). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nERA: a present-day place where the Three Kingdoms is remembered — a museum of Han relics, a restored plank road, the Red Cliffs park, an old city wall, a Chengdu teahouse, the Wuhou Shrine, a Guan Yu temple, Baidicheng, the Changban Bridge, a film set, an opera dressing room, a calligraphy class or a festival street.\n\nSCENE (chosen):\nPlace: the stone stairway up to an old city gate tower, red lanterns under the eaves and the town roofs below\nTime of day: early morning — low clean light, long soft shadows; fresh low sunlight, long cool shadows.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nSmall moment: a pair of high heels lies kicked off on the floor near her feet.\nOutfit: a satin-lapel tuxedo jumpsuit with wide legs — in dark pine green with a tasteful leopard print; the outfit colour reads clearly at first glance; styled with an ankle-sweeping length and a light jacket draped over the shoulders, arms not in the sleeves\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera slightly below, looking up at her; she is placed in the left third of the frame, open space of the place to her right; a second space shows beyond her through an opening — a door, an arch or a window.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nREACTION: she checks a written list held in her left hand, her shoulders squared and her head bent to it line by line. Her left arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\nPROP: with her own right hand she carries a plain undecorated folding screen panel low at her side; it is all she holds.\nSIGNATURE ITEM SHAPE: it is one whole object drawn once: a long weapon (spear, glaive, halberd, staff, bow) keeps a single straight, unbroken shaft from butt to head with exactly one head or blade, held in front of or beside her body — never passing behind her head or shoulders, never broken, bent, split in two by her body or arm, or duplicated; if the frame cuts it, it leaves the frame as one straight line.\nLEGS: mid-stride, one heel lifting.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few adult background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-13",
+ "record": "records/모개/fantasy-casual7.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "모개",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 7,
+  "scenes": {
+   "모개": {
+    "era": "heritage",
+    "place": "heritage_gate_stairs",
+    "ofam": "evening",
+    "treeV": 2,
+    "prop": "0",
+    "preset": "walk_side_low",
+    "use": "sig_low",
+    "kind": "hold",
+    "posture": "walk",
+    "support": "none",
+    "frame": "full_body",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "prop",
+    "left": "down",
+    "legs": "walk_stride",
+    "gaze": "horizon",
+    "item": "ev_tuxedo_jumpsuit",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "deep",
+    "shade": "pine",
+    "time": "morning",
+    "light": "back",
+    "spot": "left_third",
+    "depth": "layered",
+    "turn": "left",
+    "ostyle": {
+     "fit": "maxi",
+     "layer": "shoulders_draped",
+     "pattern": "animal"
+    },
+    "moment": "heels_kicked",
+    "temper": {
+     "base": "earnest",
+     "second": "frugal"
+    },
+    "reaction": {
+     "id": "earnest.stranger.2",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "목록 들고 한 줄씩",
+     "en": "she checks a written list held in her left hand, her shoulders squared and her head bent to it line by line",
+     "expr": "focused"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "8a0adffcda4d57880976847af2f8552cbe4184f4f3b83015652dfab3b49551c7",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "b8b2c45a3b0a9726a825c3fc3615e1719c696b770777c061c6a1dcb484b3edfb",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "435513db103cb9dc474988aa6313f95330a8e99d1c86ab60ba1ca0e8b18f87b8"
+ },
+ "execution": "sam-maojie-17419",
+ "imported": "2026-12-13",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "b8b2c45a3b0a9726a825c3fc3615e1719c696b770777c061c6a1dcb484b3edfb",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "성문 계단·병풍 소품 확인. 파인 그린 턱시도 점프수트가 무늬 있는 점프수트로 변형됨. 신발 두 짝이 뒤에 놓임."
+  ],
+  "cause": "장면·방향·소품 지시의 모델 해석 차이"
+ },
+ "acceptance": "user_approval_2026-11-02; current user authorizes upload and preserves generated originals",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}

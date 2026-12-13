@@ -1,0 +1,413 @@
+{
+ "card": "모개",
+ "world": "mecha",
+ "seed": 164379156,
+ "tree": 2,
+ "style": "kr_drawn_rim_dewy_r2",
+ "size": 8,
+ "required": "roleplay · nation · cosplay:one_piece/backless · situ:knot · free:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/sam-usage-cache/sam-atelier-img/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-2/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-3/records,/workspace/shared-git/sam-usage-cache/sam-atelier-img-4/records",
+ "read": {
+  "otherWorlds": {
+   "samguk": 8,
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "collar_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_teacher_sculpt",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "floral",
+   "event": "wear_uni_pen_ear",
+   "time": "night",
+   "hair": "hat",
+   "light": "side",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_cockpit",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_corset_gown",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "denim_white",
+   "event": "tr_frugal_patch",
+   "time": "morning",
+   "weather": "spring",
+   "hair": "twin_tails",
+   "light": "two_tone",
+   "turn": "",
+   "ostyle": {
+    "fit": "bodycon",
+    "pattern": "dot"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "cinema_lobby",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "back",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "gc_backless__sundress_backless",
+   "cosplay": {
+    "game": "one_piece",
+    "character": "Boa Hancock",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__sundress_backless",
+     "design": "resort.sundress_backless",
+     "ko": "등 파인 선드레스",
+     "en": "a backless halter sundress with a short flared hem and espadrilles",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "resort",
+      "item": "sundress_backless"
+     }
+    }
+   },
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "fluorescent",
+   "hair": "braid",
+   "light": "low_warm",
+   "depth": "flat"
+  },
+  {
+   "n": 4,
+   "era": "heritage",
+   "place": "heritage_moat",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_lookback",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_convertible",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "situ": "knot",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "ostyle": {
+    "material": "linen",
+    "layer": "waist_tied",
+    "acc": "bangles",
+    "pattern": "check"
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "frugal.face.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "수수한 만족 · 작은 웃음",
+    "en": "her face is plain and content, with only a small modest smile",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "nation",
+   "place": "nation_balcony",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ww_tool_belt",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "evkind": "romance",
+   "time": "noon",
+   "ofreeFamily": "lingerie",
+   "ofreeSitu": "free",
+   "ofreeRecent": "a Han-era workshop beside a smithy — holds her keepsake in both hands in front of her; a circus tent ring under a striped canopy — plays a violin and its bow; a futuristic spa of white curves and soft light — standing; a traditional archery ground beside a temple wall — standing and leaning her upper body forward toward the camera from the hips; the open deck of a wooden sightseeing boat on the Yangtze — standing; a surf beach of clean rolling waves under a bright sky — standing in tree pose on a yoga mat; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the upper floor of a busy roadside inn of the jianghu martial world — standing at a waist-high railing or sill; a moonlit lotus pond with stepping stones and glowing fireflies — standing; the cockpit of a small starship of her world — standing; a cinema lobby with a popcorn counter — standing at a waist-high railing or sill; the moat path beneath the old Jingzhou city wall at dusk — standing with one foot up on a step; the wicker basket of a hot-air balloon drifting at sunrise — standing; a night observatory under an open dome — holds her keepsake in both hands in front of her",
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "balloon_basket",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_mohair",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "amethyst",
+   "denier": "d40",
+   "time": "dawn",
+   "hair": "hairband",
+   "turn": "front",
+   "ostyle": {
+    "wear": "layer_peek",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 7,
+   "era": "nation",
+   "place": "nation_orbit_elevator_top",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "zg_hold",
+   "use": "pouch_hold",
+   "kind": "hold",
+   "posture": "float_zg",
+   "support": "zero_g",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ac_dance_set",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "ofree": true,
+   "time": "overcast",
+   "ofreeRecent": "a Han-era workshop beside a smithy — holds her keepsake in both hands in front of her; a circus tent ring under a striped canopy — plays a violin and its bow; a futuristic spa of white curves and soft light — standing; a traditional archery ground beside a temple wall — standing and leaning her upper body forward toward the camera from the hips; the open deck of a wooden sightseeing boat on the Yangtze — standing; a surf beach of clean rolling waves under a bright sky — standing in tree pose on a yoga mat; an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground; the upper floor of a busy roadside inn of the jianghu martial world — standing at a waist-high railing or sill; a moonlit lotus pond with stepping stones and glowing fireflies — standing; the cockpit of a small starship of her world — standing; a cinema lobby with a popcorn counter — standing at a waist-high railing or sill; the moat path beneath the old Jingzhou city wall at dusk — standing with one foot up on a step; the wicker basket of a hot-air balloon drifting at sunrise — standing; a night observatory under an open dome — holds her keepsake in both hands in front of her",
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 8,
+   "era": "fantasy",
+   "place": "fx_observatory",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "wrap_close",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ed_pleat_column",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "burgundy",
+   "time": "lamplight",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "atelier": "samguk",
+ "card": "모개",
+ "faction": "wei",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v1",
+ "ref": "모개_mecha_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "bodycon",
+   "pattern": "dot"
+  },
+  "era": "nation",
+  "place": "nation_cockpit",
+  "ofam": "evening",
+  "item": "ev_corset_gown",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "worm",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "weather": "spring",
+  "time": "morning",
+  "event": "tr_frugal_patch",
+  "hair": "twin_tails",
+  "light": "two_tone",
+  "color": "denim",
+  "shade": "denim_white",
+  "expr": "serious",
+  "preset": "worm_stand_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "earnest",
+   "second": "frugal"
+  },
+  "reaction": {
+   "id": "earnest.any.1",
+   "sit": "ev.challenge",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 반듯 · 정면으로",
+   "en": "she squares her shoulders and straightens her back, facing everything head-on",
+   "expr": "serious"
+  },
+  "poseBy": "event"
+ },
+ "file": "모개_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Mecha card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Mao Jie of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her mecha-world identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — austere honesty, a plain undyed official's robe, a single plain wooden hairpin — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep navy blue, black lacquer, ivory white, dark iron trim and a touch of rose pink). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes the form of her mecha world — a sleek metal charm, a tech tag, a glass-and-steel cup; no Chinese antique objects such as jade carvings, porcelain cups or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a horizontal 3:2 (1536×1024) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nWORLD: this scene happens inside her own world — the world of the attached image — as if she simply lives there: year 2190, the Wei Federation in orbit: a navy-black orbital fortress and capital-ship fleet above a cold blue planet, starfields and a distant sun, hard white floodlights on armored hulls. Its architecture, props, light and weather show the world; no second character, no readable text other than abstract heraldic or insignia shapes — never letters or Chinese characters. Her clothes stay the everyday outfit SCENE describes, not regalia or armor.\n\nSCENE (chosen):\nPlace: the cockpit of a small starship of her world — a pilot seat, a control yoke in front of her and a wide canopy onto space\nEVENT — the picture is about this instant, caught mid-way: at the elegant gathering she is calmly stitching up a worn patch on her own sleeve with needle and thread, while the richly dressed guests around her stare.\nWeather / season: spring — blossom petals drifting outside.\nTime of day: early morning — low clean light, long soft shadows; morning light slanting through the window across the floor.\nHair: her hair in two low, loose twin tails — same colour and length as the attached image.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a strapless corset gown with a full tulle skirt — in denim blue with crisp white and small scattered polka dots in a lighter tone; the outfit colour reads clearly at first glance; styled with a close, body-hugging bodycon fit\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she squares her shoulders and straightens her back, facing everything head-on, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera placed low, below knee height, angled steeply up at her — her legs lead long toward the lens and her figure rises tall against the sky or ceiling behind her; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; nothing slipped off; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her mecha-world identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus; the people around her belong to the same event and react to it — the richly dressed guests stare at her needle — same ground, light and style, sized for their distance, never posing beside her or facing the camera. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: wasp-waisted — a full bust, an extremely narrow waist and dramatically wide, rounded hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-12-13",
+ "record": "records/모개/mecha-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "모개",
+  "out": "casual",
+  "world": "mecha",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "모개": {
+    "era": "nation",
+    "place": "nation_cockpit",
+    "ofam": "evening",
+    "treeV": 2,
+    "prop": "",
+    "preset": "worm_stand_env",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "environmental",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "worm",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "ev_corset_gown",
+    "expr": "serious",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "denim",
+    "shade": "denim_white",
+    "event": "tr_frugal_patch",
+    "time": "morning",
+    "weather": "spring",
+    "hair": "twin_tails",
+    "light": "two_tone",
+    "turn": "",
+    "ostyle": {
+     "fit": "bodycon",
+     "pattern": "dot"
+    },
+    "poseBy": "event",
+    "temper": {
+     "base": "earnest",
+     "second": "frugal"
+    },
+    "reaction": {
+     "id": "earnest.any.1",
+     "sit": "ev.challenge",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 반듯 · 정면으로",
+     "en": "she squares her shoulders and straightens her back, facing everything head-on",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "fc5d0cfe5a1599af74a0b7fbc992f086196b58c24981b46c3ed116aae293c4ea",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "eca9fa2749dd9b478d1752c010018c35db3d173876bf0dd8595fa1a053201b02",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "prompt_form": "gpt-structured",
+  "prompt_sha256": "23b0403d99099217ca5c88ae3f387237f391e1ab300dbc2ede68bbc94c6c1272"
+ },
+ "execution": "sam-maojie-17419",
+ "imported": "2026-12-13",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "eca9fa2749dd9b478d1752c010018c35db3d173876bf0dd8595fa1a053201b02",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "해진 소매를 꿰매는 사건 확인. 조종석이 잔치 홀로 변형되고 주변 인물이 크게 표현됨."
+  ],
+  "cause": "장면·방향·소품 지시의 모델 해석 차이"
+ },
+ "acceptance": "user_approval_2026-11-02; current user authorizes upload and preserves generated originals",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}
